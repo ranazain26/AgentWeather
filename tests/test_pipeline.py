@@ -9,7 +9,7 @@ import pandas as pd
 import requests
 from hsfs.client.exceptions import RestAPIError
 
-from src.agents.nodes import _dispatch_training, _triggered
+from src.agents.nodes import _dispatch_training, _persist_logs, _triggered
 from src.backfill import create_targets, ensure_training_data
 from src.fetch_and_features import (
     _openweather_hourly, engineer_features, fetch_live_observations,
@@ -272,6 +272,28 @@ class WorkflowDispatchTests(unittest.TestCase):
 
         self.assertEqual(event["action_taken"], "dispatch_failed")
         self.assertIn("404", event["error"])
+
+    def test_drift_dispatch_error_is_not_added_to_remote_feature_schema(self):
+        event = {
+            "timestamp": "2026-01-01T00:00:00+00:00",
+            "metric": "training_workflow",
+            "drift_type": "workflow_dispatch",
+            "score": 1.0,
+            "threshold": 0.0,
+            "action_taken": "dispatch_failed",
+            "error": "401 Unauthorized",
+        }
+        with patch("src.agents.nodes._read_cache", return_value=[]), \
+                patch("src.agents.nodes._write_cache") as write_cache, \
+                patch("src.agents.nodes.insert_frame") as insert:
+            _persist_logs([event], "drift_logs")
+
+        self.assertIn("error", write_cache.call_args.args[1][0])
+        remote_frame = insert.call_args.args[0]
+        self.assertEqual(
+            list(remote_frame.columns),
+            ["timestamp", "metric", "drift_type", "score", "threshold", "action_taken"],
+        )
 
 
 if __name__ == "__main__":

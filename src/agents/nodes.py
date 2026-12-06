@@ -368,4 +368,10 @@ def _persist_logs(rows: list[dict[str, Any]], group_name: str) -> None:
             failures = _read_cache("llm_failures.json", [])
             _write_cache("llm_failures.json", (failures + failed)[-1000:])
     keys = ["timestamp", "metric", "drift_type"] if group_name == "drift_logs" else ["timestamp"]
-    insert_frame(pd.DataFrame(rows), name=group_name, primary_key=keys)
+    persisted_rows = rows
+    if group_name == "drift_logs":
+        columns = (
+            "timestamp", "metric", "drift_type", "score", "threshold", "action_taken",
+        )
+        persisted_rows = [{column: row.get(column) for column in columns} for row in rows]
+    insert_frame(pd.DataFrame(persisted_rows), name=group_name, primary_key=keys)
