@@ -14,7 +14,7 @@ from src.backfill import create_targets, ensure_training_data
 from src.fetch_and_features import (
     _openweather_hourly, engineer_features, fetch_live_observations,
 )
-from src.hopsworks_utils import read_frame
+from src.hopsworks_utils import get_project, read_frame
 
 
 class FeaturePipelineTests(unittest.TestCase):
@@ -178,6 +178,23 @@ class MissingFeatureGroupTests(unittest.TestCase):
         with patch("src.hopsworks_utils.get_feature_group", side_effect=error):
             with self.assertRaises(RestAPIError):
                 read_frame(missing_as_empty=True)
+
+
+class HopsworksLoginTests(unittest.TestCase):
+    def test_login_uses_configured_host_and_python_engine(self):
+        with patch("src.hopsworks_utils.HOPSWORKS_HOST", "eu-west.cloud.hopsworks.ai"), \
+                patch("src.hopsworks_utils.HOPSWORKS_API_KEY", "test-key"), \
+                patch("src.hopsworks_utils.HOPSWORKS_PROJECT", "test-project"), \
+                patch("hopsworks.login", return_value=object()) as login:
+            project = get_project()
+
+        self.assertIs(project, login.return_value)
+        login.assert_called_once_with(
+            host="eu-west.cloud.hopsworks.ai",
+            project="test-project",
+            api_key_value="test-key",
+            engine="python",
+        )
 
 
 class HazardRuleTests(unittest.TestCase):

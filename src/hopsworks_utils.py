@@ -13,7 +13,7 @@ import requests
 
 from .config import (
     FEATURE_GROUP_NAME, FEATURE_GROUP_VERSION, HOPSWORKS_API_KEY,
-    HOPSWORKS_PROJECT, MODEL_NAME, MODEL_PATHS,
+    HOPSWORKS_HOST, HOPSWORKS_PROJECT, MODEL_NAME, MODEL_PATHS,
 )
 
 logger = logging.getLogger(__name__)
@@ -26,8 +26,10 @@ def get_project() -> Any | None:
 
     try:
         return hopsworks.login(
+            host=HOPSWORKS_HOST,
             project=HOPSWORKS_PROJECT,
             api_key_value=HOPSWORKS_API_KEY,
+            engine="python",
         )
     except requests.RequestException as exc:
         logger.warning("Hopsworks is unreachable; continuing with local persistence: %s", exc)

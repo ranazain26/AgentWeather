@@ -20,6 +20,9 @@ OPENWEATHER_API_KEY = os.getenv("OPENWEATHER_API_KEY", "")
 AQICN_API_KEY = os.getenv("AQICN_API_KEY", "")
 HOPSWORKS_API_KEY = os.getenv("HOPSWORKS_API_KEY", "")
 HOPSWORKS_PROJECT = os.getenv("HOPSWORKS_PROJECT", "")
+HOPSWORKS_HOST = (
+    os.getenv("HOPSWORKS_HOST") or "eu-west.cloud.hopsworks.ai"
+).strip().rstrip("/")
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
 GH_PAT = os.getenv("GH_PAT", "")
 GH_REPO = os.getenv("GH_REPO", "")
