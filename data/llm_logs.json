@@ -70,5 +70,14 @@
     "latency_ms": 47.02,
     "status": "failed",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "timestamp": "2026-12-06T19:34:37.157554+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=200.0 (high), humidity=92.0 (high), aqi=199.0 (high), humidity=92.0 (high), aqi=198.0 (high), humidity=92.0 (high), aqi=196.0 (high), humidity=92.0 (high)",
+    "response": "**Lahore Weather Hazard Guidance \u2013 High Air\u2011Quality Index (\u2248200) & High Humidity (\u224892\u202f%)**\n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during mid\u2011day when pollution peaks.  \n- **Close windows and doors**; use air\u2011conditioners or fans with clean filters to improve indoor air.  \n- **Limit outdoor exercise** to short, low\u2011intensity walks in the early morning or late evening.  \n- **Drink water regularly** (\u22482\u202fL/day) to counteract the humid heat and prevent dehydration.  \n- **Use a certified N95/KN95 mask** if you must be outside for more than 15\u202fminutes.  \n- **Check AQI updates** (e.g., via the Pakistan Meteorological Department app) before planning any outing.\n\n---\n\n### 2. Sensitive Groups  \n*(Children, elderly, pregnant women, people with asthma, COPD, heart disease, diabetes, or other chronic conditions)*  \n- **Remain indoors** in a well\u2011ventilated, air\u2011filtered space; avoid all non\u2011essential travel outdoors.  \n- **Keep medication** (inhalers, heart meds, etc.) readily available; follow your doctor\u2019s action plan.  \n- **Use an N95/KN95 mask** if you need to step outside for emergencies (e.g., medical appointments).  \n- **Monitor symptoms** (shortness of breath, chest tightness, dizziness); seek medical help if they worsen.  \n- **Stay cool and hydrated**: sip water or oral rehydration solution every 30",
+    "latency_ms": 1147.99,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
