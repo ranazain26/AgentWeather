@@ -14,7 +14,8 @@ from sklearn.preprocessing import StandardScaler
 from torch import nn
 
 from .config import ARTIFACTS_DIR, DATA_DIR, FEATURE_COLUMNS, METRICS, MODEL_PATHS, MODEL_NAME, TARGET_COLUMNS
-from .hopsworks_utils import best_registered_model, read_frame, register_model_artifact
+from .backfill import ensure_training_data
+from .hopsworks_utils import best_registered_model, register_model_artifact
 
 warnings.filterwarnings("ignore", category=UserWarning)
 METRICS_PATH = DATA_DIR / "model_metrics.json"
@@ -94,16 +95,7 @@ def _build_sequences(x: np.ndarray, y: np.ndarray, length: int) -> tuple[np.ndar
 
 
 def _load_training_data() -> pd.DataFrame:
-    frame = read_frame()
-    if frame is None:
-        local_path = DATA_DIR / "training_features.csv"
-        if not local_path.exists():
-            raise RuntimeError("No Hopsworks connection or local training data; run src.backfill first.")
-        frame = pd.read_csv(local_path)
-    missing = [column for column in TARGET_COLUMNS if column not in frame]
-    if missing:
-        raise ValueError(f"Training feature group is missing target columns: {missing}")
-    return frame.dropna(subset=TARGET_COLUMNS).sort_values("timestamp").reset_index(drop=True)
+    return ensure_training_data()
 
 
 def train() -> list[dict[str, object]]:

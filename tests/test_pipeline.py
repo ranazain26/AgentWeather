@@ -1,16 +1,20 @@
 import unittest
 import os
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 import numpy as np
 import pandas as pd
 import requests
+from hsfs.client.exceptions import RestAPIError
 
 from src.agents.nodes import _dispatch_training, _triggered
-from src.backfill import create_targets
+from src.backfill import create_targets, ensure_training_data
 from src.fetch_and_features import (
     _openweather_hourly, engineer_features, fetch_live_observations,
 )
+from src.hopsworks_utils import read_frame
 
 
 class FeaturePipelineTests(unittest.TestCase):
@@ -91,6 +95,89 @@ class FeaturePipelineTests(unittest.TestCase):
             observations["timestamp_dt"] == pd.Timestamp("2026-01-01T03:00:00Z")
         ].iloc[0]
         self.assertEqual(forecast_hour["precipitation_mm"], 2.0)
+
+
+class TrainingDataReadinessTests(unittest.TestCase):
+    def setUp(self):
+        self.sufficient = pd.DataFrame({
+            "timestamp": np.arange(96),
+            **{column: np.ones(96) for column in (
+                "target_aqi", "target_temperature", "target_precipitation_mm",
+                "target_rain_probability", "target_humidity", "target_uv_index",
+                "target_wind_u", "target_wind_v",
+            )},
+        })
+
+    def test_sufficient_remote_data_skips_backfill(self):
+        with patch("src.backfill.read_frame", return_value=self.sufficient), \
+                patch("src.backfill.backfill") as backfill:
+            frame = ensure_training_data()
+
+        self.assertEqual(len(frame), 96)
+        backfill.assert_not_called()
+
+    def test_missing_remote_data_runs_backfill(self):
+        with TemporaryDirectory() as directory:
+            with patch("src.backfill.DATA_DIR", Path(directory)), \
+                    patch("src.backfill.read_frame", return_value=None), \
+                    patch("src.backfill.backfill", return_value=self.sufficient) as backfill:
+                frame = ensure_training_data()
+
+        self.assertEqual(len(frame), 96)
+        backfill.assert_called_once()
+
+    def test_missing_feature_group_backfills_even_with_local_history(self):
+        with TemporaryDirectory() as directory:
+            data_dir = Path(directory)
+            self.sufficient.to_csv(data_dir / "training_features.csv", index=False)
+            with patch("src.backfill.DATA_DIR", data_dir), \
+                    patch("src.backfill.read_frame", return_value=pd.DataFrame()), \
+                    patch("src.backfill.backfill", return_value=self.sufficient) as backfill:
+                frame = ensure_training_data()
+
+        self.assertEqual(len(frame), 96)
+        backfill.assert_called_once()
+
+    def test_offline_mode_uses_sufficient_local_history(self):
+        with TemporaryDirectory() as directory:
+            data_dir = Path(directory)
+            self.sufficient.to_csv(data_dir / "training_features.csv", index=False)
+            with patch("src.backfill.DATA_DIR", data_dir), \
+                    patch("src.backfill.read_frame", return_value=None), \
+                    patch("src.backfill.backfill") as backfill:
+                frame = ensure_training_data()
+
+        self.assertEqual(len(frame), 96)
+        backfill.assert_not_called()
+
+    def test_insufficient_remote_data_runs_backfill(self):
+        with patch("src.backfill.read_frame", return_value=self.sufficient.iloc[:24]), \
+                patch("src.backfill.backfill", return_value=self.sufficient) as backfill:
+            frame = ensure_training_data()
+
+        self.assertEqual(len(frame), 96)
+        backfill.assert_called_once()
+
+
+class MissingFeatureGroupTests(unittest.TestCase):
+    @staticmethod
+    def _api_error(status_code):
+        response = requests.Response()
+        response.status_code = status_code
+        response.reason = "Not Found" if status_code == 404 else "Server Error"
+        response._content = b'{"errorMsg":"test response"}'
+        return RestAPIError("https://example.test/feature-groups", response)
+
+    def test_missing_group_can_be_returned_as_empty_for_backfill_check(self):
+        error = self._api_error(404)
+        with patch("src.hopsworks_utils.get_feature_group", side_effect=error):
+            self.assertTrue(read_frame(missing_as_empty=True).empty)
+
+    def test_unexpected_feature_group_error_is_not_silenced(self):
+        error = self._api_error(500)
+        with patch("src.hopsworks_utils.get_feature_group", side_effect=error):
+            with self.assertRaises(RestAPIError):
+                read_frame(missing_as_empty=True)
 
 
 class HazardRuleTests(unittest.TestCase):

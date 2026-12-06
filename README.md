@@ -16,6 +16,10 @@ optional LangGraph/Hopsworks agent pipeline. The container listens on port
 See [REPORT.md](REPORT.md) for the architecture, data handling, model
 evaluation, drift behavior, and production checklist. Copy `.env.example` to
 `.env` for local secrets.
+The training command checks for at least 72 labeled hourly rows and runs the
+90-day backfill automatically when the Hopsworks feature group is missing or
+does not contain enough training data. The daily workflow performs the same
+check before training.
 
 ## Local setup
 

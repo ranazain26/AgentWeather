@@ -7,7 +7,9 @@ import requests
 
 from .config import DATA_DIR, LAT, LON, METRICS, TARGET_COLUMNS
 from .fetch_and_features import engineer_features
-from .hopsworks_utils import insert_frame
+from .hopsworks_utils import insert_frame, read_frame
+
+MIN_TRAINING_ROWS = 72
 
 
 def fetch_history(days: int = 90) -> pd.DataFrame:
@@ -107,6 +109,41 @@ def backfill() -> pd.DataFrame:
     return frame
 
 
+def _labeled_training_rows(frame: pd.DataFrame) -> pd.DataFrame:
+    if any(column not in frame for column in TARGET_COLUMNS):
+        return frame.iloc[0:0].copy()
+    return frame.dropna(subset=TARGET_COLUMNS).sort_values("timestamp").reset_index(drop=True)
+
+
+def ensure_training_data() -> pd.DataFrame:
+    """Return enough labeled rows, backfilling history when the feature group is not ready."""
+    remote_frame = read_frame(missing_as_empty=True)
+    if remote_frame is not None:
+        labeled = _labeled_training_rows(remote_frame)
+        if len(labeled) >= MIN_TRAINING_ROWS:
+            return labeled
+    else:
+        local_path = DATA_DIR / "training_features.csv"
+        if local_path.exists():
+            local_frame = _labeled_training_rows(pd.read_csv(local_path))
+            if len(local_frame) >= MIN_TRAINING_ROWS:
+                return local_frame
+
+    return _labeled_training_rows(backfill())
+
+
 if __name__ == "__main__":
-    result = backfill()
-    print(f"Backfilled {len(result)} hourly rows; {result[TARGET_COLUMNS].isna().all(axis=1).sum()} rows await forecasts.")
+    import argparse
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--if-needed",
+        action="store_true",
+        help="Backfill only when Hopsworks and local data lack enough labeled rows.",
+    )
+    arguments = parser.parse_args()
+    result = ensure_training_data() if arguments.if_needed else backfill()
+    print(
+        f"Ready with {len(result.dropna(subset=TARGET_COLUMNS))} labeled hourly rows; "
+        f"{result[TARGET_COLUMNS].isna().all(axis=1).sum()} rows await forecasts."
+    )
