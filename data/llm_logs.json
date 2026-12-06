@@ -52,5 +52,23 @@
     "latency_ms": 1555.33,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-06T19:10:59.612916+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=200.0 (high), humidity=92.0 (high), aqi=199.0 (high), humidity=92.0 (high), aqi=198.0 (high), humidity=92.0 (high), aqi=196.0 (high), humidity=92.0 (high)",
+    "response": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}",
+    "latency_ms": 66.19,
+    "status": "failed",
+    "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-06T19:10:59.659944+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=200.0 (high), humidity=92.0 (high), aqi=199.0 (high), humidity=92.0 (high), aqi=198.0 (high), humidity=92.0 (high), aqi=196.0 (high), humidity=92.0 (high)",
+    "response": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}",
+    "latency_ms": 47.02,
+    "status": "failed",
+    "model": "openai/gpt-oss-20b"
   }
 ]
