@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: agentweather-data-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   train:
     runs-on: ubuntu-latest
