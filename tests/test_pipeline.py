@@ -14,7 +14,10 @@ from src.backfill import create_targets, ensure_training_data
 from src.fetch_and_features import (
     _openweather_hourly, engineer_features, fetch_live_observations,
 )
-from src.hopsworks_utils import get_feature_group, get_project, read_frame
+from src.hopsworks_utils import (
+    get_feature_group, get_project, read_frame,
+)
+from src.train import _current_best_rmse
 
 
 class FeaturePipelineTests(unittest.TestCase):
@@ -223,6 +226,20 @@ class HopsworksLoginTests(unittest.TestCase):
             api_key_value="test-key",
             engine="python",
         )
+
+
+class TrainingPromotionTests(unittest.TestCase):
+    def test_empty_remote_registry_ignores_stale_local_model(self):
+        stale_local = {"validation_rmse": 1.0}
+        with patch("src.train._read_registry", return_value=stale_local), \
+                patch("src.train.registered_model_status", return_value=(True, None)):
+            self.assertIsNone(_current_best_rmse())
+
+    def test_offline_training_uses_local_registry_baseline(self):
+        local = {"validation_rmse": 2.5}
+        with patch("src.train._read_registry", return_value=local), \
+                patch("src.train.registered_model_status", return_value=(False, None)):
+            self.assertEqual(_current_best_rmse(), 2.5)
 
 
 class HazardRuleTests(unittest.TestCase):

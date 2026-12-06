@@ -97,10 +97,10 @@ def read_frame(name: str = FEATURE_GROUP_NAME, version: int = FEATURE_GROUP_VERS
         return None
 
 
-def best_registered_model() -> dict[str, Any] | None:
+def registered_model_status() -> tuple[bool, dict[str, Any] | None]:
     project = get_project()
     if project is None:
-        return None
+        return False, None
     registry = project.get_model_registry()
     models = registry.get_models(name=MODEL_NAME)
     candidates = []
@@ -121,7 +121,12 @@ def best_registered_model() -> dict[str, Any] | None:
             "registry_version": int(model.version),
             "updated_at": str(getattr(model, "created", "")),
         })
-    return min(candidates, key=lambda item: item["validation_rmse"]) if candidates else None
+    best = min(candidates, key=lambda item: item["validation_rmse"]) if candidates else None
+    return True, best
+
+
+def best_registered_model() -> dict[str, Any] | None:
+    return registered_model_status()[1]
 
 
 def register_model_artifact(artifact_path: Path, model_family: str,

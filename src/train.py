@@ -15,7 +15,9 @@ from torch import nn
 
 from .config import ARTIFACTS_DIR, DATA_DIR, FEATURE_COLUMNS, METRICS, MODEL_PATHS, MODEL_NAME, TARGET_COLUMNS
 from .backfill import ensure_training_data
-from .hopsworks_utils import best_registered_model, register_model_artifact
+from .hopsworks_utils import (
+    best_registered_model, register_model_artifact, registered_model_status,
+)
 
 warnings.filterwarnings("ignore", category=UserWarning)
 METRICS_PATH = DATA_DIR / "model_metrics.json"
@@ -230,14 +232,14 @@ def train() -> list[dict[str, object]]:
 
 
 def _current_best_rmse() -> float | None:
+    registry_available, remote = registered_model_status()
+    if registry_available:
+        return float(remote["validation_rmse"]) if remote else None
+
     current = _read_registry()
-    values = []
     if current and current.get("validation_rmse") is not None:
-        values.append(float(current["validation_rmse"]))
-    remote = best_registered_model()
-    if remote and remote.get("validation_rmse") is not None:
-        values.append(float(remote["validation_rmse"]))
-    return min(values) if values else None
+        return float(current["validation_rmse"])
+    return None
 
 
 def _read_registry() -> dict[str, object] | None:
