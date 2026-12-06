@@ -45,6 +45,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase --autostash origin main
           git add data/*.json
           git diff --cached --quiet || git commit -m "Update AgentWeather model and EDA artifacts"
-          git push
+          git push origin HEAD:main
