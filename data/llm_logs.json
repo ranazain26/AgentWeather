@@ -97,5 +97,14 @@
     "latency_ms": 1134.99,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-06T23:09:42.834861+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=195.0 (high), humidity=93.0 (high), aqi=193.0 (high), humidity=94.0 (high), aqi=191.0 (high), humidity=94.0 (high), aqi=189.0 (high), humidity=89.0 (high)",
+    "response": "**Lahore Weather Hazard Guidance**  \n*Current conditions: Air\u2011Quality Index (AQI) 189\u2011195\u202f(High); Relative humidity 89\u201194\u202f% (High).*\n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during the hottest part of the day (10\u202fam\u202f\u2013\u202f4\u202fpm).  \n- **Close windows and doors**; use air\u2011conditioners or fans on \u201crecirculate\u201d mode to limit outdoor air intake.  \n- **Wear a clean, well\u2011fitting mask** (N95, KN95, or surgical) when you must go outside.  \n- **Drink plenty of water** (\u2248\u202f2\u202fL/day) to stay hydrated in the humid heat.  \n- **Limit strenuous activity** (exercise, house cleaning, gardening) until the AQI improves.  \n- **Check updates** on AQI and humidity every 3\u202fhours via a reliable local source (e.g., Pakistan Meteorological Department app).  \n\n---\n\n### 2. Sensitive Groups  \n*(Children, older adults, pregnant people, people with asthma, COPD, heart disease, diabetes, or other chronic conditions)*  \n- **Remain indoors** in a cool, well\u2011ventilated space; avoid any outdoor exposure if possible.  \n- **Use an air purifier** with a HEPA filter or keep air\u2011conditioner on a low\u2011dust setting.  \n- **Keep rescue inhalers, medications, and a list of emergency contacts** within easy reach.  \n- **Monitor symptoms** (shortness of breath, chest tightness, coughing) and seek medical help if",
+    "latency_ms": 1153.59,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
