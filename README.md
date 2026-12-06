@@ -21,6 +21,9 @@ The training command checks for at least 72 labeled hourly rows and runs the
 does not contain enough training data. The daily workflow performs the same
 check before training.
 
+For GitHub Actions, add API credentials as repository secrets using their raw
+values without surrounding quotes.
+
 ## Local setup
 
 Use Python 3.11 and Node.js 20 or newer:

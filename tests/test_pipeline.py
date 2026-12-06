@@ -45,6 +45,18 @@ class FeaturePipelineTests(unittest.TestCase):
         self.assertAlmostEqual(features.loc[0, "wind_v"], -10.0, places=6)
         self.assertEqual(features.loc[0, "timestamp_iso"], "2026-01-01T00:00:00Z")
 
+    def test_wind_direction_uses_integer_degrees_for_feature_store_schema(self):
+        observations = self.observations.assign(wind_direction=33.7)
+        features = engineer_features(observations)
+
+        self.assertEqual(str(features["wind_direction"].dtype), "Int64")
+        self.assertEqual(features.loc[0, "wind_direction"], 34)
+        self.assertAlmostEqual(
+            features.loc[0, "wind_u"],
+            -10 * np.sin(np.deg2rad(34)),
+            places=6,
+        )
+
     def test_targets_are_shifted_24_hours_and_keep_tail_unlabeled(self):
         targets = create_targets(engineer_features(self.observations))
 

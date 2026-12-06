@@ -224,7 +224,9 @@ def engineer_features(observations: pd.DataFrame) -> pd.DataFrame:
     for metric in BASE_WEATHER_METRICS:
         if metric not in frame:
             frame[metric] = np.nan
-    wind_rad = np.deg2rad(pd.to_numeric(frame["wind_direction"], errors="coerce"))
+    wind_direction = pd.to_numeric(frame["wind_direction"], errors="coerce").round()
+    frame["wind_direction"] = wind_direction.astype("Int64")
+    wind_rad = np.deg2rad(wind_direction.to_numpy(dtype=float, na_value=np.nan))
     speed = pd.to_numeric(frame["wind_speed"], errors="coerce")
     frame["wind_u"] = -speed * np.sin(wind_rad)
     frame["wind_v"] = -speed * np.cos(wind_rad)
