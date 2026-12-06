@@ -45,17 +45,21 @@ def get_feature_group(name: str = FEATURE_GROUP_NAME, version: int = FEATURE_GRO
 
     fs = project.get_feature_store()
     try:
-        return fs.get_feature_group(name=name, version=version)
+        group = fs.get_feature_group(name=name, version=version)
     except RestAPIError as exc:
         if primary_key is None or exc.response.status_code != RestAPIError.STATUS_CODE_NOT_FOUND:
             raise
-        return fs.create_feature_group(
-            name=name,
-            version=version,
-            primary_key=primary_key,
-            online_enabled=False,
-            description=f"AgentWeather {name} records",
-        )
+        group = None
+    if group is not None or primary_key is None:
+        return group
+    logger.info("Creating Hopsworks feature group %s v%s.", name, version)
+    return fs.create_feature_group(
+        name=name,
+        version=version,
+        primary_key=primary_key,
+        online_enabled=False,
+        description=f"AgentWeather {name} records",
+    )
 
 
 def insert_frame(frame: pd.DataFrame, name: str = FEATURE_GROUP_NAME,
@@ -84,7 +88,8 @@ def read_frame(name: str = FEATURE_GROUP_NAME, version: int = FEATURE_GROUP_VERS
         logger.info("Hopsworks feature group %s v%s does not exist yet.", name, version)
         return pd.DataFrame() if missing_as_empty else None
     if group is None:
-        return None
+        logger.info("Hopsworks feature group %s v%s does not exist yet.", name, version)
+        return pd.DataFrame() if missing_as_empty else None
     try:
         return group.read()
     except requests.RequestException as exc:

@@ -2,7 +2,7 @@ import unittest
 import os
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from unittest.mock import patch
+from unittest.mock import MagicMock, patch
 
 import numpy as np
 import pandas as pd
@@ -14,7 +14,7 @@ from src.backfill import create_targets, ensure_training_data
 from src.fetch_and_features import (
     _openweather_hourly, engineer_features, fetch_live_observations,
 )
-from src.hopsworks_utils import get_project, read_frame
+from src.hopsworks_utils import get_feature_group, get_project, read_frame
 
 
 class FeaturePipelineTests(unittest.TestCase):
@@ -172,6 +172,34 @@ class MissingFeatureGroupTests(unittest.TestCase):
         error = self._api_error(404)
         with patch("src.hopsworks_utils.get_feature_group", side_effect=error):
             self.assertTrue(read_frame(missing_as_empty=True).empty)
+
+    def test_missing_group_returned_as_none_can_be_created_for_backfill(self):
+        project = MagicMock()
+        group = object()
+        feature_store = project.get_feature_store.return_value
+        feature_store.get_feature_group.return_value = None
+        feature_store.create_feature_group.return_value = group
+
+        with patch("src.hopsworks_utils.get_project", return_value=project):
+            created = get_feature_group(
+                name="weather_features",
+                version=1,
+                primary_key=["timestamp"],
+            )
+
+        self.assertIs(created, group)
+        feature_store.create_feature_group.assert_called_once_with(
+            name="weather_features",
+            version=1,
+            primary_key=["timestamp"],
+            online_enabled=False,
+            description="AgentWeather weather_features records",
+        )
+
+    def test_missing_group_returned_as_none_obeys_empty_option(self):
+        with patch("src.hopsworks_utils.get_feature_group", return_value=None):
+            self.assertTrue(read_frame(missing_as_empty=True).empty)
+            self.assertIsNone(read_frame())
 
     def test_unexpected_feature_group_error_is_not_silenced(self):
         error = self._api_error(500)
