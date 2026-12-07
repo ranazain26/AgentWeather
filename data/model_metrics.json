@@ -67,16 +67,16 @@
     {
       "model_family": "Random Forest",
       "metric": "aqi",
-      "rmse": 56.84729553266335,
+      "rmse": 56.84729553266336,
       "mae": 47.42125334252488,
-      "r2": -0.1771616003268972,
+      "r2": -0.17716160032689743,
       "validation_rows": 428
     },
     {
       "model_family": "Random Forest",
       "metric": "temperature",
-      "rmse": 1.0729898660791426,
-      "mae": 0.7871198114297621,
+      "rmse": 1.0729898660791428,
+      "mae": 0.7871198114297622,
       "r2": 0.9165690732130813,
       "validation_rows": 428
     },
@@ -107,8 +107,8 @@
     {
       "model_family": "Random Forest",
       "metric": "uv_index",
-      "rmse": 0.02997967911245054,
-      "mae": 0.016543110281829407,
+      "rmse": 0.029979679112450554,
+      "mae": 0.016543110281829414,
       "r2": 0.9998012840045477,
       "validation_rows": 428
     },
@@ -116,14 +116,14 @@
       "model_family": "Random Forest",
       "metric": "wind_speed",
       "rmse": 2.0821300839848873,
-      "mae": 1.6944270137065063,
+      "mae": 1.6944270137065067,
       "r2": -0.20537949113068987,
       "validation_rows": 428
     },
     {
       "model_family": "Random Forest",
       "metric": "wind_direction",
-      "rmse": 80.38477991731327,
+      "rmse": 80.38477991731325,
       "mae": 65.68994769505801,
       "r2": -1.1013304176007295,
       "validation_rows": 428
@@ -140,7 +140,7 @@
       "model_family": "LSTM",
       "metric": "temperature",
       "rmse": 16.506181716918945,
-      "mae": 16.1064395904541,
+      "mae": 16.10643768310547,
       "r2": -18.74372100830078,
       "validation_rows": 428
     },
@@ -148,7 +148,7 @@
       "model_family": "LSTM",
       "metric": "precipitation_mm",
       "rmse": 0.1323973685503006,
-      "mae": 0.07747544348239899,
+      "mae": 0.07747545093297958,
       "r2": -1.5600700378417969,
       "validation_rows": 428
     },
@@ -180,7 +180,7 @@
       "model_family": "LSTM",
       "metric": "wind_speed",
       "rmse": 2.4369194507598877,
-      "mae": 1.9024752378463745,
+      "mae": 1.902475118637085,
       "r2": -0.6511648893356323,
       "validation_rows": 428
     },
@@ -195,9 +195,9 @@
     {
       "model_family": "SARIMAX",
       "metric": "aqi",
-      "rmse": 136.81642150878906,
-      "mae": 115.58030700683594,
-      "r2": -5.818563938140869,
+      "rmse": 136.81640625,
+      "mae": 115.5802993774414,
+      "r2": -5.8185625076293945,
       "validation_rows": 428
     },
     {
@@ -235,9 +235,9 @@
     {
       "model_family": "SARIMAX",
       "metric": "uv_index",
-      "rmse": 0.04644418880343437,
-      "mae": 0.024872593581676483,
-      "r2": 0.9995231032371521,
+      "rmse": 0.04646051302552223,
+      "mae": 0.02487962692975998,
+      "r2": 0.9995227456092834,
       "validation_rows": 428
     },
     {
@@ -270,6 +270,6 @@
     "model_family": "24h Naive Baseline",
     "validation_rmse": 19.14839373401487,
     "promoted": false,
-    "updated_at": "2026-12-07T06:37:01.460140+00:00"
+    "updated_at": "2026-12-07T10:58:45.592122+00:00"
   }
 }
