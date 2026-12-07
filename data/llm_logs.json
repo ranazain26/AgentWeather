@@ -115,5 +115,23 @@
     "latency_ms": 1364.01,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-07T20:36:52.985684+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=164.0 (high), humidity=86.0 (high), aqi=164.0 (high), humidity=87.0 (high), aqi=165.0 (high), humidity=87.0 (high), aqi=165.0 (high), humidity=87.0 (high)",
+    "response": "**Lahore Weather Hazard Guidance \u2013 Today**  \n*Air Quality Index (AQI): 164\u2011165\u202f (Unhealthy for Sensitive Groups)  \n*Relative Humidity: 86\u201187\u202f% (Very high \u2013 heat\u2011related stress possible)*  \n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during the hottest part of the day (12\u202fpm\u20114\u202fpm).  \n- **Close windows** and use air\u2011conditioners or fans on the lowest setting; if you don\u2019t have AC, create cross\u2011ventilation early morning or late evening when AQI is slightly lower.  \n- **Drink water** regularly \u2013 aim for at least 2\u202fL (8 cups) to offset dehydration from high humidity.  \n- **Limit strenuous activity** (exercise, cleaning, cooking with strong fumes). If you must be active, keep it short and take frequent breaks in a cool, well\u2011ventilated area.  \n- **Use a mask** (N95 or equivalent) if you need to go outside for essential travel; a simple cloth mask offers limited protection.  \n- **Check updates** on AQI and heat alerts via local news or a reliable app before heading out.\n\n---\n\n### 2. Sensitive Groups  \n*(People with asthma, COPD, heart disease, diabetes, older adults, children, pregnant women, and anyone who feels unwell in polluted or humid conditions.)*  \n- **Stay indoors** in an air\u2011conditioned or well\u2011filtered space for the majority of the day.  \n- **Keep medication** (inhalers, heart meds, etc.) within easy reach; have a",
+    "latency_ms": 1261.67,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-07T20:38:11.234014+00:00",
+    "agent_name": "weather_report_agent",
+    "prompt": "Write a concise news-style weather broadcast for Lahore, Pakistan for the next 24 hours. Mention practical implications, avoid inventing details, and use the provided forecast only: {\"aqi\": {\"min\": 158.0, \"max\": 165.0}, \"temperature\": {\"min\": 10.0, \"max\": 19.3}, \"precipitation_mm\": {\"min\": 0.0, \"max\": 0.0}, \"rain_probability\": {\"min\": 0.0, \"max\": 0.0}, \"humidity\": {\"min\": 49.0, \"max\": 87.0}, \"uv_index\": {\"min\": 0.0, \"max\": 3.7}, \"wind_speed\": {\"min\": 2.3, \"max\": 7.1}, \"wind_direction\": {\"min\": 9.0, \"max\": 356.0}}",
+    "response": "**Lahore Weather Update \u2013 Next 24 Hours**\n\n- **Temperature:** A cool day ahead with lows around 10\u202f\u00b0C and highs reaching 19.3\u202f\u00b0C. Dress in layers; a light jacket will be comfortable for most of the afternoon.\n- **Precipitation:** No rain expected (0\u202fmm) and the chance of showers remains at 0\u202f%. Outdoor plans can proceed without weather\u2011related interruptions.\n- **Humidity:** Levels will swing between 49\u202f% and 87\u202f%, feeling drier in the morning and more humid by evening. Keep a water bottle handy if you\u2019ll be out later.\n- **Wind:** Light to moderate breezes from a broad range of directions, with speeds from 2.3\u202fkm/h up to 7.1\u202fkm/h. No impact on travel or outdoor activities.\n- **UV Index:** Low, ranging from 0 to 3.7. Sun protection is optional but advisable for prolonged exposure.\n- **Air Quality:** AQI stays between 158 and 165 \u2013 classified as \u201cunhealthy for sensitive groups.\u201d Residents with asthma, respiratory conditions, the elderly, and children should limit strenuous outdoor exertion and consider wearing masks when outside.\n\n**Practical Takeaway:** Expect a cool, dry day with clean skies but poor air quality. Dress warmly",
+    "latency_ms": 1165.98,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
