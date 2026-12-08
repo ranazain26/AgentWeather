@@ -133,5 +133,14 @@
     "latency_ms": 1165.98,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-08T07:04:53.104330+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=164.0 (high), aqi=163.0 (high), aqi=162.0 (high), aqi=161.0 (high), aqi=161.0 (high), aqi=159.0 (high), aqi=164.0 (high), aqi=158.0 (high)",
+    "response": "**Lahore Air\u2011Quality Hazard Guidance (AQI\u202f\u2248\u202f158\u2011164\u202f=\u202f\u201cHigh\u201d)**\n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during peak traffic hours (7\u201110\u202fam, 5\u20118\u202fpm).\n- Keep windows and doors **closed**; use air\u2011conditioners or fans on \u201crecirculate\u201d mode if available.\n- If you must go outside, wear a **proper N95/KN95 mask** (or any mask that filters fine particles).\n- **Limit strenuous activity** (running, cycling, heavy cleaning) until the AQI improves.\n- **Check updates** on local air\u2011quality apps or news every 3\u20114\u202fhours.\n\n### 2. Sensitive Groups  \n*(children, elderly, pregnant women, people with asthma, COPD, heart disease, diabetes, or other chronic conditions)*\n- **Remain indoors** in a well\u2011ventilated but filtered space; consider using a portable HEPA air purifier if you have one.\n- Keep **doors and windows shut**; avoid using gas stoves or incense that add pollutants.\n- **Wear an N95/KN95 mask** if you need to step outside for essential reasons (medical visits, medication pick\u2011up).\n- **Monitor symptoms** (cough, wheeze, chest tightness, rapid heartbeat). If they worsen, seek medical care promptly.\n- **Keep rescue inhalers or prescribed medications** within easy reach; have a backup plan for emergency care.\n\n### 3. Outdoor Workers  \n*(construction, delivery, street vendors, traffic police, etc.)*\n- **Limit exposure**: rotate shifts, take frequent breaks in shaded, indoor, or filtered\u2011air areas.\n- **Wear a certified N95",
+    "latency_ms": 1257.06,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
