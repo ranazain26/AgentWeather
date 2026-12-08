@@ -142,5 +142,23 @@
     "latency_ms": 1257.06,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-08T19:32:11.850094+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=160.0 (high), aqi=160.0 (high), aqi=160.0 (high), aqi=160.0 (high), aqi=159.0 (high), aqi=160.0 (high), humidity=86.0 (high), aqi=160.0 (high)",
+    "response": "**Lahore Weather Hazard Guidance \u2013 High Air Pollution & Humidity**  \n*Current conditions: AQI\u202f\u2248\u202f160\u202f(high), relative humidity\u202f\u2248\u202f86\u202f(high).*\n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during peak traffic hours (8\u202fam\u201110\u202fam, 5\u202fpm\u20117\u202fpm).  \n- Keep windows and doors closed; use air\u2011conditioners or fans on \u201crecirculate\u201d mode if available.  \n- If you must go outside, wear a **N95/KN95 mask** that fits tightly over the nose and mouth.  \n- Limit strenuous activities (running, cycling, heavy housework) until the AQI improves.  \n- Drink plenty of water to stay hydrated in the humid air.  \n- Check local AQI updates (e.g., Pakistan Meteorological Department app) before planning outings.\n\n---\n\n### 2. Sensitive Groups  \n*(children, elderly, pregnant women, people with asthma, COPD, heart disease, diabetes, or other chronic respiratory/cardiovascular conditions)*  \n- **Remain indoors** in a well\u2011sealed room; use an air purifier with a HEPA filter if you have one.  \n- Keep rescue inhalers, nebulizers, or other prescribed medication within easy reach.  \n- If symptoms (cough, wheeze, shortness of breath) worsen, seek medical care promptly.  \n- Avoid outdoor exposure altogether; if unavoidable, wear a **properly fitted N95/KN95 mask** and limit time outside to **\u2264\u202f15\u202fminutes**.  \n- Stay hydrated; consider light, cool meals to reduce heat stress from high humidity.\n\n---\n\n### 3. Outdoor Workers  \n- **Postpone non\u2011essential outdoor tasks** until the AQI drops",
+    "latency_ms": 1275.58,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-08T19:33:56.093321+00:00",
+    "agent_name": "weather_report_agent",
+    "prompt": "Write a concise news-style weather broadcast for Lahore, Pakistan for the next 24 hours. Mention practical implications, avoid inventing details, and use the provided forecast only: {\"aqi\": {\"min\": 152.0, \"max\": 166.0}, \"temperature\": {\"min\": 9.8, \"max\": 19.3}, \"precipitation_mm\": {\"min\": 0.0, \"max\": 0.0}, \"rain_probability\": {\"min\": 0.0, \"max\": 29.0}, \"humidity\": {\"min\": 51.0, \"max\": 86.0}, \"uv_index\": {\"min\": 0.0, \"max\": 3.5}, \"wind_speed\": {\"min\": 0.0, \"max\": 7.0}, \"wind_direction\": {\"min\": 0.0, \"max\": 351.0}}",
+    "response": "**Lahore Weather Update \u2013 Next 24 Hours**\n\n- **Air Quality:** The AQI will stay in the unhealthy\u2011moderate range, hovering between **152 and 166**. Sensitive groups \u2013 children, the elderly and those with respiratory conditions \u2013 should limit prolonged outdoor exposure and consider using masks or staying indoors where possible.\n\n- **Temperature:** Expect a cool day with lows around **9.8\u202f\u00b0C** and highs reaching **19.3\u202f\u00b0C**. Light jackets or sweaters are advisable for early morning and evening, while a light shirt will suffice during the warmest afternoon hours.\n\n- **Precipitation:** No rain is forecasted (**0\u202fmm**), and the chance of showers remains low, with a maximum probability of **29\u202f%**. Outdoor plans can proceed without concern for wet conditions.\n\n- **Humidity:** Moisture levels will vary from **51\u202f%** in the morning to **86\u202f%** by night, making the evening feel more muggy. Ventilation in homes and workplaces may be needed to maintain comfort.\n\n- **UV Index:** UV radiation will be weak, ranging from **0 to 3.5**. Sun protection is optional but a light sunscreen can be used if you\u2019ll be outdoors for extended periods.\n\n- **Wind:** Light breezes are expected, with speeds between **0 and 7\u202fkm/h**. Wind direction will shift throughout the day, ranging up to **351\u00b0** (north\u2011northwest). No significant wind\u2011related disruptions are anticipated.\n\n**Practical Takeaway:** Dress in layers for a comfortable day, keep indoor air quality in mind due to elevated AQI, and enjoy the dry, mild",
+    "latency_ms": 1176.99,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
