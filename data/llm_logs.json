@@ -160,5 +160,14 @@
     "latency_ms": 1176.99,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-09T04:38:10.521623+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=161.0 (high), aqi=161.0 (high), aqi=161.0 (high), aqi=161.0 (high), aqi=161.0 (high), aqi=161.0 (high), aqi=161.0 (high), aqi=162.0 (high)",
+    "response": "**Lahore Air\u2011Quality Alert \u2013 AQI\u202f\u2248\u202f161\u202f(High)**  \n*Current conditions indicate a \u201chigh\u201d level of fine particulate matter (PM2.5). Health effects can begin to appear, especially for people with pre\u2011existing respiratory or heart conditions.*\n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during peak traffic hours (7\u201110\u202fam, 5\u20118\u202fpm).  \n- Keep windows and doors closed; use air\u2011conditioners or fans on \u201crecirculate\u201d mode if available.  \n- If you must go outside, wear a **N95/KN95 mask** that fits tightly over the nose and mouth.  \n- **Limit strenuous activity** (running, cycling, heavy cleaning) until the AQI improves.  \n- **Check updates** every 2\u20113\u202fhours on the Pakistan Met\u2011Office or a reliable AQI app.  \n- Keep **hydrated** and avoid smoking or burning incense/wood indoors.\n\n---\n\n### 2. Sensitive Groups  \n*(Children, seniors, pregnant people, and anyone with asthma, COPD, heart disease, or other chronic respiratory conditions)*  \n- **Stay indoors** and avoid any outdoor exposure if possible.  \n- Keep **air\u2011purifiers** running on the highest setting; if none are available, place a damp cloth over a fan to filter some particles.  \n- Use **prescribed inhalers or medications** as directed;",
+    "latency_ms": 1171.11,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
