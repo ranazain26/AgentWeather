@@ -26,6 +26,8 @@ const METRICS = [
   { key: "uv_index", label: "UV index", unit: "UV", icon: Sun, color: "#facc15", decimals: 1 },
   { key: "wind_speed", label: "Wind speed", unit: "km/h", icon: Wind, color: "#4ade80", decimals: 1 },
 ];
+const RAW_DATA_URL = "https://raw.githubusercontent.com/ranazain26/AgentWeather/main/data";
+const LOCAL_API_HOSTS = new Set(["localhost", "127.0.0.1"]);
 const fmt = (value, decimals = 0) => Number.isFinite(Number(value)) ? Number(value).toFixed(decimals) : "—";
 const timeLabel = (iso) => iso ? new Date(iso).toLocaleTimeString("en-PK", { hour: "2-digit", minute: "2-digit", timeZone: "Asia/Karachi" }) : "—";
 const dateLabel = (iso) => iso ? new Date(iso).toLocaleDateString("en-PK", { weekday: "short", day: "numeric", month: "short", timeZone: "Asia/Karachi" }) : "—";
@@ -34,6 +36,51 @@ async function getApi(path) {
   const response = await fetch(path);
   if (!response.ok) throw new Error(`${path}: ${response.status}`);
   return response.json();
+}
+
+async function getRawData(filename) {
+  const url = `${RAW_DATA_URL}/${filename}`;
+  const response = await fetch(url, { cache: "no-store" });
+  if (!response.ok) throw new Error(`${filename}: ${response.status}`);
+  return response.json();
+}
+
+async function loadDashboard() {
+  if (LOCAL_API_HOSTS.has(window.location.hostname)) {
+    const [overview, agents, eda, drift, logs] = await Promise.all([
+      getApi("/api/overview"), getApi("/api/agents"), getApi("/api/eda-shap"),
+      getApi("/api/drift"), getApi("/api/logs"),
+    ]);
+    return { overview, agents, eda, drift, logs };
+  }
+
+  const [cache, modelMetrics, edaSummary, forecastLedger, driftLogs, llmLogs] = await Promise.all([
+    getRawData("dashboard_cache.json"),
+    getRawData("model_metrics.json"),
+    getRawData("eda_shap_summary.json"),
+    getRawData("forecast_ledger.json"),
+    getRawData("drift_logs.json"),
+    getRawData("llm_logs.json"),
+  ]);
+  return {
+    overview: {
+      city: "Lahore, Pakistan",
+      timezone: "Asia/Karachi",
+      forecasts: cache.forecasts || [],
+      news_report: cache.news_report,
+      updated_at: cache.updated_at,
+    },
+    agents: {
+      alerts: cache.alerts || [],
+      forecast_ledger: forecastLedger,
+    },
+    eda: { eda: edaSummary, model_metrics: modelMetrics },
+    drift: { events: driftLogs.length ? driftLogs : (cache.drift_logs || []) },
+    logs: {
+      calls: llmLogs,
+      failures: cache.failures || llmLogs.filter((log) => log.status === "failed"),
+    },
+  };
 }
 
 function App() {
@@ -45,11 +92,8 @@ function App() {
 
   useEffect(() => {
     let active = true;
-    Promise.all([
-      getApi("/api/overview"), getApi("/api/agents"), getApi("/api/eda-shap"),
-      getApi("/api/drift"), getApi("/api/logs"),
-    ]).then(([overview, agents, eda, drift, logs]) => {
-      if (active) setData({ overview, agents, eda, drift, logs });
+    loadDashboard().then((dashboard) => {
+      if (active) setData(dashboard);
     }).catch((err) => {
       if (active) setError(err.message || "Unable to load dashboard data");
     }).finally(() => active && setLoading(false));
