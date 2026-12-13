@@ -1,1037 +1,5 @@
 [
   {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_v",
-    "drift_type": "KS",
-    "score": 0.3407557354925776,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_v",
-    "drift_type": "PSI",
-    "score": 2.7174935322540312,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "hour_sin",
-    "drift_type": "KS",
-    "score": 0.0025303643724696357,
-    "threshold": 0.2,
-    "action_taken": "monitor"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "hour_sin",
-    "drift_type": "PSI",
-    "score": 2.7355556943864875e-05,
-    "threshold": 0.2,
-    "action_taken": "monitor"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "hour_cos",
-    "drift_type": "KS",
-    "score": 0.0006747638326585695,
-    "threshold": 0.2,
-    "action_taken": "monitor"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "hour_cos",
-    "drift_type": "PSI",
-    "score": 6.267400187020848e-06,
-    "threshold": 0.2,
-    "action_taken": "monitor"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "month_sin",
-    "drift_type": "KS",
-    "score": 0.9073324336482231,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "month_sin",
-    "drift_type": "PSI",
-    "score": 9.074682758845704,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "month_cos",
-    "drift_type": "KS",
-    "score": 0.9073324336482231,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "month_cos",
-    "drift_type": "PSI",
-    "score": 7.859095329884957,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "day_of_week",
-    "drift_type": "KS",
-    "score": 0.42105263157894735,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "day_of_week",
-    "drift_type": "PSI",
-    "score": 9.569625934026634,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "is_weekend",
-    "drift_type": "KS",
-    "score": 0.2807017543859649,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "is_weekend",
-    "drift_type": "PSI",
-    "score": 0.0,
-    "threshold": 0.2,
-    "action_taken": "monitor"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "aqi_lag_1h",
-    "drift_type": "KS",
-    "score": 0.42290351668169524,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "aqi_lag_1h",
-    "drift_type": "PSI",
-    "score": 5.367797641097648,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "aqi_lag_3h",
-    "drift_type": "KS",
-    "score": 0.42391304347826086,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "aqi_lag_3h",
-    "drift_type": "PSI",
-    "score": 6.857442273636298,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "aqi_rolling_mean_6h",
-    "drift_type": "KS",
-    "score": 0.45209176788124156,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "aqi_rolling_mean_6h",
-    "drift_type": "PSI",
-    "score": 6.532402795287998,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "aqi_rolling_std_24h",
-    "drift_type": "KS",
-    "score": 0.5154633378317589,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "aqi_rolling_std_24h",
-    "drift_type": "PSI",
-    "score": 7.132598004255475,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "aqi_diff_1h",
-    "drift_type": "KS",
-    "score": 0.32276203328834907,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "aqi_diff_1h",
-    "drift_type": "PSI",
-    "score": 0.8455163660703324,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "temperature_lag_1h",
-    "drift_type": "KS",
-    "score": 0.7218214607754734,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "temperature_lag_1h",
-    "drift_type": "PSI",
-    "score": 9.06151605904841,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "temperature_lag_3h",
-    "drift_type": "KS",
-    "score": 0.7250905797101449,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "temperature_lag_3h",
-    "drift_type": "PSI",
-    "score": 8.974121320907393,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "temperature_rolling_mean_6h",
-    "drift_type": "KS",
-    "score": 0.7912730544309492,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "temperature_rolling_mean_6h",
-    "drift_type": "PSI",
-    "score": 9.33574645248227,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "temperature_rolling_std_24h",
-    "drift_type": "KS",
-    "score": 0.36600314889788577,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "temperature_rolling_std_24h",
-    "drift_type": "PSI",
-    "score": 2.7413033019498934,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "temperature_diff_1h",
-    "drift_type": "KS",
-    "score": 0.14265632028789924,
-    "threshold": 0.2,
-    "action_taken": "monitor"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "temperature_diff_1h",
-    "drift_type": "PSI",
-    "score": 0.33035418305242314,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "precipitation_mm_lag_1h",
-    "drift_type": "KS",
-    "score": 0.2597130199553064,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "precipitation_mm_lag_1h",
-    "drift_type": "PSI",
-    "score": 0.0,
-    "threshold": 0.2,
-    "action_taken": "monitor"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "precipitation_mm_lag_3h",
-    "drift_type": "KS",
-    "score": 0.2408773291925466,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "precipitation_mm_lag_3h",
-    "drift_type": "PSI",
-    "score": 0.0,
-    "threshold": 0.2,
-    "action_taken": "monitor"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "precipitation_mm_rolling_mean_6h",
-    "drift_type": "KS",
-    "score": 0.48841655420602786,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "precipitation_mm_rolling_mean_6h",
-    "drift_type": "PSI",
-    "score": 1.1184673695700131,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "precipitation_mm_rolling_std_24h",
-    "drift_type": "KS",
-    "score": 0.3221434997750787,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "precipitation_mm_rolling_std_24h",
-    "drift_type": "PSI",
-    "score": 1.5591606344417108,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "precipitation_mm_diff_1h",
-    "drift_type": "KS",
-    "score": 0.1799932523616734,
-    "threshold": 0.2,
-    "action_taken": "monitor"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "precipitation_mm_diff_1h",
-    "drift_type": "PSI",
-    "score": 0.3662782609898031,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "rain_probability_lag_1h",
-    "drift_type": "KS",
-    "score": 0.6030305406359039,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "rain_probability_lag_1h",
-    "drift_type": "PSI",
-    "score": 0.0,
-    "threshold": 0.2,
-    "action_taken": "monitor"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "rain_probability_lag_3h",
-    "drift_type": "KS",
-    "score": 0.5220626293995859,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "rain_probability_lag_3h",
-    "drift_type": "PSI",
-    "score": 0.0,
-    "threshold": 0.2,
-    "action_taken": "monitor"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "rain_probability_rolling_mean_6h",
-    "drift_type": "KS",
-    "score": 0.774966261808367,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "rain_probability_rolling_mean_6h",
-    "drift_type": "PSI",
-    "score": 0.89349755644271,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "rain_probability_rolling_std_24h",
-    "drift_type": "KS",
-    "score": 0.6785312640575798,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "rain_probability_rolling_std_24h",
-    "drift_type": "PSI",
-    "score": 2.5373196780020137,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "rain_probability_diff_1h",
-    "drift_type": "KS",
-    "score": 0.43809041835357626,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "rain_probability_diff_1h",
-    "drift_type": "PSI",
-    "score": 1.4923942857152486,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "humidity_lag_1h",
-    "drift_type": "KS",
-    "score": 0.23626847532050024,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "humidity_lag_1h",
-    "drift_type": "PSI",
-    "score": 1.627594482034588,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "humidity_lag_3h",
-    "drift_type": "KS",
-    "score": 0.25957556935817805,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "humidity_lag_3h",
-    "drift_type": "PSI",
-    "score": 1.8340848923062756,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "humidity_rolling_mean_6h",
-    "drift_type": "KS",
-    "score": 0.3125843454790823,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "humidity_rolling_mean_6h",
-    "drift_type": "PSI",
-    "score": 5.3433944076006,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "humidity_rolling_std_24h",
-    "drift_type": "KS",
-    "score": 0.5530251911830859,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "humidity_rolling_std_24h",
-    "drift_type": "PSI",
-    "score": 10.524452724752493,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "humidity_diff_1h",
-    "drift_type": "KS",
-    "score": 0.2505623031938821,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "humidity_diff_1h",
-    "drift_type": "PSI",
-    "score": 2.2671801796891153,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "uv_index_lag_1h",
-    "drift_type": "KS",
-    "score": 0.2908025247971145,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "uv_index_lag_1h",
-    "drift_type": "PSI",
-    "score": 2.4480940131302953,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "uv_index_lag_3h",
-    "drift_type": "KS",
-    "score": 0.27309782608695654,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "uv_index_lag_3h",
-    "drift_type": "PSI",
-    "score": 2.3649000310235144,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "uv_index_rolling_mean_6h",
-    "drift_type": "KS",
-    "score": 0.3247863247863248,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "uv_index_rolling_mean_6h",
-    "drift_type": "PSI",
-    "score": 3.574781204606925,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "uv_index_rolling_std_24h",
-    "drift_type": "KS",
-    "score": 0.9698605488079173,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "uv_index_rolling_std_24h",
-    "drift_type": "PSI",
-    "score": 12.426828305381191,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "uv_index_diff_1h",
-    "drift_type": "KS",
-    "score": 0.1592442645074224,
-    "threshold": 0.2,
-    "action_taken": "monitor"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "uv_index_diff_1h",
-    "drift_type": "PSI",
-    "score": 2.384631887787464,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_speed_lag_1h",
-    "drift_type": "KS",
-    "score": 0.1473909122985847,
-    "threshold": 0.2,
-    "action_taken": "monitor"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_speed_lag_1h",
-    "drift_type": "PSI",
-    "score": 1.1624222860517317,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_speed_lag_3h",
-    "drift_type": "KS",
-    "score": 0.16757246376811594,
-    "threshold": 0.2,
-    "action_taken": "monitor"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_speed_lag_3h",
-    "drift_type": "PSI",
-    "score": 1.317179848498093,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_speed_rolling_mean_6h",
-    "drift_type": "KS",
-    "score": 0.3821974808816914,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_speed_rolling_mean_6h",
-    "drift_type": "PSI",
-    "score": 4.121756758642357,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_speed_rolling_std_24h",
-    "drift_type": "KS",
-    "score": 0.39153171390013497,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_speed_rolling_std_24h",
-    "drift_type": "PSI",
-    "score": 3.268254946403003,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_speed_diff_1h",
-    "drift_type": "KS",
-    "score": 0.25146198830409355,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_speed_diff_1h",
-    "drift_type": "PSI",
-    "score": 1.8671187316002473,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_u_lag_1h",
-    "drift_type": "KS",
-    "score": 0.21754812404437998,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_u_lag_1h",
-    "drift_type": "PSI",
-    "score": 2.4796504904900876,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_u_lag_3h",
-    "drift_type": "KS",
-    "score": 0.3183876811594203,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_u_lag_3h",
-    "drift_type": "PSI",
-    "score": 2.585346945747887,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_u_rolling_mean_6h",
-    "drift_type": "KS",
-    "score": 0.3245051731893837,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_u_rolling_mean_6h",
-    "drift_type": "PSI",
-    "score": 5.33232647002392,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_u_rolling_std_24h",
-    "drift_type": "KS",
-    "score": 0.41340530814215026,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_u_rolling_std_24h",
-    "drift_type": "PSI",
-    "score": 6.4677988254662955,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_u_diff_1h",
-    "drift_type": "KS",
-    "score": 0.15862573099415206,
-    "threshold": 0.2,
-    "action_taken": "monitor"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_u_diff_1h",
-    "drift_type": "PSI",
-    "score": 1.4342001280639658,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_v_lag_1h",
-    "drift_type": "KS",
-    "score": 0.33839730270121926,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_v_lag_1h",
-    "drift_type": "PSI",
-    "score": 2.8016425320040046,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_v_lag_3h",
-    "drift_type": "KS",
-    "score": 0.3359860248447205,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_v_lag_3h",
-    "drift_type": "PSI",
-    "score": 2.597129986555519,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_v_rolling_mean_6h",
-    "drift_type": "KS",
-    "score": 0.4582208726945569,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_v_rolling_mean_6h",
-    "drift_type": "PSI",
-    "score": 2.9539052910009156,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_v_rolling_std_24h",
-    "drift_type": "KS",
-    "score": 0.39288124156545207,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_v_rolling_std_24h",
-    "drift_type": "PSI",
-    "score": 4.242087329972624,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_v_diff_1h",
-    "drift_type": "KS",
-    "score": 0.24578272604588394,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_v_diff_1h",
-    "drift_type": "PSI",
-    "score": 4.046350392825152,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "aqi",
-    "drift_type": "model_rmse",
-    "score": 13.813037319865606,
-    "threshold": 53.09166078673239,
-    "action_taken": "monitor"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "temperature",
-    "drift_type": "model_rmse",
-    "score": 2.289658271445763,
-    "threshold": 1.0167802098571275,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "precipitation_mm",
-    "drift_type": "model_rmse",
-    "score": 0.5970762095411272,
-    "threshold": 0.13564487744745832,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "rain_probability",
-    "drift_type": "model_rmse",
-    "score": 39.033959573684044,
-    "threshold": 24.16841222614159,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "humidity",
-    "drift_type": "model_rmse",
-    "score": 23.49148782005942,
-    "threshold": 7.3219220990324025,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "uv_index",
-    "drift_type": "model_rmse",
-    "score": 0.32901367752724203,
-    "threshold": 0.020010280398163986,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_speed",
-    "drift_type": "model_rmse",
-    "score": 3.2857558034644025,
-    "threshold": 2.8764599120551386,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-10T08:12:19.958344+00:00",
-    "metric": "wind_direction",
-    "drift_type": "model_rmse",
-    "score": 65.58010369006746,
-    "threshold": 102.85304694848443,
-    "action_taken": "monitor"
-  },
-  {
-    "timestamp": "2026-12-10T08:14:25.815424+00:00",
-    "metric": "training_workflow",
-    "drift_type": "workflow_dispatch",
-    "score": 1.0,
-    "threshold": 0.0,
-    "action_taken": "dispatched"
-  },
-  {
-    "timestamp": "2026-12-11T02:31:29.390791+00:00",
-    "metric": "aqi",
-    "drift_type": "KS",
-    "score": 0.6852409638554217,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-11T02:31:29.390791+00:00",
-    "metric": "aqi",
-    "drift_type": "PSI",
-    "score": 8.041674633548674,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-11T02:31:29.390791+00:00",
-    "metric": "temperature",
-    "drift_type": "KS",
-    "score": 0.890673806336457,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-11T02:31:29.390791+00:00",
-    "metric": "temperature",
-    "drift_type": "PSI",
-    "score": 11.068046613096536,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-11T02:31:29.390791+00:00",
-    "metric": "precipitation_mm",
-    "drift_type": "KS",
-    "score": 0.2035921463632307,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-11T02:31:29.390791+00:00",
-    "metric": "precipitation_mm",
-    "drift_type": "PSI",
-    "score": 0.0,
-    "threshold": 0.2,
-    "action_taken": "monitor"
-  },
-  {
-    "timestamp": "2026-12-11T02:31:29.390791+00:00",
-    "metric": "rain_probability",
-    "drift_type": "KS",
-    "score": 0.6471999107541276,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-11T02:31:29.390791+00:00",
-    "metric": "rain_probability",
-    "drift_type": "PSI",
-    "score": 0.0,
-    "threshold": 0.2,
-    "action_taken": "monitor"
-  },
-  {
-    "timestamp": "2026-12-11T02:31:29.390791+00:00",
-    "metric": "humidity",
-    "drift_type": "KS",
-    "score": 0.7037037037037037,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-11T02:31:29.390791+00:00",
-    "metric": "humidity",
-    "drift_type": "PSI",
-    "score": 8.863553584145453,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-11T02:31:29.390791+00:00",
-    "metric": "uv_index",
-    "drift_type": "KS",
-    "score": 0.3132530120481928,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-11T02:31:29.390791+00:00",
-    "metric": "uv_index",
-    "drift_type": "PSI",
-    "score": 3.629773487290593,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-11T02:31:29.390791+00:00",
-    "metric": "wind_speed",
-    "drift_type": "KS",
-    "score": 0.6725792057117358,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-11T02:31:29.390791+00:00",
-    "metric": "wind_speed",
-    "drift_type": "PSI",
-    "score": 6.557123557904053,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-11T02:31:29.390791+00:00",
-    "metric": "wind_u",
-    "drift_type": "KS",
-    "score": 0.5927041499330656,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
-    "timestamp": "2026-12-11T02:31:29.390791+00:00",
-    "metric": "wind_u",
-    "drift_type": "PSI",
-    "score": 5.31723256388038,
-    "threshold": 0.2,
-    "action_taken": "retraining_triggered"
-  },
-  {
     "timestamp": "2026-12-11T02:31:29.390791+00:00",
     "metric": "wind_v",
     "drift_type": "KS",
@@ -3993,6 +2961,1038 @@
   },
   {
     "timestamp": "2026-12-12T10:38:59.114107+00:00",
+    "metric": "training_workflow",
+    "drift_type": "workflow_dispatch",
+    "score": 1.0,
+    "threshold": 0.0,
+    "action_taken": "dispatched"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "aqi",
+    "drift_type": "KS",
+    "score": 0.43845565749235477,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "aqi",
+    "drift_type": "PSI",
+    "score": 9.249633719268585,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "temperature",
+    "drift_type": "KS",
+    "score": 0.7868064657055482,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "temperature",
+    "drift_type": "PSI",
+    "score": 9.441674794056585,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "precipitation_mm",
+    "drift_type": "KS",
+    "score": 0.05067715159458279,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "precipitation_mm",
+    "drift_type": "PSI",
+    "score": 0.0,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "rain_probability",
+    "drift_type": "KS",
+    "score": 0.07208387942332896,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "rain_probability",
+    "drift_type": "PSI",
+    "score": 0.0,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "humidity",
+    "drift_type": "KS",
+    "score": 0.3712865880297073,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "humidity",
+    "drift_type": "PSI",
+    "score": 1.5527222669752692,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "uv_index",
+    "drift_type": "KS",
+    "score": 0.2564438619484491,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "uv_index",
+    "drift_type": "PSI",
+    "score": 2.3847087016305295,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_speed",
+    "drift_type": "KS",
+    "score": 0.23367190913062472,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_speed",
+    "drift_type": "PSI",
+    "score": 1.601543927089278,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_u",
+    "drift_type": "KS",
+    "score": 0.5261577107907384,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_u",
+    "drift_type": "PSI",
+    "score": 6.47358810749032,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_v",
+    "drift_type": "KS",
+    "score": 0.3456749672346003,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_v",
+    "drift_type": "PSI",
+    "score": 2.6843398451002507,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "hour_sin",
+    "drift_type": "KS",
+    "score": 0.001474442988204456,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "hour_sin",
+    "drift_type": "PSI",
+    "score": 1.3543883439021723e-05,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "hour_cos",
+    "drift_type": "KS",
+    "score": 0.0015290519877675841,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "hour_cos",
+    "drift_type": "PSI",
+    "score": 1.353856563367461e-05,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "month_sin",
+    "drift_type": "KS",
+    "score": 0.8811708169506335,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "month_sin",
+    "drift_type": "PSI",
+    "score": 8.759697489894215,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "month_cos",
+    "drift_type": "KS",
+    "score": 0.8811708169506335,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "month_cos",
+    "drift_type": "PSI",
+    "score": 7.593477677972674,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "day_of_week",
+    "drift_type": "KS",
+    "score": 0.7238968982088249,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "day_of_week",
+    "drift_type": "PSI",
+    "score": 9.533907501119995,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "is_weekend",
+    "drift_type": "KS",
+    "score": 0.7238968982088249,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "is_weekend",
+    "drift_type": "PSI",
+    "score": 0.0,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "aqi_lag_1h",
+    "drift_type": "KS",
+    "score": 0.4571793454434554,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "aqi_lag_1h",
+    "drift_type": "PSI",
+    "score": 9.221509472690544,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "aqi_lag_3h",
+    "drift_type": "KS",
+    "score": 0.3771050141911069,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "aqi_lag_3h",
+    "drift_type": "PSI",
+    "score": 8.110091406958242,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "aqi_rolling_mean_6h",
+    "drift_type": "KS",
+    "score": 0.48099606815203144,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "aqi_rolling_mean_6h",
+    "drift_type": "PSI",
+    "score": 9.216349322649775,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "aqi_rolling_std_24h",
+    "drift_type": "KS",
+    "score": 0.36828309305373524,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "aqi_rolling_std_24h",
+    "drift_type": "PSI",
+    "score": 5.32298888325405,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "aqi_diff_1h",
+    "drift_type": "KS",
+    "score": 0.1456968108344255,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "aqi_diff_1h",
+    "drift_type": "PSI",
+    "score": 0.1302570509634172,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "temperature_lag_1h",
+    "drift_type": "KS",
+    "score": 0.7895659798334064,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "temperature_lag_1h",
+    "drift_type": "PSI",
+    "score": 9.396373364688422,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "temperature_lag_3h",
+    "drift_type": "KS",
+    "score": 0.7951434878587197,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "temperature_lag_3h",
+    "drift_type": "PSI",
+    "score": 9.38936389196839,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "temperature_rolling_mean_6h",
+    "drift_type": "KS",
+    "score": 0.8239405854084754,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "temperature_rolling_mean_6h",
+    "drift_type": "PSI",
+    "score": 10.564634493253246,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "temperature_rolling_std_24h",
+    "drift_type": "KS",
+    "score": 0.2566076889471385,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "temperature_rolling_std_24h",
+    "drift_type": "PSI",
+    "score": 3.932363394888728,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "temperature_diff_1h",
+    "drift_type": "KS",
+    "score": 0.1374508519003932,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "temperature_diff_1h",
+    "drift_type": "PSI",
+    "score": 0.19699890346189258,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "precipitation_mm_lag_1h",
+    "drift_type": "KS",
+    "score": 0.04997807978956598,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "precipitation_mm_lag_1h",
+    "drift_type": "PSI",
+    "score": 0.0,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "precipitation_mm_lag_3h",
+    "drift_type": "KS",
+    "score": 0.04988962472406181,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "precipitation_mm_lag_3h",
+    "drift_type": "PSI",
+    "score": 0.0,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "precipitation_mm_rolling_mean_6h",
+    "drift_type": "KS",
+    "score": 0.1328090869375273,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "precipitation_mm_rolling_mean_6h",
+    "drift_type": "PSI",
+    "score": 1.2292767404017202,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "precipitation_mm_rolling_std_24h",
+    "drift_type": "KS",
+    "score": 0.27304499781564,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "precipitation_mm_rolling_std_24h",
+    "drift_type": "PSI",
+    "score": 2.348333087456437,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "precipitation_mm_diff_1h",
+    "drift_type": "KS",
+    "score": 0.036260375709917,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "precipitation_mm_diff_1h",
+    "drift_type": "PSI",
+    "score": 0.3820076064442902,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "rain_probability_lag_1h",
+    "drift_type": "KS",
+    "score": 0.07102148180622533,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "rain_probability_lag_1h",
+    "drift_type": "PSI",
+    "score": 0.0,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "rain_probability_lag_3h",
+    "drift_type": "KS",
+    "score": 0.06975717439293598,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "rain_probability_lag_3h",
+    "drift_type": "PSI",
+    "score": 0.0,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "rain_probability_rolling_mean_6h",
+    "drift_type": "KS",
+    "score": 0.16164263870685888,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "rain_probability_rolling_mean_6h",
+    "drift_type": "PSI",
+    "score": 1.597060820893244,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "rain_probability_rolling_std_24h",
+    "drift_type": "KS",
+    "score": 0.2996941896024465,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "rain_probability_rolling_std_24h",
+    "drift_type": "PSI",
+    "score": 2.5592897412873903,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "rain_probability_diff_1h",
+    "drift_type": "KS",
+    "score": 0.03713411970292704,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "rain_probability_diff_1h",
+    "drift_type": "PSI",
+    "score": 0.3921307073963394,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "humidity_lag_1h",
+    "drift_type": "KS",
+    "score": 0.35339191430150774,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "humidity_lag_1h",
+    "drift_type": "PSI",
+    "score": 1.5016355319665253,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "humidity_lag_3h",
+    "drift_type": "KS",
+    "score": 0.35912961210974453,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "humidity_lag_3h",
+    "drift_type": "PSI",
+    "score": 2.658534201003063,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "humidity_rolling_mean_6h",
+    "drift_type": "KS",
+    "score": 0.4394932284840542,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "humidity_rolling_mean_6h",
+    "drift_type": "PSI",
+    "score": 5.370695689836278,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "humidity_rolling_std_24h",
+    "drift_type": "KS",
+    "score": 0.2876256006989952,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "humidity_rolling_std_24h",
+    "drift_type": "PSI",
+    "score": 4.014021191857626,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "humidity_diff_1h",
+    "drift_type": "KS",
+    "score": 0.18359545653123635,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "humidity_diff_1h",
+    "drift_type": "PSI",
+    "score": 0.5276210627753076,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "uv_index_lag_1h",
+    "drift_type": "KS",
+    "score": 0.25734327049539674,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "uv_index_lag_1h",
+    "drift_type": "PSI",
+    "score": 2.3937637580971893,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "uv_index_lag_3h",
+    "drift_type": "KS",
+    "score": 0.25916114790286976,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "uv_index_lag_3h",
+    "drift_type": "PSI",
+    "score": 2.4191013974684026,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "uv_index_rolling_mean_6h",
+    "drift_type": "KS",
+    "score": 0.2979467016164264,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "uv_index_rolling_mean_6h",
+    "drift_type": "PSI",
+    "score": 2.538898075040981,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "uv_index_rolling_std_24h",
+    "drift_type": "KS",
+    "score": 0.9327217125382263,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "uv_index_rolling_std_24h",
+    "drift_type": "PSI",
+    "score": 12.453818043238737,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "uv_index_diff_1h",
+    "drift_type": "KS",
+    "score": 0.1559633027522936,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "uv_index_diff_1h",
+    "drift_type": "PSI",
+    "score": 2.3874854181357072,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_speed_lag_1h",
+    "drift_type": "KS",
+    "score": 0.21495148962125687,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_speed_lag_1h",
+    "drift_type": "PSI",
+    "score": 1.6027539998549647,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_speed_lag_3h",
+    "drift_type": "KS",
+    "score": 0.1707978555660675,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_speed_lag_3h",
+    "drift_type": "PSI",
+    "score": 0.6190970953909599,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_speed_rolling_mean_6h",
+    "drift_type": "KS",
+    "score": 0.2105723023154216,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_speed_rolling_mean_6h",
+    "drift_type": "PSI",
+    "score": 2.6455163654434695,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_speed_rolling_std_24h",
+    "drift_type": "KS",
+    "score": 0.32983835736129313,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_speed_rolling_std_24h",
+    "drift_type": "PSI",
+    "score": 6.4229718481008025,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_speed_diff_1h",
+    "drift_type": "KS",
+    "score": 0.2059305373525557,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_speed_diff_1h",
+    "drift_type": "PSI",
+    "score": 0.4106264059685376,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_u_lag_1h",
+    "drift_type": "KS",
+    "score": 0.5581457408078074,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_u_lag_1h",
+    "drift_type": "PSI",
+    "score": 6.448977686585022,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_u_lag_3h",
+    "drift_type": "KS",
+    "score": 0.5410280668558815,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_u_lag_3h",
+    "drift_type": "PSI",
+    "score": 6.398451730682056,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_u_rolling_mean_6h",
+    "drift_type": "KS",
+    "score": 0.6574923547400612,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_u_rolling_mean_6h",
+    "drift_type": "PSI",
+    "score": 7.828674631053293,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_u_rolling_std_24h",
+    "drift_type": "KS",
+    "score": 0.5223350808213194,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_u_rolling_std_24h",
+    "drift_type": "PSI",
+    "score": 5.213737065610053,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_u_diff_1h",
+    "drift_type": "KS",
+    "score": 0.15399737876802097,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_u_diff_1h",
+    "drift_type": "PSI",
+    "score": 2.5747022307897174,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_v_lag_1h",
+    "drift_type": "KS",
+    "score": 0.38703467205459086,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_v_lag_1h",
+    "drift_type": "PSI",
+    "score": 3.800755878328853,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_v_lag_3h",
+    "drift_type": "KS",
+    "score": 0.3859350362661621,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_v_lag_3h",
+    "drift_type": "PSI",
+    "score": 5.063256260669542,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_v_rolling_mean_6h",
+    "drift_type": "KS",
+    "score": 0.39258409785932724,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_v_rolling_mean_6h",
+    "drift_type": "PSI",
+    "score": 4.0702659775129,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_v_rolling_std_24h",
+    "drift_type": "KS",
+    "score": 0.5743228484054173,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_v_rolling_std_24h",
+    "drift_type": "PSI",
+    "score": 7.805661342808284,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_v_diff_1h",
+    "drift_type": "KS",
+    "score": 0.13843381389252948,
+    "threshold": 0.2,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_v_diff_1h",
+    "drift_type": "PSI",
+    "score": 1.6026362755894388,
+    "threshold": 0.2,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "aqi",
+    "drift_type": "model_rmse",
+    "score": 23.774110568711784,
+    "threshold": 53.09166078673239,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "temperature",
+    "drift_type": "model_rmse",
+    "score": 1.536218300459497,
+    "threshold": 1.0167802098571275,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "precipitation_mm",
+    "drift_type": "model_rmse",
+    "score": 0.16072751268321592,
+    "threshold": 0.13564487744745832,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "rain_probability",
+    "drift_type": "model_rmse",
+    "score": 40.15490837577228,
+    "threshold": 24.16841222614159,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "humidity",
+    "drift_type": "model_rmse",
+    "score": 17.94551940364688,
+    "threshold": 7.3219220990324025,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "uv_index",
+    "drift_type": "model_rmse",
+    "score": 0.5090841449767088,
+    "threshold": 0.020010280398163986,
+    "action_taken": "retraining_triggered"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_speed",
+    "drift_type": "model_rmse",
+    "score": 2.772002765751386,
+    "threshold": 2.8764599120551386,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:42:51.822211+00:00",
+    "metric": "wind_direction",
+    "drift_type": "model_rmse",
+    "score": 60.10442302082823,
+    "threshold": 102.85304694848443,
+    "action_taken": "monitor"
+  },
+  {
+    "timestamp": "2026-12-13T02:46:19.590626+00:00",
     "metric": "training_workflow",
     "drift_type": "workflow_dispatch",
     "score": 1.0,

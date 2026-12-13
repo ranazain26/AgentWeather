@@ -232,5 +232,14 @@
     "latency_ms": 1207.88,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-13T02:40:22.269229+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=168.0 (high), humidity=99.0 (high), aqi=170.0 (high), humidity=97.0 (high), aqi=173.0 (high), humidity=93.0 (high), aqi=175.0 (high), humidity=86.0 (high)",
+    "response": "**Lahore Weather Hazard Guidance**  \n*Current conditions: AQI\u202f\u2248\u202f168\u2011175\u202f(high) and humidity\u202f\u2248\u202f86\u201199\u202f% (very high).*  \n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during the hottest part of the day (10\u202fam\u20114\u202fpm).  \n- Keep windows and doors closed; use air\u2011conditioners or fans on a low setting to circulate air without pulling in polluted outdoor air.  \n- Drink plenty of water (\u2248\u202f2\u202fL\u202f/\u202fday) to stay hydrated in the humid heat.  \n- If you must go outside, limit exposure to **\u2264\u202f30\u202fminutes** and wear a **clean, well\u2011fitted N95 or equivalent mask**.  \n- Check the AQI forecast before planning any outdoor errands; postpone non\u2011essential trips when AQI\u202f>\u202f150.  \n\n---\n\n### 2. Sensitive Groups  \n*(Children, elderly, pregnant women, people with asthma, COPD, heart disease, diabetes, or other chronic conditions)*  \n- **Remain indoors** in a cool, well\u2011ventilated space; avoid any outdoor activity.  \n- Keep rescue inhalers, medications, and a **portable air\u2011purifier** (HEPA filter) ready.  \n- Maintain **optimal indoor humidity** (40\u201160\u202f%) if possible; use a dehumidifier or air\u2011conditioner.  \n- Monitor symptoms closely; seek medical help immediately if you experience breathing difficulty, chest tightness, or dizziness.  \n- Keep a **list of emergency contacts** (doctor, local hospital",
+    "latency_ms": 1145.85,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
