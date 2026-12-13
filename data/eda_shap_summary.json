@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:52:48.606974+00:00",
+  "generated_at": "2026-12-13T11:48:11.550211+00:00",
   "statistics": {
     "aqi": {
       "count": 2382,
@@ -860,63 +860,63 @@
     "wind_direction": [
       {
         "feature": "wind_u",
-        "importance": 12.110763433490703
-      },
-      {
-        "feature": "aqi_lag_24h",
-        "importance": 9.512145754672703
+        "importance": 12.074258393237681
       },
       {
         "feature": "temperature_rolling_std_24h",
-        "importance": 9.424019062190373
+        "importance": 9.414509481838055
+      },
+      {
+        "feature": "aqi_lag_24h",
+        "importance": 9.39395294118778
       },
       {
         "feature": "aqi_rolling_std_24h",
-        "importance": 7.843580626601467
+        "importance": 7.824827520749597
       },
       {
         "feature": "uv_index_rolling_std_24h",
-        "importance": 4.983312945725229
+        "importance": 5.132202768190557
       },
       {
         "feature": "wind_v_rolling_mean_6h",
-        "importance": 4.5048579908776265
+        "importance": 4.5009468258483665
       },
       {
         "feature": "day_of_week",
-        "importance": 3.8055118203488347
-      },
-      {
-        "feature": "aqi_lag_3h",
-        "importance": 2.9543717470251045
+        "importance": 3.74499163563768
       },
       {
         "feature": "aqi_rolling_mean_6h",
-        "importance": 2.817167348051238
+        "importance": 3.2958740208265005
+      },
+      {
+        "feature": "aqi_lag_3h",
+        "importance": 2.971804282329613
       },
       {
         "feature": "wind_u_rolling_std_24h",
-        "importance": 2.6205508859745845
+        "importance": 2.651442450283005
       },
       {
         "feature": "wind_v_rolling_std_24h",
-        "importance": 2.3801376544994453
+        "importance": 2.332443812631929
       },
       {
         "feature": "uv_index_rolling_mean_6h",
-        "importance": 2.2884224411894345
+        "importance": 2.232295707997695
       },
       {
         "feature": "wind_speed_rolling_std_24h",
-        "importance": 2.2201838276288335
-      },
-      {
-        "feature": "uv_index_lag_3h",
-        "importance": 2.0057180274420445
+        "importance": 2.173788701893318
       },
       {
         "feature": "humidity_rolling_mean_6h",
-        "importance": 1.992635758082027
+        "importance": 2.0281658546743024
+      },
+      {
+        "feature": "uv_index_lag_3h",
+        "importance": 2.0232566779974896
       }
     ]
   }
