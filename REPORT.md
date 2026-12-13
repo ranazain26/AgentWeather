@@ -75,21 +75,21 @@ angle target.
 ## EDA snapshot
 
 The committed `data/eda_shap_summary.json` snapshot was generated at
-`2026-12-13T02:52:48Z`. It contains descriptive statistics, missingness,
+`2026-12-13T12:03:32Z`. It contains descriptive statistics, missingness,
 Lahore-local diurnal profiles, correlations, and per-output Random Forest
 `shap.TreeExplainer` importances. In this snapshot each series has 2,382
 observations and 0% missing values after feature processing.
 
 | Output series | Mean | Median | Min–max | Missing |
 | --- | ---: | ---: | ---: | ---: |
-| AQI | 175.020 | 165.0 | 77–357 | 0% |
-| Temperature (°C) | 23.038 | 23.4 | 7.0–36.4 | 0% |
+| AQI | 175.058 | 165.0 | 77–357 | 0% |
+| Temperature (°C) | 23.047 | 23.4 | 7.1–36.4 | 0% |
 | Precipitation (mm) | 0.033 | 0.0 | 0–9.9 | 0% |
 | Rain probability (%) | 4.978 | 0.0 | 0–100 | 0% |
-| Humidity (%) | 69.526 | 72.0 | 12–100 | 0% |
+| Humidity (%) | 69.591 | 72.0 | 11–100 | 0% |
 | UV index | 1.950 | 0.0 | 0–10.289 | 0% |
-| Wind speed (km/h) | 4.503 | 4.3 | 0–27 | 0% |
-| Wind direction (degrees) | 188.382 | 180.0 | 0–360 | 0% |
+| Wind speed (km/h) | 4.502 | 4.3 | 0–27 | 0% |
+| Wind direction (degrees) | 188.301 | 180.0 | 0–360 | 0% |
 
 These are artifact snapshot values, not fixed climatological estimates. Re-run
 the daily workflow to refresh the EDA and SHAP results.
@@ -171,14 +171,14 @@ model, and status in `data/llm_logs.json` and the Hopsworks
 ### Committed dashboard-cache snapshot
 
 The `data/dashboard_cache.json` snapshot was updated at
-`2026-12-13T02:49:48Z` and contains:
+`2026-12-13T12:00:53Z` and contains:
 
 | Cache field | Snapshot |
 | --- | ---: |
 | Forecast records | 192 (24 target hours × 8 outputs) |
 | Audience alert records | 3 |
 | Drift-history records | 500 |
-| LLM call records | 27 (25 successful, 2 failed) |
+| LLM call records | 28 (26 successful, 2 failed) |
 | Latest report | Groq, `2026-12-11T19:10:44Z` |
 
 The cache and model results are committed data, so these figures describe the
