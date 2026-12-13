@@ -7,7 +7,7 @@ from unittest.mock import MagicMock, patch
 import numpy as np
 import pandas as pd
 import requests
-from hsfs.client.exceptions import RestAPIError
+from hopsworks.client.exceptions import RestAPIError
 
 from src.agents.nodes import _dispatch_training, _persist_logs, _triggered
 from src.backfill import create_targets, ensure_training_data

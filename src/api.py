@@ -1,4 +1,4 @@
-"""FastAPI API and static dashboard hosting."""
+"""Local FastAPI data API used by the Vite development server."""
 from __future__ import annotations
 
 import json
@@ -7,9 +7,8 @@ from typing import Any
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.staticfiles import StaticFiles
 
-from .config import DATA_DIR, ROOT_DIR
+from .config import DATA_DIR
 from .hopsworks_utils import read_frame
 
 logger = logging.getLogger(__name__)
@@ -113,8 +112,3 @@ def data_status() -> dict[str, Any]:
         "feature_rows": len(_read_json("latest_features.json", [])),
         "data_dir": str(DATA_DIR),
     }
-
-
-frontend_dist = ROOT_DIR / "frontend" / "dist"
-if frontend_dist.is_dir():
-    app.mount("/", StaticFiles(directory=str(frontend_dist), html=True), name="frontend")

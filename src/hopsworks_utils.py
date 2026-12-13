@@ -41,7 +41,7 @@ def get_feature_group(name: str = FEATURE_GROUP_NAME, version: int = FEATURE_GRO
     project = get_project()
     if project is None:
         return None
-    from hsfs.client.exceptions import RestAPIError
+    from hopsworks.client.exceptions import RestAPIError
 
     fs = project.get_feature_store()
     try:
@@ -78,7 +78,7 @@ def insert_frame(frame: pd.DataFrame, name: str = FEATURE_GROUP_NAME,
 
 def read_frame(name: str = FEATURE_GROUP_NAME, version: int = FEATURE_GROUP_VERSION,
                missing_as_empty: bool = False) -> pd.DataFrame | None:
-    from hsfs.client.exceptions import RestAPIError
+    from hopsworks.client.exceptions import RestAPIError
 
     try:
         group = get_feature_group(name, version)
