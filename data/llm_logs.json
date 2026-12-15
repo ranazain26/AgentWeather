@@ -268,5 +268,14 @@
     "latency_ms": 1095.86,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-15T04:39:48.252135+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=183.0 (high), aqi=154.0 (high), aqi=154.0 (high), aqi=154.0 (high), aqi=154.0 (high), aqi=154.0 (high), aqi=154.0 (high), aqi=154.0 (high)",
+    "response": "**Lahore Air\u2011Quality Hazard (AQI\u202f\u2248\u202f154\u2011183\u202f\u2013\u202fHigh)**  \n\n*All values are in the \u201chigh\u201d range, meaning the air can irritate the eyes, throat, and lungs, especially for people who spend time outdoors.*\n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during the morning and late\u2011afternoon peaks.\n- **Close windows and doors**; use fans or air\u2011conditioners on the \u201crecirculate\u201d setting to keep polluted air out.\n- **Run an air purifier** (HEPA or with a carbon filter) if you have one.  \n- **Wear a clean\u2011fit N95/KN95 mask** if you must go outside for a short trip (e.g., to the market or pharmacy).  \n- **Limit strenuous activity** (running, cycling, heavy housework) until the AQI improves.  \n- **Keep hydrated** \u2013 drink water regularly to help your respiratory tract stay moist.  \n- **Check updates** on the local AQI (e.g., via the Pakistan Meteorological Department app) at least twice a day.\n\n---\n\n### 2. Sensitive Groups  \n*(Children, older adults, pregnant women, people with asthma, COPD, heart disease, or other chronic respiratory conditions.)*\n- **Remain indoors** wherever possible; avoid any outdoor exposure.\n- **Keep windows and doors shut**; use an air purifier or run the AC on \u201crecirculate.\u201d\n- **Wear a properly\u2011fitted",
+    "latency_ms": 784.34,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
