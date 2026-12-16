@@ -295,5 +295,23 @@
     "latency_ms": 1545.13,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-16T12:12:49.716523+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=164.0 (high), aqi=165.0 (high), aqi=166.0 (high), humidity=15.0 (low), aqi=168.0 (high), aqi=169.0 (high), aqi=171.0 (high), humidity=17.0 (low)",
+    "response": "**Lahore Weather Hazard Guidance \u2013 Today**  \n*Air Quality Index (AQI) values are in the high range (164\u2011171).  \n*Relative humidity is low (15\u201117\u202f%).*  \n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during peak traffic hours (8\u202fam\u201110\u202fam, 5\u202fpm\u20117\u202fpm).  \n- Keep windows and doors closed; use air\u2011conditioners or fans on \u201crecirculate\u201d mode to limit outdoor air intake.  \n- If you must go outside, wear a simple cloth mask (e.g., surgical mask) to reduce inhalation of pollutants.  \n- Drink plenty of water to counteract the dry air.  \n- Limit strenuous activities (running, cycling, heavy housework) until the AQI improves.\n\n---\n\n### 2. Sensitive Groups  \n*(Children, elderly, pregnant women, people with asthma, COPD, heart disease, or other chronic respiratory/cardiovascular conditions)*  \n- **Remain indoors** and keep indoor air as clean as possible.  \n- Use an air purifier with a HEPA filter if available; otherwise, place a damp cloth over a fan to add moisture to the air.  \n- Keep medication (inhalers, bronchodilators, etc.) handy and follow your doctor\u2019s action plan.  \n- If symptoms worsen (shortness of breath, chest tightness, coughing), seek medical attention promptly.  \n- Keep hydration high (water, oral rehydration solutions) to offset low humidity.  \n- Avoid outdoor exposure completely unless absolutely necessary.\n\n---\n\n### 3. Outdoor Workers  \n- **Delay or reschedule",
+    "latency_ms": 1122.78,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-16T12:15:16.782955+00:00",
+    "agent_name": "weather_report_agent",
+    "prompt": "Write a concise news-style weather broadcast for Lahore, Pakistan for the next 24 hours. Mention practical implications, avoid inventing details, and use the provided forecast only: {\"aqi\": {\"min\": 158.0, \"max\": 221.0}, \"temperature\": {\"min\": 8.5, \"max\": 18.0}, \"precipitation_mm\": {\"min\": 0.0, \"max\": 0.7}, \"rain_probability\": {\"min\": 0.0, \"max\": 19.0}, \"humidity\": {\"min\": 15.0, \"max\": 93.0}, \"uv_index\": {\"min\": 0.0, \"max\": 3.5}, \"wind_speed\": {\"min\": 0.0, \"max\": 6.6}, \"wind_direction\": {\"min\": 0.0, \"max\": 152.0}}",
+    "response": "**Lahore, Pakistan \u2013 24\u2011Hour Weather Outlook**\n\n- **Air quality:** AQI will linger between **158 and 221**, placing conditions in the \u201cunhealthy\u201d to \u201cvery unhealthy\u201d range. Sensitive groups should limit prolonged outdoor exertion and consider wearing protective masks.  \n- **Temperature:** Expect a cool start at **8.5\u202f\u00b0C**, rising to a modest **18\u202f\u00b0C** by afternoon. Light layers are advisable, especially in the early morning.  \n- **Precipitation:** Light rain is possible, with accumulation up to **0.7\u202fmm** and a maximum **19\u202f%** chance of showers. Keep a compact umbrella handy if you\u2019ll be out later in the day.  \n- **Humidity:** Levels will swing widely, from a dry **15\u202f%** to a damp **93\u202f%**, so indoor comfort may vary; use humidifiers or dehumidifiers as needed.  \n- **UV index:** The UV index stays low, ranging from **0 to 3.5**, so",
+    "latency_ms": 1201.54,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
