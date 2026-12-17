@@ -331,5 +331,23 @@
     "latency_ms": 1219.12,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-17T09:27:01.247490+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=218.0 (high), aqi=220.0 (high), aqi=221.0 (high), aqi=221.0 (high), aqi=220.0 (high), aqi=219.0 (high), aqi=216.0 (high), aqi=213.0 (high)",
+    "response": "**Lahore Air\u2011Quality Hazard (AQI\u202f\u2248\u202f213\u2011221 \u2013 \u201chigh/very unhealthy\u201d)**  \n*Current conditions are consistently above 200, meaning the air contains pollutants at levels that can affect health, especially with prolonged exposure.*\n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during peak traffic hours (7\u201110\u202fam, 5\u20118\u202fpm).  \n- Keep windows and doors **closed**; use air\u2011conditioners or fans on recirculate mode.  \n- If you must go outside, wear a **properly fitted N95/KN95 mask**.  \n- **Limit strenuous activity** (running, cycling, heavy cleaning).  \n- Keep **hydrated** and watch for irritation of eyes, throat, or breathing.  \n- Check the AQI updates (e.g., via the Pakistan Met Office app) before planning any outdoor travel.\n\n---\n\n### 2. Sensitive Groups  \n*(Children, elderly, pregnant women, people with",
+    "latency_ms": 1204.56,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-17T09:31:58.159691+00:00",
+    "agent_name": "weather_report_agent",
+    "prompt": "Write a concise news-style weather broadcast for Lahore, Pakistan for the next 24 hours. Mention practical implications, avoid inventing details, and use the provided forecast only: {\"aqi\": {\"min\": 148.0, \"max\": 221.0}, \"temperature\": {\"min\": 7.6, \"max\": 19.0}, \"precipitation_mm\": {\"min\": 0.0, \"max\": 0.2}, \"rain_probability\": {\"min\": 0.0, \"max\": 6.0}, \"humidity\": {\"min\": 45.0, \"max\": 94.0}, \"uv_index\": {\"min\": 0.0, \"max\": 3.7}, \"wind_speed\": {\"min\": 0.0, \"max\": 14.8}, \"wind_direction\": {\"min\": 0.0, \"max\": 340.0}}",
+    "response": "**Lahore Weather Update \u2013 Next 24 Hours**\n\n- **Air Quality:** AQI will stay in the unhealthy range, swinging between **148 and 221**. Sensitive groups \u2013 children, the elderly and those with respiratory conditions \u2013 should limit outdoor exertion and consider wearing protective masks.\n\n- **Temperature:** Expect a cool start with lows around **7.6\u202f\u00b0C**, warming to a daytime high of **19.0\u202f\u00b0C**. Dress in layers; a light jacket for the morning and a shirt for the afternoon should suffice.\n\n- **Precipitation:** Rain is unlikely, with only **0.0\u20130.2\u202fmm** of possible drizzle and a **0\u20136\u202f%** chance of showers. An umbrella or raincoat is optional but not essential.\n\n- **Humidity:** Moisture will vary widely, from a dry **45\u202f%** in the early hours to a more humid **94\u202f%** by evening. Expect a noticeable shift in comfort levels as the day progresses.\n\n- **UV Index:** UV exposure will be low, ranging from **0 to 3.7**. Sun protection is still advisable for prolonged outdoor time, especially for fair\u2011skinned individuals.\n\n- **Wind:** Winds will be light to moderate, peaking at **14.8\u202fkm/h** from a direction that can shift up to **340\u00b0** (north\u2011northwest). No significant impact on travel or outdoor",
+    "latency_ms": 1219.75,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
