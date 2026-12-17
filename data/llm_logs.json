@@ -358,5 +358,14 @@
     "latency_ms": 1123.6,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-17T21:03:17.187652+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=190.0 (high), humidity=92.0 (high), aqi=187.0 (high), humidity=92.0 (high), aqi=201.0 (high), humidity=93.0 (high), aqi=199.0 (high), humidity=94.0 (high)",
+    "response": "**Lahore Weather Hazard Guidance**  \n*Current conditions: AQI\u202f\u2248\u202f190\u2011201\u202f(high) and humidity\u202f\u2248\u202f92\u201194\u202f% (very high).*\n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during the hottest part of the day (10\u202fam\u202f\u2013\u202f4\u202fpm).  \n- **Close windows** and use air\u2011conditioners or fans on a low setting; if you don\u2019t have AC, create cross\u2011ventilation early morning or late evening when AQI is slightly lower.  \n- **Limit outdoor activities** to short, essential trips; avoid jogging, cycling, or playing sports outdoors.  \n- **Drink water** regularly (\u2248\u202f8\u202fcups/day) to stay hydrated; add a pinch of salt or an electrolyte drink if you\u2019re sweating heavily.  \n- **Use a certified N95/KN95 mask** if you must be outside for more than 10\u202fminutes.  \n- **Check updates** on AQI and heat alerts every few hours (e.g., via the Pakistan Met Office app or local news).  \n\n---\n\n### 2. Sensitive Groups  \n*(Children, elderly, pregnant women, people with asthma, COPD, heart disease, diabetes, or other chronic conditions)*  \n- **Remain indoors** in a cool, well\u2011ventilated space; keep windows shut during peak heat.  \n- **Keep medication** (inhalers, heart meds, etc.) handy and ensure you have a supply for at least 3\u202fdays.  \n- **Wear an",
+    "latency_ms": 1212.64,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
