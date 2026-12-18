@@ -2,53 +2,8 @@
   {
     "audience": "General Public",
     "severity": "high",
-    "message": "Take precautions for aqi 187.0; aqi 186.0; aqi 185.0; aqi 183.0. Follow local advisories and reduce exposure.",
+    "message": "Take precautions for aqi 179.0; aqi 177.0; aqi 174.0; aqi 172.0. Follow local advisories and reduce exposure.",
     "hazards": [
-      {
-        "timestamp": 1797516000,
-        "target_time": 1797602400,
-        "target_time_iso": "2026-12-18T14:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 187.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1797519600,
-        "target_time": 1797606000,
-        "target_time_iso": "2026-12-18T15:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 186.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1797523200,
-        "target_time": 1797609600,
-        "target_time_iso": "2026-12-18T16:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 185.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1797526800,
-        "target_time": 1797613200,
-        "target_time_iso": "2026-12-18T17:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 183.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1797530400,
-        "target_time": 1797616800,
-        "target_time_iso": "2026-12-18T18:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 158.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
       {
         "timestamp": 1797534000,
         "target_time": 1797620400,
@@ -111,60 +66,60 @@
         "forecast_value": 160.0,
         "model_family": "24h Naive Baseline",
         "severity": "high"
+      },
+      {
+        "timestamp": 1797559200,
+        "target_time": 1797645600,
+        "target_time_iso": "2026-12-19T02:00:00Z",
+        "metric": "aqi",
+        "forecast_value": 158.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1797562800,
+        "target_time": 1797649200,
+        "target_time_iso": "2026-12-19T03:00:00Z",
+        "metric": "aqi",
+        "forecast_value": 155.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1797566400,
+        "target_time": 1797652800,
+        "target_time_iso": "2026-12-19T04:00:00Z",
+        "metric": "aqi",
+        "forecast_value": 152.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1797598800,
+        "target_time": 1797685200,
+        "target_time_iso": "2026-12-19T13:00:00Z",
+        "metric": "aqi",
+        "forecast_value": 151.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1797602400,
+        "target_time": 1797688800,
+        "target_time_iso": "2026-12-19T14:00:00Z",
+        "metric": "aqi",
+        "forecast_value": 152.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
       }
     ],
-    "issued_at": "2026-12-18T13:46:05.283227+00:00"
+    "issued_at": "2026-12-18T18:45:51.799878+00:00"
   },
   {
     "audience": "Sensitive Groups",
     "severity": "high",
-    "message": "Take precautions for aqi 187.0; aqi 186.0; aqi 185.0; aqi 183.0. Follow local advisories and reduce exposure.",
+    "message": "Take precautions for aqi 179.0; aqi 177.0; aqi 174.0; aqi 172.0. Follow local advisories and reduce exposure.",
     "hazards": [
-      {
-        "timestamp": 1797516000,
-        "target_time": 1797602400,
-        "target_time_iso": "2026-12-18T14:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 187.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1797519600,
-        "target_time": 1797606000,
-        "target_time_iso": "2026-12-18T15:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 186.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1797523200,
-        "target_time": 1797609600,
-        "target_time_iso": "2026-12-18T16:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 185.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1797526800,
-        "target_time": 1797613200,
-        "target_time_iso": "2026-12-18T17:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 183.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1797530400,
-        "target_time": 1797616800,
-        "target_time_iso": "2026-12-18T18:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 158.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
       {
         "timestamp": 1797534000,
         "target_time": 1797620400,
@@ -227,60 +182,60 @@
         "forecast_value": 160.0,
         "model_family": "24h Naive Baseline",
         "severity": "high"
+      },
+      {
+        "timestamp": 1797559200,
+        "target_time": 1797645600,
+        "target_time_iso": "2026-12-19T02:00:00Z",
+        "metric": "aqi",
+        "forecast_value": 158.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1797562800,
+        "target_time": 1797649200,
+        "target_time_iso": "2026-12-19T03:00:00Z",
+        "metric": "aqi",
+        "forecast_value": 155.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1797566400,
+        "target_time": 1797652800,
+        "target_time_iso": "2026-12-19T04:00:00Z",
+        "metric": "aqi",
+        "forecast_value": 152.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1797598800,
+        "target_time": 1797685200,
+        "target_time_iso": "2026-12-19T13:00:00Z",
+        "metric": "aqi",
+        "forecast_value": 151.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1797602400,
+        "target_time": 1797688800,
+        "target_time_iso": "2026-12-19T14:00:00Z",
+        "metric": "aqi",
+        "forecast_value": 152.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
       }
     ],
-    "issued_at": "2026-12-18T13:46:05.283246+00:00"
+    "issued_at": "2026-12-18T18:45:51.799892+00:00"
   },
   {
     "audience": "Outdoor Workers",
     "severity": "high",
-    "message": "Take precautions for aqi 187.0; aqi 186.0; aqi 185.0; aqi 183.0. Follow local advisories and reduce exposure.",
+    "message": "Take precautions for aqi 179.0; aqi 177.0; aqi 174.0; aqi 172.0. Follow local advisories and reduce exposure.",
     "hazards": [
-      {
-        "timestamp": 1797516000,
-        "target_time": 1797602400,
-        "target_time_iso": "2026-12-18T14:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 187.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1797519600,
-        "target_time": 1797606000,
-        "target_time_iso": "2026-12-18T15:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 186.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1797523200,
-        "target_time": 1797609600,
-        "target_time_iso": "2026-12-18T16:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 185.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1797526800,
-        "target_time": 1797613200,
-        "target_time_iso": "2026-12-18T17:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 183.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1797530400,
-        "target_time": 1797616800,
-        "target_time_iso": "2026-12-18T18:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 158.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
       {
         "timestamp": 1797534000,
         "target_time": 1797620400,
@@ -343,8 +298,53 @@
         "forecast_value": 160.0,
         "model_family": "24h Naive Baseline",
         "severity": "high"
+      },
+      {
+        "timestamp": 1797559200,
+        "target_time": 1797645600,
+        "target_time_iso": "2026-12-19T02:00:00Z",
+        "metric": "aqi",
+        "forecast_value": 158.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1797562800,
+        "target_time": 1797649200,
+        "target_time_iso": "2026-12-19T03:00:00Z",
+        "metric": "aqi",
+        "forecast_value": 155.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1797566400,
+        "target_time": 1797652800,
+        "target_time_iso": "2026-12-19T04:00:00Z",
+        "metric": "aqi",
+        "forecast_value": 152.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1797598800,
+        "target_time": 1797685200,
+        "target_time_iso": "2026-12-19T13:00:00Z",
+        "metric": "aqi",
+        "forecast_value": 151.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1797602400,
+        "target_time": 1797688800,
+        "target_time_iso": "2026-12-19T14:00:00Z",
+        "metric": "aqi",
+        "forecast_value": 152.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
       }
     ],
-    "issued_at": "2026-12-18T13:46:05.283261+00:00"
+    "issued_at": "2026-12-18T18:45:51.799903+00:00"
   }
 ]
