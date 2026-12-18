@@ -376,5 +376,14 @@
     "latency_ms": 1062.63,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-18T06:21:50.253910+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=195.0 (high), aqi=194.0 (high), aqi=193.0 (high), aqi=192.0 (high), aqi=191.0 (high), aqi=190.0 (high), aqi=188.0 (high), aqi=187.0 (high)",
+    "response": "**Lahore Air\u2011Quality Hazard \u2013 AQI\u202f\u2248\u202f190\u202f(High/Unhealthy for Sensitive Groups)**  \n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during peak traffic hours (7\u201110\u202fam, 5\u20118\u202fpm).  \n- **Close windows and doors**; use fans or air\u2011conditioning on \u201crecirculate\u201d mode to limit outdoor air intake.  \n- **Run an air purifier** (HEPA or with a carbon filter) if you have one.  \n- **Avoid strenuous exercise** outdoors; choose indoor workouts or postpone until AQI improves.  \n- **Keep hydrated** \u2013 drink plenty of water to help your lungs clear irritants.  \n- **Check updates** every 3\u20114\u202fhours on a reliable AQI app or local news.\n\n---\n\n### 2. Sensitive Groups  \n*(Children, older adults, pregnant women, people with asthma, COPD, heart disease, or other chronic respiratory conditions)*  \n- **Remain indoors**; keep activity to a minimum.  \n- **Use a N95/KN95 mask** if you must go outside for essential reasons (e.g., medical visit).  \n- **Keep medication handy** (inhalers, prescribed bronchodilators, etc.) and follow your doctor\u2019s action plan.  \n- **Run an air purifier** in bedrooms and living areas; keep doors shut to create a clean\u2011air zone.  \n- **Monitor",
+    "latency_ms": 883.34,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
