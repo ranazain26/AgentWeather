@@ -412,5 +412,23 @@
     "latency_ms": 1183.71,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-19T02:02:00.448205+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=158.0 (high), aqi=155.0 (high), aqi=152.0 (high), aqi=151.0 (high), aqi=152.0 (high), aqi=154.0 (high), aqi=156.0 (high), aqi=159.0 (high)",
+    "response": "**Lahore Air\u2011Quality Hazard \u2013 AQI\u202f151\u2011159 (High)**  \n*All values reported today are in the \u201chigh\u201d range, meaning the air can affect health, especially for sensitive people.*\n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during peak traffic hours (7\u201110\u202fam, 5\u20118\u202fpm).  \n- Keep windows and doors **closed**; use air\u2011conditioners or fans on the \u201crecirculate\u201d setting.  \n- If you need to go outside, wear a **well\u2011fitted N95/KN95 mask** (or any mask rated\u202f\u2265\u202fPM2.5).  \n- **Avoid strenuous exercise** outdoors (running, cycling, heavy gardening).  \n- **Drink plenty of water** to stay hydrated and help your lungs clear irritants.  \n- Check local AQI updates every few hours; if the index rises further, follow stricter precautions.\n\n---\n\n### 2. Sensitive Groups  \n*(Children, older adults, pregnant women, people with asthma, COPD, heart disease, diabetes, or other chronic respiratory/cardiovascular conditions)*  \n- **Stay indoors** all day; limit any outdoor exposure to the absolute minimum.  \n- Keep indoor air **clean**: run an air purifier with a HEPA filter if available, or place a damp cloth over vents to trap particles.  \n- **Wear an N95/KN95 mask** whenever you must step outside, even for a short trip.  \n- **Take prescribed medications** (e.g., inhalers) before any necessary outdoor activity; keep rescue inhalers handy.  \n- **Monitor symptoms** closely (cough, wheeze, chest tightness, shortness of breath). Seek medical care immediately if they",
+    "latency_ms": 1234.79,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-19T02:06:31.697231+00:00",
+    "agent_name": "weather_report_agent",
+    "prompt": "Write a concise news-style weather broadcast for Lahore, Pakistan for the next 24 hours. Mention practical implications, avoid inventing details, and use the provided forecast only: {\"aqi\": {\"min\": 146.0, \"max\": 187.0}, \"temperature\": {\"min\": 6.9, \"max\": 16.8}, \"precipitation_mm\": {\"min\": 0.0, \"max\": 0.0}, \"rain_probability\": {\"min\": 0.0, \"max\": 0.0}, \"humidity\": {\"min\": 54.0, \"max\": 87.0}, \"uv_index\": {\"min\": 0.0, \"max\": 3.5}, \"wind_speed\": {\"min\": 0.0, \"max\": 5.2}, \"wind_direction\": {\"min\": 0.0, \"max\": 360.0}}",
+    "response": "**Lahore Weather Update \u2013 Next 24 Hours**\n\n- **Temperature:** Expect a chilly day with lows around **6.9\u202f\u00b0C** and highs reaching **16.8\u202f\u00b0C**. Dress in layers, especially for early\u2011morning travel.  \n- **Humidity:** Levels will swing from **54\u202f%** in the afternoon to **87\u202f%** overnight, making the air feel damp in the evening.  \n- **Air Quality:** The AQI will stay between **146 and 187**, classifying the air as *unhealthy*. Sensitive groups should limit prolonged outdoor exertion and consider wearing masks.  \n- **Precipitation:** No rain is forecasted; both precipitation amount and probability are **0\u202fmm / 0\u202f%**. No need for umbrellas.  \n- **Wind:** Light breezes of up to **5.2\u202fkm/h** from variable directions (0\u2011360\u00b0) will keep conditions calm.  \n- **UV Index:** The UV level will be low, ranging from **0 to 3.5**, so sunscreen is optional but not essential.  \n\n**Practical take\u2011away:** Bundle up for the cool temperatures, stay indoors or limit activity if you have respiratory sensitivities due to the poor air quality, and enjoy a dry, calm day without the need for rain gear.",
+    "latency_ms": 955.97,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
