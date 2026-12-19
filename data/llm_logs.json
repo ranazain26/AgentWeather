@@ -430,5 +430,23 @@
     "latency_ms": 955.97,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-19T07:35:42.154742+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=151.0 (high), aqi=152.0 (high), aqi=154.0 (high), aqi=156.0 (high), aqi=159.0 (high), aqi=163.0 (high), aqi=167.0 (high), aqi=171.0 (high)",
+    "response": "**Lahore Air\u2011Quality Hazard \u2013 High AQI (151\u2011171)**  \n*All values are in the \u201cUnhealthy for Sensitive Groups\u201d to \u201cUnhealthy\u201d range. Take the steps below to protect health.*\n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during peak traffic hours (7\u201110\u202fam, 5\u20118\u202fpm).  \n- Keep windows and doors **closed**; use air\u2011conditioners or fans on recirculation mode.  \n- If you need to be outside, wear a **N95/KN95 mask** (or any mask that filters fine particles).  \n- **Limit strenuous activity** (exercise, jogging, gardening) until the AQI improves.  \n- **Check updates** every 3\u20114\u202fhours on the Pakistan Met\u2011Office or a trusted AQI app.  \n- **Hydrate** and keep a bottle of water handy.\n\n---\n\n### 2. Sensitive Groups  \n*(Children, older adults, pregnant women, people with asthma, COPD, heart disease, or other chronic respiratory/cardiovascular conditions)*  \n- **Stay indoors** at all times; avoid any outdoor exposure.  \n- Use an **air purifier** with a HEPA filter if available; otherwise keep the indoor environment sealed.  \n- **Wear a properly fitted N95/KN95 mask** if you must step outside for an emergency.  \n- Keep **medication** (inhalers, heart meds) within easy reach and follow your doctor\u2019s action plan.  \n- **Monitor symptoms** (shortness of breath, chest tightness, coughing). Seek medical care promptly if they",
+    "latency_ms": 909.11,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-19T07:39:18.044043+00:00",
+    "agent_name": "weather_report_agent",
+    "prompt": "Write a concise news-style weather broadcast for Lahore, Pakistan for the next 24 hours. Mention practical implications, avoid inventing details, and use the provided forecast only: {\"aqi\": {\"min\": 146.0, \"max\": 203.0}, \"temperature\": {\"min\": 10.5, \"max\": 17.0}, \"precipitation_mm\": {\"min\": 0.0, \"max\": 0.0}, \"rain_probability\": {\"min\": 0.0, \"max\": 2.0}, \"humidity\": {\"min\": 54.0, \"max\": 88.0}, \"uv_index\": {\"min\": 0.0, \"max\": 3.6}, \"wind_speed\": {\"min\": 0.0, \"max\": 7.4}, \"wind_direction\": {\"min\": 0.0, \"max\": 360.0}}",
+    "response": "**Lahore \u2013 24\u2011Hour Weather Outlook**\n\n- **Temperature:** Expect a cool day with lows around **10.5\u202f\u00b0C** and highs reaching **17\u202f\u00b0C**. A light jacket or sweater will be needed, especially in the early morning and evening.  \n- **Precipitation:** No rain is forecast; the chance of showers stays under **2\u202f%** and precipitation remains at **0\u202fmm**. Outdoor plans can proceed without concern for wet conditions.  \n- **Humidity:** Moisture levels will swing between **54\u202f%** and **88\u202f%**, making the air feel damp at times, particularly later in the day.  \n- **Wind:** Light breezes will prevail, with speeds from calm to **7.4\u202fkm/h** and direction shifting throughout the period. No significant wind impact is expected.  \n- **UV Index:** The UV index will stay low, ranging from **0 to 3.6**, so sunscreen is optional but still advisable for prolonged outdoor exposure.  \n- **Air Quality:** The AQI is projected to sit between **146** and **203**, placing it in the \u201cunhealthy for sensitive groups\u201d to \u201cunhealthy\u201d range. Residents with respiratory conditions should limit strenuous outdoor activity and consider wearing a mask, especially during peak traffic hours.\n\n**Practical take\u2011away:** Dress warmly, keep an eye on",
+    "latency_ms": 817.67,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
