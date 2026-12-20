@@ -520,5 +520,23 @@
     "latency_ms": 928.6,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-20T20:39:00.134552+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=190.0 (high), humidity=87.0 (high), aqi=187.0 (high), humidity=86.0 (high), aqi=184.0 (high), aqi=183.0 (high), aqi=183.0 (high), aqi=183.0 (high)",
+    "response": "**Lahore Weather Hazard Guidance \u2013 High Air\u2011Quality Index (AQI\u202f\u2248\u202f180\u2011190) & High Humidity (\u2248\u202f86\u201187\u202f%)**\n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during mid\u2011day when pollution peaks.  \n- **Close windows and doors**; use air\u2011conditioners or fans on \u201crecirculate\u201d mode if available.  \n- **Limit outdoor activities** (walking, jogging, cycling) to short periods (<\u202f15\u202fmin) and keep them early morning or late evening when AQI may be slightly lower.  \n- **Drink plenty of water** to stay hydrated in the humid conditions.  \n- **Use a N95/KN95 mask** if you must go outside for any length of time.  \n- **Check AQI updates** (e.g., Pakistan Meteorological Department app) before planning trips.  \n\n---\n\n### 2. Sensitive Groups  \n*(Children, elderly, pregnant women, people with asthma, COPD, heart disease, or other respiratory/cardiovascular conditions)*  \n- **Remain indoors** in a well\u2011ventilated but filtered space; keep activity to a minimum.  \n- **Keep medication** (inhalers, prescribed heart meds) handy and follow your doctor\u2019s action plan.  \n- **Use an air purifier** with a HEPA filter if you have one; keep it running continuously.  \n- **Avoid physical exertion** (exercise, house cleaning, cooking with strong fumes).  \n- **Wear a properly fitted N95/KN95 mask**",
+    "latency_ms": 880.67,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-20T20:46:18.800602+00:00",
+    "agent_name": "weather_report_agent",
+    "prompt": "Write a concise news-style weather broadcast for Lahore, Pakistan for the next 24 hours. Mention practical implications, avoid inventing details, and use the provided forecast only: {\"aqi\": {\"min\": 159.0, \"max\": 190.0}, \"temperature\": {\"min\": 8.8, \"max\": 18.6}, \"precipitation_mm\": {\"min\": 0.0, \"max\": 0.0}, \"rain_probability\": {\"min\": 0.0, \"max\": 2.0}, \"humidity\": {\"min\": 17.0, \"max\": 87.0}, \"uv_index\": {\"min\": 0.0, \"max\": 3.8}, \"wind_speed\": {\"min\": 0.0, \"max\": 7.2}, \"wind_direction\": {\"min\": 0.0, \"max\": 319.0}}",
+    "response": "**Lahore, Pakistan \u2013 24\u2011Hour Weather Outlook**\n\n- **Temperature:** A cool day ahead with lows around **8\u202f\u00b0C** and highs reaching **19\u202f\u00b0C**. Dress in layers; a light jacket will be comfortable in the morning and evening, while a short\u2011sleeve may suffice by mid\u2011day.\n\n- **Air Quality:** The AQI will stay between **159 and 190**, classified as *unhealthy for sensitive groups*. Residents with asthma, COPD or other respiratory conditions should limit prolonged outdoor exertion and consider using air\u2011purifying masks.\n\n- **Precipitation:** No rain is expected; the chance of precipitation is under **2\u202f%** and total rainfall is forecast at **0\u202fmm**. Outdoor plans can proceed without concern for wet conditions.\n\n- **Humidity:** Relative humidity will swing widely, from a dry **17\u202f%** in the early hours to a more humid **87\u202f%** later in the day. Expect a crisp feel in the morning that becomes muggy by afternoon.\n\n- **UV Index:** The UV index will remain low, ranging from **0 to 4**. Sun protection is optional but advisable for extended exposure, especially for those with sensitive skin.\n\n- **Wind:** Light breezes will prevail, with speeds up to **7\u202f km/h** from a north\u2011west direction (up to **319\u00b0",
+    "latency_ms": 924.0,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
