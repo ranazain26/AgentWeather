@@ -68,15 +68,15 @@
       "model_family": "Random Forest",
       "metric": "aqi",
       "rmse": 56.84729553266336,
-      "mae": 47.421253342524885,
+      "mae": 47.42125334252488,
       "r2": -0.17716160032689743,
       "validation_rows": 428
     },
     {
       "model_family": "Random Forest",
       "metric": "temperature",
-      "rmse": 1.0729898660791428,
-      "mae": 0.7871198114297622,
+      "rmse": 1.0729898660791426,
+      "mae": 0.7871198114297621,
       "r2": 0.9165690732130813,
       "validation_rows": 428
     },
@@ -101,23 +101,23 @@
       "metric": "humidity",
       "rmse": 7.093401428805671,
       "mae": 5.345812630994073,
-      "r2": 0.7865603625828951,
+      "r2": 0.786560362582895,
       "validation_rows": 428
     },
     {
       "model_family": "Random Forest",
       "metric": "uv_index",
-      "rmse": 0.02997967911245058,
-      "mae": 0.016543110281829428,
+      "rmse": 0.029979679112450534,
+      "mae": 0.016543110281829407,
       "r2": 0.9998012840045477,
       "validation_rows": 428
     },
     {
       "model_family": "Random Forest",
       "metric": "wind_speed",
-      "rmse": 2.082130083984887,
-      "mae": 1.6944270137065067,
-      "r2": -0.20537949113068965,
+      "rmse": 2.0821300839848873,
+      "mae": 1.6944270137065063,
+      "r2": -0.20537949113068987,
       "validation_rows": 428
     },
     {
@@ -270,6 +270,6 @@
     "model_family": "24h Naive Baseline",
     "validation_rmse": 19.14839373401487,
     "promoted": false,
-    "updated_at": "2026-12-20T07:35:45.540406+00:00"
+    "updated_at": "2026-12-20T12:11:37.500790+00:00"
   }
 }
