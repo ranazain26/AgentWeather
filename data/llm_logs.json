@@ -610,5 +610,14 @@
     "latency_ms": 927.64,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-22T13:43:15.817886+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=183.0 (high), aqi=183.0 (high), aqi=182.0 (high), humidity=86.0 (high), aqi=180.0 (high), humidity=87.0 (high), aqi=179.0 (high), humidity=90.0 (high)",
+    "response": "**Lahore Weather Hazard Guidance \u2013 Today**  \n- **Air Quality Index (AQI): 179\u2011183\u202f (High / \u201cUnhealthy\u201d)**  \n- **Relative Humidity: 86\u202f%\u201190\u202f% (Very high)**  \n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during the morning and late\u2011afternoon when pollution peaks.  \n- **Close windows** and keep doors shut; use air\u2011conditioners or fans with clean filters.  \n- **If you must go outside:**  \n  - Wear a properly\u2011fitting N95 or N99 mask.  \n  - Keep outings short (\u2264\u202f15\u202fmin) and avoid heavy breathing activities (e.g., jogging, cycling).  \n- **Hydrate** frequently \u2013 aim for at least 2\u202fL of water a day.  \n- **Watch for symptoms** such as coughing, throat irritation, shortness of breath, or dizziness. Seek medical help if they worsen.  \n\n---\n\n### 2. Sensitive Groups  \n*(Children, elderly, pregnant people, people with asthma, COPD, heart disease, or other chronic respiratory/cardiovascular conditions)*  \n- **Remain indoors** in a well",
+    "latency_ms": 983.23,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
