@@ -646,5 +646,14 @@
     "latency_ms": 924.94,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-23T16:30:47.991610+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=158.0 (high), humidity=91.0 (high), aqi=185.0 (high), humidity=93.0 (high), aqi=187.0 (high), humidity=94.0 (high), aqi=188.0 (high), humidity=87.0 (high)",
+    "response": "**Lahore Weather Hazard Guidance**  \n*Current conditions: Air\u2011Quality Index (AQI) 158\u2011188\u202f(High/Unhealthy for Sensitive Groups); Relative Humidity 87\u201194\u202f% (Very High).*  \n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during peak traffic hours (7\u201110\u202fam, 5\u20118\u202fpm).  \n- **Close windows and doors**; use air\u2011conditioners or fans on \u201crecirculate\u201d mode to limit outdoor air intake.  \n- **Wear a clean\u2011fit mask** (N95/KN95) if you must go outside.  \n- **Drink water regularly** (\u2248\u202f8\u202fcups/day) to stay hydrated in the humid air.  \n- **Limit strenuous activity** (e.g., jogging, cycling) until AQI improves.  \n- **Check updates** on AQI and weather forecasts (e.g., Pakistan Meteorological Department app) before planning outings.  \n\n---\n\n### 2. Sensitive Groups  \n*(Children, older adults, pregnant women, people with asthma, COPD, heart disease, diabetes, or other chronic conditions)*  \n- **Remain indoors** in a well\u2011ventilated, air\u2011filtered space.  \n- **Use an air purifier** with a HEPA",
+    "latency_ms": 867.76,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
