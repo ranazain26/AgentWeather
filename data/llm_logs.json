@@ -637,5 +637,14 @@
     "latency_ms": 960.24,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-23T08:32:57.775562+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=177.0 (high), aqi=177.0 (high), aqi=178.0 (high), aqi=179.0 (high), aqi=178.0 (high), aqi=179.0 (high), aqi=180.0 (high), humidity=88.0 (high)",
+    "response": "**Lahore Weather Hazard Guidance**  \n*Current conditions: AQI\u202f\u2248\u202f177\u2011180\u202f(high) and humidity\u202f\u2248\u202f88\u202f% (high).*  \n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during the hottest part of the day (10\u202fam\u202f\u2013\u202f4\u202fpm).  \n- **Close windows and doors**; use air\u2011conditioners or fans on \u201crecirculate\u201d mode to keep polluted air out.  \n- **Use a N95/KN95 mask** if you must go outside for a short trip (e.g., to buy medicine).  \n- **Drink plenty of water** (\u2248\u202f2\u202fL/day) to counteract the humidity and prevent dehydration.  \n- **Limit strenuous activity** such as jogging, cycling, or heavy housework outdoors.  \n- **Check AQI updates** on a reliable app or website before planning any outdoor errands.  \n\n---\n\n### 2. Sensitive Groups  \n*(Children, elderly, pregnant women, people with asthma, COPD, heart disease, diabetes, or other chronic conditions)*  \n- **Remain indoors** in a well\u2011ventilated, air\u2011filtered space; keep activity to a minimum.  \n- **Keep rescue inhalers, medications, and a thermometer** nearby; follow your doctor\u2019s action plan.  \n- **Wear a properly fitted N95/KN95 mask** if you need to step outside for essential reasons.  \n- **Stay hydrated** with water or oral rehydration solutions; avoid sugary or caffeinated drinks.  \n- **Monitor symptoms** (shortness of breath, chest tightness, dizziness). Seek medical care immediately if they worsen.  \n- **Arrange for a support network** (family, neighbors",
+    "latency_ms": 924.94,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
