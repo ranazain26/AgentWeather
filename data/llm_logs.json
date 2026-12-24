@@ -691,5 +691,14 @@
     "latency_ms": 1005.91,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-24T22:42:21.378665+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=313.0 (high), humidity=94.0 (high), aqi=321.0 (high), humidity=95.0 (high), aqi=330.0 (high), humidity=97.0 (high), aqi=340.0 (high), humidity=99.0 (high)",
+    "response": "**Lahore Weather Hazard Guidance**  \n*Current conditions: Very high air\u2011quality index (AQI\u202f\u2248\u202f313\u2011340) and extremely high humidity (94\u202f%\u201199\u202f%).*  \n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during the hottest part of the day (12\u202fpm\u20114\u202fpm).  \n- **Close windows and doors**; use air\u2011conditioners or fans on a low setting to keep indoor air moving.  \n- **Limit outdoor activities** to short, essential trips. If you must go outside, keep it under 15\u202fminutes.  \n- **Drink plenty of water** (\u2248\u202f2\u202fL per day) to stay hydrated in the humid air.  \n- **Use a certified N\u201195 or similar mask** if you need to be outdoors for any length of time.  \n- **Check AQI updates** (e.g., via the Pakistan Met Office or a reliable app) before planning any outings.  \n\n---\n\n### 2. Sensitive Groups  \n*People with asthma, COPD, heart disease, diabetes, the elderly, children, and pregnant women.*\n\n- **Remain indoors** in a well\u2011ventilated, air\u2011conditioned space whenever possible.  \n- **Keep rescue inhalers, medications, and a thermometer** nearby; have a plan to seek medical help if symptoms worsen.  \n- **Avoid any physical exertion** (exercise, chores, walking) outdoors until AQI drops below \u201cmoderate\u201d (AQ",
+    "latency_ms": 940.23,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
