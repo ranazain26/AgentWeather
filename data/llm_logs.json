@@ -673,5 +673,14 @@
     "latency_ms": 963.89,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-24T10:06:24.284532+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=232.0 (high), aqi=234.0 (high), aqi=237.0 (high), aqi=241.0 (high), aqi=247.0 (high), aqi=253.0 (high), humidity=87.0 (high), aqi=260.0 (high)",
+    "response": "**Lahore Weather Hazard Guidance**  \n*Current conditions: AQI values ranging from 232\u202f\u2013\u202f260 (high) and humidity 87\u202f% (high).*  \n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during peak traffic hours (8\u202fam\u201110\u202fam, 5\u202fpm\u20117\u202fpm).  \n- Keep windows and doors closed; use air\u2011conditioners or fans on \u201crecirculate\u201d mode to limit outdoor air intake.  \n- If you must go outside, wear a clean N95 or equivalent mask to reduce inhalation of pollutants.  \n- Drink plenty of water (\u2265\u202f2\u202fL/day) to stay hydrated in the humid air.  \n- Monitor local AQI updates (e.g., via the Pakistan Environmental Protection Agency app) and follow any official alerts.  \n\n---\n\n### 2. Sensitive Groups  \n*(Children, elderly, pregnant women, people with asthma, COPD, heart disease, or other respiratory/cardiovascular conditions)*  \n- **Remain indoors** and avoid any outdoor exertion.  \n- Use a high\u2011efficiency particulate air (HEPA) filter or keep air\u2011conditioner filters clean to improve indoor air quality.  \n- Keep rescue inhalers, prescribed medications, and a list of emergency contacts readily available.  \n- If symptoms (cough, shortness of breath, chest tightness) worsen, seek medical care promptly.  \n- Limit opening doors/windows; if ventilation is needed, do it for short periods when AQ",
+    "latency_ms": 955.93,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
