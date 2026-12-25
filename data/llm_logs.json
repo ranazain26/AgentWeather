@@ -736,5 +736,23 @@
     "latency_ms": 772.77,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-25T22:41:37.485189+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=377.0 (high), humidity=87.0 (high), aqi=361.0 (high), humidity=87.0 (high), aqi=347.0 (high), humidity=92.0 (high), aqi=330.0 (high), humidity=93.0 (high)",
+    "response": "**Lahore Weather Hazard Guidance**  \n*Current conditions: Very high Air\u2011Quality Index (AQI\u202f\u2248\u202f330\u2011380, \u201chazardous\u201d) and high humidity (\u2248\u202f87\u201193\u202f%).*  \n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during the hottest part of the day (10\u202fam\u202f\u2013\u202f4\u202fpm).  \n- **Close windows and doors**; use fans or air\u2011conditioners on \u201crecirculate\u201d mode to limit outdoor air intake.  \n- **Run an air purifier** (HEPA or with activated carbon) if you have one; keep it on continuously.  \n- **Limit physical exertion** \u2013 avoid jogging, cycling, or heavy housework outdoors.  \n- **Drink plenty of water** (\u2248\u202f2\u202fL/day) to stay hydrated in the humid heat.  \n- **Check AQI updates** (e.g., Pakistan Meteorological Department app) before planning any outdoor activity.  \n\n---\n\n### 2. Sensitive Groups  \n*(Children, older adults, pregnant people, people with asthma, COPD, heart disease, diabetes, or other chronic conditions)*  \n- **Remain indoors** in a well\u2011ventilated, air\u2011conditioned space; keep doors and windows shut.  \n- **Use a medical\u2011grade air purifier** or wear a N95/FFP2 mask if you must step outside for a short time.  \n- **Take prescribed medications** (e.g., inhalers) as directed; keep rescue inhalers handy.  \n- **Monitor symptoms** (shortness of breath, chest tightness, dizziness). Seek medical care immediately if they worsen.  \n- **Stay hydrated** (\u2265\u202f2\u202fL",
+    "latency_ms": 873.11,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-25T22:50:02.699683+00:00",
+    "agent_name": "weather_report_agent",
+    "prompt": "Write a concise news-style weather broadcast for Lahore, Pakistan for the next 24 hours. Mention practical implications, avoid inventing details, and use the provided forecast only: {\"aqi\": {\"min\": 171.0, \"max\": 377.0}, \"temperature\": {\"min\": 11.0, \"max\": 18.8}, \"precipitation_mm\": {\"min\": 0.0, \"max\": 7.6}, \"rain_probability\": {\"min\": 0.0, \"max\": 98.0}, \"humidity\": {\"min\": 82.0, \"max\": 97.0}, \"uv_index\": {\"min\": 0.0, \"max\": 2.5}, \"wind_speed\": {\"min\": 0.0, \"max\": 11.9}, \"wind_direction\": {\"min\": 0.0, \"max\": 243.0}}",
+    "response": "**Lahore Weather Update \u2013 Next 24 Hours**\n\n- **Temperature:** Expect a cool day with highs reaching **18.8\u202f\u00b0C** and overnight lows dropping to **11\u202f\u00b0C**. Dress in layers; a light jacket will be comfortable in the evening.\n\n- **Rain:** Showers are possible, with precipitation ranging from **0\u202fmm to 7.6\u202fmm** and a rain\u2011chance that could climb as high as **98\u202f%**. Keep an umbrella or raincoat handy, especially in the late afternoon and evening.\n\n- **Humidity:** Moisture will stay high, between **82\u202f% and 97\u202f%**, making the air feel damp. Ventilate indoor spaces briefly when possible to reduce indoor humidity.\n\n- **Air Quality:** The AQI is projected to stay in the **unhealthy** range, from **171 to 377**. Sensitive groups\u2014children, the elderly, and those with respiratory conditions\u2014should limit outdoor exertion and consider using masks or staying indoors when the haze is thickest.\n\n- **UV Index:** UV levels will be low, **0 to 2.5**, so sunscreen is optional but can be used for prolonged outdoor exposure.\n\n- **Wind:** Winds will be light to moderate, **0\u201311.9\u202fkm/h**, shifting from calm to a south\u2011west direction (up to **243\u00b0**). No significant impact on travel is expected.\n\n**Practical Takeaway:** Carry a rain\u2011ready outer layer, limit strenuous outdoor activity if you have breathing sensitivities, and stay prepared for a chilly, damp night.",
+    "latency_ms": 915.93,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
