@@ -700,5 +700,14 @@
     "latency_ms": 940.23,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-25T03:09:01.516858+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=354.0 (high), humidity=93.0 (high), aqi=356.0 (high), humidity=86.0 (high), aqi=358.0 (high), aqi=360.0 (high), aqi=364.0 (high), aqi=368.0 (high)",
+    "response": "**Lahore Weather Hazard Guidance \u2013 High Air\u2011Quality Index (AQI\u202f\u2248\u202f354\u2011368) & High Humidity (\u2248\u202f86\u201193\u202f%)**\n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during the hottest part of the day (10\u202fam\u202f\u2013\u202f4\u202fpm).  \n- **Close windows and doors**; use air\u2011conditioners or fans on \u201crecirculate\u201d mode to limit outdoor air intake.  \n- **Use an N95/KN95 mask** if you must go outside for a short trip (e.g., pharmacy, grocery).  \n- **Drink plenty of water** (\u2248\u202f2\u202fL/day) to stay hydrated in the humid heat.  \n- **Avoid strenuous activity** such as jogging, cycling, or heavy housework outdoors.  \n- **Check the AQI** on a reliable app or website before planning any outdoor errands.  \n\n---\n\n### 2. Sensitive Groups  \n*(Children, elderly, pregnant people, people with asthma, COPD, heart disease, diabetes, or other chronic conditions)*  \n- **Remain indoors** in a well\u2011ventilated, air\u2011conditioned space whenever possible.  \n- **Keep medication** (e.g., inhalers, heart meds) handy and follow your doctor\u2019s action plan.  \n- **Wear a properly fitted N95/KN95 mask** if you must step outside for essential reasons.  \n- **Limit outdoor exposure** to less than 15\u202fminutes and avoid peak heat hours.  \n- **Monitor symptoms** (shortness of breath, chest tightness, dizziness). Seek medical help immediately if they worsen.  \n- **Stay hydrated** (aim for 2\u20133\u202f",
+    "latency_ms": 855.55,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
