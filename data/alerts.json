@@ -2,80 +2,8 @@
   {
     "audience": "General Public",
     "severity": "high",
-    "message": "Take precautions for aqi 377.0; humidity 87.0; aqi 361.0; humidity 87.0. Follow local advisories and reduce exposure.",
+    "message": "Take precautions for aqi 315.0; rain probability 78.0; humidity 91.0; aqi 300.0. Follow local advisories and reduce exposure.",
     "hazards": [
-      {
-        "timestamp": 1798153200,
-        "target_time": 1798239600,
-        "target_time_iso": "2026-12-25T23:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 377.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1798153200,
-        "target_time": 1798239600,
-        "target_time_iso": "2026-12-25T23:00:00Z",
-        "metric": "humidity",
-        "forecast_value": 87.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1798156800,
-        "target_time": 1798243200,
-        "target_time_iso": "2026-12-26T00:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 361.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1798156800,
-        "target_time": 1798243200,
-        "target_time_iso": "2026-12-26T00:00:00Z",
-        "metric": "humidity",
-        "forecast_value": 87.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1798160400,
-        "target_time": 1798246800,
-        "target_time_iso": "2026-12-26T01:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 347.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1798160400,
-        "target_time": 1798246800,
-        "target_time_iso": "2026-12-26T01:00:00Z",
-        "metric": "humidity",
-        "forecast_value": 92.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1798164000,
-        "target_time": 1798250400,
-        "target_time_iso": "2026-12-26T02:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 330.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1798164000,
-        "target_time": 1798250400,
-        "target_time_iso": "2026-12-26T02:00:00Z",
-        "metric": "humidity",
-        "forecast_value": 93.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
       {
         "timestamp": 1798167600,
         "target_time": 1798254000,
@@ -111,87 +39,87 @@
         "forecast_value": 300.0,
         "model_family": "24h Naive Baseline",
         "severity": "high"
+      },
+      {
+        "timestamp": 1798171200,
+        "target_time": 1798257600,
+        "target_time_iso": "2026-12-26T04:00:00Z",
+        "metric": "rain_probability",
+        "forecast_value": 85.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1798171200,
+        "target_time": 1798257600,
+        "target_time_iso": "2026-12-26T04:00:00Z",
+        "metric": "humidity",
+        "forecast_value": 90.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1798174800,
+        "target_time": 1798261200,
+        "target_time_iso": "2026-12-26T05:00:00Z",
+        "metric": "aqi",
+        "forecast_value": 294.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1798174800,
+        "target_time": 1798261200,
+        "target_time_iso": "2026-12-26T05:00:00Z",
+        "metric": "rain_probability",
+        "forecast_value": 87.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1798174800,
+        "target_time": 1798261200,
+        "target_time_iso": "2026-12-26T05:00:00Z",
+        "metric": "humidity",
+        "forecast_value": 86.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1798178400,
+        "target_time": 1798264800,
+        "target_time_iso": "2026-12-26T06:00:00Z",
+        "metric": "aqi",
+        "forecast_value": 288.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1798178400,
+        "target_time": 1798264800,
+        "target_time_iso": "2026-12-26T06:00:00Z",
+        "metric": "rain_probability",
+        "forecast_value": 84.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1798182000,
+        "target_time": 1798268400,
+        "target_time_iso": "2026-12-26T07:00:00Z",
+        "metric": "aqi",
+        "forecast_value": 283.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
       }
     ],
-    "issued_at": "2026-12-25T22:41:37.485245+00:00"
+    "issued_at": "2026-12-26T03:00:25.154457+00:00"
   },
   {
     "audience": "Sensitive Groups",
     "severity": "high",
-    "message": "Take precautions for aqi 377.0; humidity 87.0; aqi 361.0; humidity 87.0. Follow local advisories and reduce exposure.",
+    "message": "Take precautions for aqi 315.0; rain probability 78.0; humidity 91.0; aqi 300.0. Follow local advisories and reduce exposure.",
     "hazards": [
-      {
-        "timestamp": 1798153200,
-        "target_time": 1798239600,
-        "target_time_iso": "2026-12-25T23:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 377.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1798153200,
-        "target_time": 1798239600,
-        "target_time_iso": "2026-12-25T23:00:00Z",
-        "metric": "humidity",
-        "forecast_value": 87.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1798156800,
-        "target_time": 1798243200,
-        "target_time_iso": "2026-12-26T00:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 361.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1798156800,
-        "target_time": 1798243200,
-        "target_time_iso": "2026-12-26T00:00:00Z",
-        "metric": "humidity",
-        "forecast_value": 87.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1798160400,
-        "target_time": 1798246800,
-        "target_time_iso": "2026-12-26T01:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 347.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1798160400,
-        "target_time": 1798246800,
-        "target_time_iso": "2026-12-26T01:00:00Z",
-        "metric": "humidity",
-        "forecast_value": 92.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1798164000,
-        "target_time": 1798250400,
-        "target_time_iso": "2026-12-26T02:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 330.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1798164000,
-        "target_time": 1798250400,
-        "target_time_iso": "2026-12-26T02:00:00Z",
-        "metric": "humidity",
-        "forecast_value": 93.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
       {
         "timestamp": 1798167600,
         "target_time": 1798254000,
@@ -227,87 +155,87 @@
         "forecast_value": 300.0,
         "model_family": "24h Naive Baseline",
         "severity": "high"
+      },
+      {
+        "timestamp": 1798171200,
+        "target_time": 1798257600,
+        "target_time_iso": "2026-12-26T04:00:00Z",
+        "metric": "rain_probability",
+        "forecast_value": 85.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1798171200,
+        "target_time": 1798257600,
+        "target_time_iso": "2026-12-26T04:00:00Z",
+        "metric": "humidity",
+        "forecast_value": 90.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1798174800,
+        "target_time": 1798261200,
+        "target_time_iso": "2026-12-26T05:00:00Z",
+        "metric": "aqi",
+        "forecast_value": 294.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1798174800,
+        "target_time": 1798261200,
+        "target_time_iso": "2026-12-26T05:00:00Z",
+        "metric": "rain_probability",
+        "forecast_value": 87.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1798174800,
+        "target_time": 1798261200,
+        "target_time_iso": "2026-12-26T05:00:00Z",
+        "metric": "humidity",
+        "forecast_value": 86.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1798178400,
+        "target_time": 1798264800,
+        "target_time_iso": "2026-12-26T06:00:00Z",
+        "metric": "aqi",
+        "forecast_value": 288.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1798178400,
+        "target_time": 1798264800,
+        "target_time_iso": "2026-12-26T06:00:00Z",
+        "metric": "rain_probability",
+        "forecast_value": 84.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1798182000,
+        "target_time": 1798268400,
+        "target_time_iso": "2026-12-26T07:00:00Z",
+        "metric": "aqi",
+        "forecast_value": 283.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
       }
     ],
-    "issued_at": "2026-12-25T22:41:37.485262+00:00"
+    "issued_at": "2026-12-26T03:00:25.154472+00:00"
   },
   {
     "audience": "Outdoor Workers",
     "severity": "high",
-    "message": "Take precautions for aqi 377.0; humidity 87.0; aqi 361.0; humidity 87.0. Follow local advisories and reduce exposure.",
+    "message": "Take precautions for aqi 315.0; rain probability 78.0; humidity 91.0; aqi 300.0. Follow local advisories and reduce exposure.",
     "hazards": [
-      {
-        "timestamp": 1798153200,
-        "target_time": 1798239600,
-        "target_time_iso": "2026-12-25T23:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 377.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1798153200,
-        "target_time": 1798239600,
-        "target_time_iso": "2026-12-25T23:00:00Z",
-        "metric": "humidity",
-        "forecast_value": 87.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1798156800,
-        "target_time": 1798243200,
-        "target_time_iso": "2026-12-26T00:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 361.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1798156800,
-        "target_time": 1798243200,
-        "target_time_iso": "2026-12-26T00:00:00Z",
-        "metric": "humidity",
-        "forecast_value": 87.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1798160400,
-        "target_time": 1798246800,
-        "target_time_iso": "2026-12-26T01:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 347.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1798160400,
-        "target_time": 1798246800,
-        "target_time_iso": "2026-12-26T01:00:00Z",
-        "metric": "humidity",
-        "forecast_value": 92.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1798164000,
-        "target_time": 1798250400,
-        "target_time_iso": "2026-12-26T02:00:00Z",
-        "metric": "aqi",
-        "forecast_value": 330.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
-      {
-        "timestamp": 1798164000,
-        "target_time": 1798250400,
-        "target_time_iso": "2026-12-26T02:00:00Z",
-        "metric": "humidity",
-        "forecast_value": 93.0,
-        "model_family": "24h Naive Baseline",
-        "severity": "high"
-      },
       {
         "timestamp": 1798167600,
         "target_time": 1798254000,
@@ -343,8 +271,80 @@
         "forecast_value": 300.0,
         "model_family": "24h Naive Baseline",
         "severity": "high"
+      },
+      {
+        "timestamp": 1798171200,
+        "target_time": 1798257600,
+        "target_time_iso": "2026-12-26T04:00:00Z",
+        "metric": "rain_probability",
+        "forecast_value": 85.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1798171200,
+        "target_time": 1798257600,
+        "target_time_iso": "2026-12-26T04:00:00Z",
+        "metric": "humidity",
+        "forecast_value": 90.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1798174800,
+        "target_time": 1798261200,
+        "target_time_iso": "2026-12-26T05:00:00Z",
+        "metric": "aqi",
+        "forecast_value": 294.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1798174800,
+        "target_time": 1798261200,
+        "target_time_iso": "2026-12-26T05:00:00Z",
+        "metric": "rain_probability",
+        "forecast_value": 87.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1798174800,
+        "target_time": 1798261200,
+        "target_time_iso": "2026-12-26T05:00:00Z",
+        "metric": "humidity",
+        "forecast_value": 86.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1798178400,
+        "target_time": 1798264800,
+        "target_time_iso": "2026-12-26T06:00:00Z",
+        "metric": "aqi",
+        "forecast_value": 288.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1798178400,
+        "target_time": 1798264800,
+        "target_time_iso": "2026-12-26T06:00:00Z",
+        "metric": "rain_probability",
+        "forecast_value": 84.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
+      },
+      {
+        "timestamp": 1798182000,
+        "target_time": 1798268400,
+        "target_time_iso": "2026-12-26T07:00:00Z",
+        "metric": "aqi",
+        "forecast_value": 283.0,
+        "model_family": "24h Naive Baseline",
+        "severity": "high"
       }
     ],
-    "issued_at": "2026-12-25T22:41:37.485275+00:00"
+    "issued_at": "2026-12-26T03:00:25.154484+00:00"
   }
 ]

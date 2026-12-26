@@ -754,5 +754,14 @@
     "latency_ms": 915.93,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-26T03:00:25.154404+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=315.0 (high), rain_probability=78.0 (high), humidity=91.0 (high), aqi=300.0 (high), rain_probability=85.0 (high), humidity=90.0 (high), aqi=294.0 (high), rain_probability=87.0 (high)",
+    "response": "**Lahore Weather Hazard Guidance \u2013 Today**  \n*Key conditions:*  \n- **Air Quality Index (AQI):** ~300\u202f\u2013\u202f315\u202f(High \u2013 unhealthy for everyone)  \n- **Rain probability:** 78\u202f%\u202f\u2013\u202f87\u202f% (high)  \n- **Humidity:** 90\u202f%\u202f\u2013\u202f91\u202f% (very high)  \n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during peak traffic hours when pollution spikes.  \n- **Close windows and doors**; use air\u2011conditioners or fans on \u201crecirculate\u201d mode if you have them.  \n- **Wear a N95/KN95 mask** if you must go outside for essential reasons.  \n- **Limit strenuous activity** (e.g., jogging, heavy housework) until the air clears.  \n- **Carry water** and drink regularly to stay hydrated in the humid heat.  \n- **Check local flood alerts** before traveling; avoid low\u2011lying streets that could flood.  \n\n---\n\n### 2. Sensitive Groups  \n*(Children, seniors, pregnant people, and anyone with asthma, COPD, heart disease, or other respiratory/cardiovascular conditions)*  \n- **Remain indoors** in a well\u2011ventilated but sealed",
+    "latency_ms": 961.39,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
