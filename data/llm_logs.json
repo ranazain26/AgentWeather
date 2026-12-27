@@ -826,5 +826,14 @@
     "latency_ms": 949.95,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-27T19:37:07.189200+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=191.0 (high), humidity=87.0 (high), aqi=173.0 (high), humidity=87.0 (high), aqi=176.0 (high), humidity=89.0 (high), aqi=180.0 (high), humidity=90.0 (high)",
+    "response": "**Lahore Weather Hazard Guidance**  \n*Current conditions: Air\u2011Quality Index (AQI) 170\u2011190\u202f(High/Unhealthy for Sensitive Groups); Relative Humidity 87\u201190\u202f% (very high).*  \n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during mid\u2011day when pollution peaks.  \n- **Close windows & doors**; use air\u2011conditioners or fans on \u201crecirculate\u201d mode if filters are clean.  \n- **Keep hydrated** \u2013 drink at least 2\u202fL of water a day; replace fluids lost through sweating.  \n- **Avoid strenuous exercise** outdoors; choose indoor workouts or postpone until AQI improves.  \n- **Check updates** every 3\u20114\u202fhours (e.g., local news, weather apps) for AQI and humidity changes.  \n- **Use a simple dust mask** (N95/KN95) if you must go outside for a short period.  \n\n---\n\n### 2. Sensitive Groups  \n*(Children, older adults, pregnant women, people with asthma, COPD, heart disease, diabetes, or other chronic conditions)*  \n- **Stay indoors** and keep activity to a minimum.  \n- **Keep medication handy** (inhalers, heart meds, etc.) and follow prescribed dosing.  \n- **Use an N95/KN95 mask** whenever you must step outside, even for brief trips.  \n- **Monitor symptoms** (shortness of breath, chest tightness, coughing). Seek medical help if they worsen.  \n- **Maintain a cool, dry indoor environment**: run dehumid",
+    "latency_ms": 820.81,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
