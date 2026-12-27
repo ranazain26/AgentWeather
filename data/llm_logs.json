@@ -790,5 +790,14 @@
     "latency_ms": 1026.1,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-27T00:39:34.229670+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=165.0 (high), humidity=97.0 (high), aqi=166.0 (high), rain_probability=86.0 (high), humidity=98.0 (high), aqi=167.0 (high), rain_probability=100.0 (high), humidity=97.0 (high)",
+    "response": "**Lahore Weather Hazard Guidance \u2013 Today**  \n- **Air Quality Index (AQI): 165\u2011167\u202f (High)**  \n- **Relative Humidity: 97\u201198\u202f% (Very High)**  \n- **Rain Probability: 86\u2011100\u202f% (High, with possible heavy rain)**  \n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible while the rain and high humidity continue.  \n- **Close windows and doors** to keep polluted air out; use fans or air\u2011conditioners on \u201crecirculate\u201d mode if you have them.  \n- **If you need to go outside:**  \n  - Wear a clean N95 or similar mask.  \n  - Keep outings short (\u2264\u202f15\u202fmin) and avoid busy roads.  \n- **Hydration:** Drink water regularly; the humid air can make you feel hotter than it is.  \n- **Watch for flooding:** Do not walk or drive through standing water.  \n- **Check updates** on AQI and weather alerts every 2\u20113\u202fhours (e.g., via local news or a weather app).  \n\n---\n\n",
+    "latency_ms": 783.54,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
