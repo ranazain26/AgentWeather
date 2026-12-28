@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-28T09:20:23.695204+00:00",
+  "generated_at": "2026-12-28T14:52:58.995356+00:00",
   "statistics": {
     "aqi": {
       "count": 2742,
-      "mean": 179.5583515681984,
-      "std": 46.94245805650911,
+      "mean": 179.72137126185265,
+      "std": 47.04817222701617,
       "min": 77.0,
       "median": 167.0,
       "max": 407.0,
@@ -12,9 +12,9 @@
     },
     "temperature": {
       "count": 2742,
-      "mean": 21.724339897884754,
-      "std": 6.759529480785685,
-      "min": 4.9,
+      "mean": 21.72637855579869,
+      "std": 6.752875084293443,
+      "min": 5.3,
       "median": 22.1,
       "max": 36.4,
       "missing_pct": 0.0
@@ -39,8 +39,8 @@
     },
     "humidity": {
       "count": 2742,
-      "mean": 70.60430342815464,
-      "std": 16.04878631604283,
+      "mean": 70.71079504011671,
+      "std": 15.989823246437757,
       "min": 15.0,
       "median": 73.0,
       "max": 100.0,
@@ -48,8 +48,8 @@
     },
     "uv_index": {
       "count": 2742,
-      "mean": 1.7972842555234148,
-      "std": 2.714460405951056,
+      "mean": 1.796974262817361,
+      "std": 2.714360786292297,
       "min": 0.0,
       "median": 0.0,
       "max": 10.28888563851492,
@@ -57,8 +57,8 @@
     },
     "wind_speed": {
       "count": 2742,
-      "mean": 4.558736688548505,
-      "std": 2.5463240533293696,
+      "mean": 4.5483034281546315,
+      "std": 2.535955741458615,
       "min": 0.0,
       "median": 4.4,
       "max": 27.0,
@@ -66,8 +66,8 @@
     },
     "wind_direction": {
       "count": 2742,
-      "mean": 190.4525893508388,
-      "std": 113.56431420567523,
+      "mean": 190.50218818380745,
+      "std": 113.43860870472415,
       "min": 0.0,
       "median": 188.5,
       "max": 360.0,
@@ -77,348 +77,348 @@
   "diurnal": [
     {
       "hour": 0,
-      "aqi": 176.02608695652174,
-      "temperature": 19.675478260869564,
+      "aqi": 176.19130434782608,
+      "temperature": 19.682434782608695,
       "precipitation_mm": 0.00782608695652174,
       "rain_probability": 3.9130434782608696,
-      "humidity": 80.30434782608695,
+      "humidity": 80.38260869565218,
       "uv_index": 0.0,
-      "wind_speed": 4.147826086956521,
-      "wind_direction": 181.80869565217392
+      "wind_speed": 4.1521739130434785,
+      "wind_direction": 181.34782608695653
     },
     {
       "hour": 1,
-      "aqi": 177.37391304347827,
-      "temperature": 19.207826086956523,
+      "aqi": 177.52173913043478,
+      "temperature": 19.216521739130435,
       "precipitation_mm": 0.010434782608695651,
       "rain_probability": 2.408695652173913,
-      "humidity": 81.45217391304348,
+      "humidity": 81.54782608695652,
       "uv_index": 0.0,
-      "wind_speed": 4.334504347826087,
-      "wind_direction": 170.33913043478262
+      "wind_speed": 4.340591304347826,
+      "wind_direction": 169.95652173913044
     },
     {
       "hour": 2,
-      "aqi": 177.9217391304348,
-      "temperature": 18.814695652173913,
+      "aqi": 178.0695652173913,
+      "temperature": 18.802608695652175,
       "precipitation_mm": 0.01950724637681159,
       "rain_probability": 4.556521739130435,
-      "humidity": 79.85217391304347,
+      "humidity": 79.98260869565217,
       "uv_index": 0.0,
-      "wind_speed": 4.500139130434782,
-      "wind_direction": 161.0608695652174
+      "wind_speed": 4.505773913043478,
+      "wind_direction": 160.88695652173914
     },
     {
       "hour": 3,
-      "aqi": 177.0695652173913,
-      "temperature": 18.293652173913042,
+      "aqi": 177.2086956521739,
+      "temperature": 18.302347826086958,
       "precipitation_mm": 0.0508695652173913,
       "rain_probability": 5.495652173913044,
-      "humidity": 84.8695652173913,
+      "humidity": 84.92173913043479,
       "uv_index": 0.0,
-      "wind_speed": 4.417460869565217,
-      "wind_direction": 171.02608695652174
+      "wind_speed": 4.42615652173913,
+      "wind_direction": 170.9913043478261
     },
     {
       "hour": 4,
-      "aqi": 176.9391304347826,
-      "temperature": 18.058869565217393,
+      "aqi": 177.08695652173913,
+      "temperature": 18.067565217391305,
       "precipitation_mm": 0.21913043478260869,
       "rain_probability": 5.695652173913044,
-      "humidity": 85.72173913043478,
+      "humidity": 85.77391304347826,
       "uv_index": 0.0,
-      "wind_speed": 4.396660869565217,
-      "wind_direction": 177.72173913043477
+      "wind_speed": 4.4044869565217395,
+      "wind_direction": 177.7826086956522
     },
     {
       "hour": 5,
-      "aqi": 177.42105263157896,
-      "temperature": 18.24543859649123,
+      "aqi": 177.56140350877192,
+      "temperature": 18.237105263157897,
       "precipitation_mm": 0.031578947368421054,
       "rain_probability": 6.052631578947368,
-      "humidity": 85.21052631578948,
+      "humidity": 85.1842105263158,
       "uv_index": 0.0,
-      "wind_speed": 4.800035087719298,
-      "wind_direction": 163.69298245614036
+      "wind_speed": 4.771228070175439,
+      "wind_direction": 163.97368421052633
     },
     {
       "hour": 6,
-      "aqi": 177.44736842105263,
-      "temperature": 17.604385964912282,
+      "aqi": 177.60526315789474,
+      "temperature": 17.614035087719298,
       "precipitation_mm": 0.042105263157894736,
       "rain_probability": 6.219298245614035,
-      "humidity": 87.23684210526316,
+      "humidity": 87.30701754385964,
       "uv_index": 0.00858022271953501,
-      "wind_speed": 4.5587719298245615,
-      "wind_direction": 168.67543859649123
+      "wind_speed": 4.531578947368422,
+      "wind_direction": 168.68421052631578
     },
     {
       "hour": 7,
-      "aqi": 176.76315789473685,
-      "temperature": 17.850877192982455,
+      "aqi": 177.59649122807016,
+      "temperature": 17.858771929824563,
       "precipitation_mm": 0.04122807017543859,
       "rain_probability": 5.543859649122807,
-      "humidity": 86.42105263157895,
+      "humidity": 86.51754385964912,
       "uv_index": 0.5303882067251383,
-      "wind_speed": 4.6114035087719305,
-      "wind_direction": 178.2280701754386
+      "wind_speed": 4.609649122807017,
+      "wind_direction": 178.31578947368422
     },
     {
       "hour": 8,
-      "aqi": 177.28070175438597,
-      "temperature": 19.30552631578947,
+      "aqi": 177.44736842105263,
+      "temperature": 19.30561403508772,
       "precipitation_mm": 0.05526315789473685,
       "rain_probability": 5.640350877192983,
-      "humidity": 81.12280701754386,
+      "humidity": 81.10526315789474,
       "uv_index": 1.9646326245757109,
-      "wind_speed": 4.783684210526316,
-      "wind_direction": 158.59649122807016
+      "wind_speed": 4.762456140350877,
+      "wind_direction": 158.49122807017545
     },
     {
       "hour": 9,
-      "aqi": 177.12280701754386,
-      "temperature": 21.299736842105265,
+      "aqi": 177.28947368421052,
+      "temperature": 21.290175438596492,
       "precipitation_mm": 0.11403508771929824,
       "rain_probability": 5.526315789473684,
-      "humidity": 73.78947368421052,
+      "humidity": 73.82456140350877,
       "uv_index": 3.6961676070327387,
-      "wind_speed": 3.8223508771929824,
-      "wind_direction": 163.71052631578948
+      "wind_speed": 3.770456140350877,
+      "wind_direction": 161.81578947368422
     },
     {
       "hour": 10,
-      "aqi": 177.6315789473684,
-      "temperature": 23.153508771929825,
+      "aqi": 177.80701754385964,
+      "temperature": 23.156140350877195,
       "precipitation_mm": 0.034210526315789476,
       "rain_probability": 4.473684210526316,
-      "humidity": 65.78947368421052,
-      "uv_index": 5.26556234348458,
-      "wind_speed": 3.623684210526316,
-      "wind_direction": 171.140350877193
+      "humidity": 65.82456140350877,
+      "uv_index": 5.2651237469933525,
+      "wind_speed": 3.6421052631578945,
+      "wind_direction": 169.92105263157896
     },
     {
       "hour": 11,
-      "aqi": 177.05263157894737,
-      "temperature": 24.740614035087717,
+      "aqi": 177.2280701754386,
+      "temperature": 24.716578947368422,
       "precipitation_mm": 0.034210526315789476,
       "rain_probability": 6.017543859649122,
-      "humidity": 58.21052631578947,
-      "uv_index": 6.369311728249505,
-      "wind_speed": 4.68119298245614,
-      "wind_direction": 208.64912280701753
+      "humidity": 58.19298245614035,
+      "uv_index": 6.3671187457933645,
+      "wind_speed": 4.641333333333333,
+      "wind_direction": 211.28947368421052
     },
     {
       "hour": 12,
-      "aqi": 177.01754385964912,
-      "temperature": 25.781491228070177,
+      "aqi": 177.2017543859649,
+      "temperature": 25.770087719298246,
       "precipitation_mm": 0.04649122807017544,
       "rain_probability": 8.543859649122806,
-      "humidity": 54.12280701754386,
+      "humidity": 54.24561403508772,
       "uv_index": 6.794779697979999,
-      "wind_speed": 4.605403508771929,
-      "wind_direction": 217.01754385964912
+      "wind_speed": 4.622070175438597,
+      "wind_direction": 217.4561403508772
     },
     {
       "hour": 13,
-      "aqi": 177.00877192982455,
-      "temperature": 26.411315789473683,
+      "aqi": 177.18421052631578,
+      "temperature": 26.403421052631582,
       "precipitation_mm": 0.006140350877192983,
       "rain_probability": 5.666666666666667,
-      "humidity": 51.09649122807018,
-      "uv_index": 6.50220646509161,
-      "wind_speed": 4.981719298245615,
-      "wind_direction": 227.60526315789474
+      "humidity": 51.23684210526316,
+      "uv_index": 6.497820500179329,
+      "wind_speed": 4.997508771929825,
+      "wind_direction": 227.92105263157896
     },
     {
       "hour": 14,
-      "aqi": 177.46491228070175,
-      "temperature": 26.47078947368421,
+      "aqi": 177.64912280701753,
+      "temperature": 26.488157894736844,
       "precipitation_mm": 0.028070175438596492,
       "rain_probability": 5.517543859649122,
-      "humidity": 49.3859649122807,
-      "uv_index": 5.4506500627828265,
-      "wind_speed": 5.752070175438597,
-      "wind_direction": 219.6315789473684
+      "humidity": 49.37719298245614,
+      "uv_index": 5.44977286980037,
+      "wind_speed": 5.684561403508772,
+      "wind_direction": 219.46491228070175
     },
     {
       "hour": 15,
-      "aqi": 180.42105263157896,
-      "temperature": 26.449912280701753,
+      "aqi": 179.7982456140351,
+      "temperature": 26.447280701754384,
       "precipitation_mm": 0.034210526315789476,
       "rain_probability": 13.105263157894736,
-      "humidity": 49.71052631578947,
-      "uv_index": 3.918974624576598,
-      "wind_speed": 5.347508771929824,
-      "wind_direction": 220.90350877192984
+      "humidity": 49.86842105263158,
+      "uv_index": 3.922921992997651,
+      "wind_speed": 5.370315789473684,
+      "wind_direction": 221.14912280701753
     },
     {
       "hour": 16,
-      "aqi": 184.51754385964912,
-      "temperature": 25.773684210526316,
+      "aqi": 184.71052631578948,
+      "temperature": 25.772807017543858,
       "precipitation_mm": 0.02456140350877193,
       "rain_probability": 7.359649122807017,
-      "humidity": 55.228070175438596,
-      "uv_index": 2.1396326245757105,
-      "wind_speed": 4.565789473684211,
-      "wind_direction": 209.359649122807
+      "humidity": 55.3421052631579,
+      "uv_index": 2.136123852645886,
+      "wind_speed": 4.569298245614035,
+      "wind_direction": 209.57894736842104
     },
     {
       "hour": 17,
-      "aqi": 188.42105263157896,
-      "temperature": 24.80280701754386,
+      "aqi": 188.60526315789474,
+      "temperature": 24.800263157894737,
       "precipitation_mm": 0.014912280701754385,
       "rain_probability": 3.482456140350877,
-      "humidity": 58.41228070175438,
+      "humidity": 58.64912280701754,
       "uv_index": 0.5799496102339102,
-      "wind_speed": 4.897228070175439,
-      "wind_direction": 211.7982456140351
+      "wind_speed": 4.838175438596491,
+      "wind_direction": 211.5701754385965
     },
     {
       "hour": 18,
-      "aqi": 190.0701754385965,
-      "temperature": 23.392105263157895,
+      "aqi": 190.25438596491227,
+      "temperature": 23.404298245614036,
       "precipitation_mm": 0.016666666666666666,
       "rain_probability": 3.482456140350877,
-      "humidity": 64.7280701754386,
+      "humidity": 64.93859649122807,
       "uv_index": 0.00858022271953501,
-      "wind_speed": 4.43859649122807,
-      "wind_direction": 223.43859649122808
+      "wind_speed": 4.439614035087719,
+      "wind_direction": 223.3421052631579
     },
     {
       "hour": 19,
-      "aqi": 188.69298245614036,
-      "temperature": 22.522807017543858,
+      "aqi": 188.87719298245614,
+      "temperature": 22.533333333333335,
       "precipitation_mm": 0.02982456140350877,
       "rain_probability": 4.456140350877193,
-      "humidity": 68.13157894736842,
+      "humidity": 68.23684210526316,
       "uv_index": 0.0,
-      "wind_speed": 4.548245614035087,
-      "wind_direction": 208.19298245614036
+      "wind_speed": 4.530701754385965,
+      "wind_direction": 207.76315789473685
     },
     {
       "hour": 20,
-      "aqi": 185.69298245614036,
-      "temperature": 21.83938596491228,
+      "aqi": 185.8684210526316,
+      "temperature": 21.825263157894735,
       "precipitation_mm": 0.051754385964912275,
       "rain_probability": 3.4210526315789473,
-      "humidity": 68.19298245614036,
+      "humidity": 68.66666666666667,
       "uv_index": 0.0,
-      "wind_speed": 4.693578947368421,
-      "wind_direction": 201.06140350877192
+      "wind_speed": 4.682526315789474,
+      "wind_direction": 204.07894736842104
     },
     {
       "hour": 21,
-      "aqi": 180.9561403508772,
-      "temperature": 21.021929824561404,
+      "aqi": 181.1315789473684,
+      "temperature": 21.028947368421054,
       "precipitation_mm": 0.05,
       "rain_probability": 5.43859649122807,
-      "humidity": 73.58771929824562,
+      "humidity": 73.65789473684211,
       "uv_index": 0.0,
-      "wind_speed": 4.345614035087719,
-      "wind_direction": 189.8859649122807
+      "wind_speed": 4.333333333333333,
+      "wind_direction": 189.43859649122808
     },
     {
       "hour": 22,
-      "aqi": 178.50877192982455,
-      "temperature": 20.384122807017544,
+      "aqi": 178.67543859649123,
+      "temperature": 20.394649122807017,
       "precipitation_mm": 0.028947368421052635,
       "rain_probability": 3.675438596491228,
-      "humidity": 76.26315789473684,
+      "humidity": 76.28947368421052,
       "uv_index": 0.0,
-      "wind_speed": 4.249122807017543,
-      "wind_direction": 182.3859649122807
+      "wind_speed": 4.247368421052632,
+      "wind_direction": 181.93859649122808
     },
     {
       "hour": 23,
-      "aqi": 174.73043478260868,
-      "temperature": 20.422434782608693,
+      "aqi": 174.89565217391305,
+      "temperature": 20.453565217391304,
       "precipitation_mm": 0.010434782608695651,
       "rain_probability": 3.3217391304347825,
-      "humidity": 75.10434782608695,
+      "humidity": 75.42608695652174,
       "uv_index": 0.0,
-      "wind_speed": 4.317947826086956,
-      "wind_direction": 185.76521739130436
+      "wind_speed": 4.296034782608696,
+      "wind_direction": 185.7391304347826
     }
   ],
   "correlation": {
     "aqi": {
       "aqi": 1.0,
-      "temperature": -0.32047668804779206,
-      "precipitation_mm": 0.02468212894949439,
-      "rain_probability": -0.059003166210197355,
-      "humidity": 0.10386115857285214,
-      "uv_index": -0.13071520604938167,
-      "wind_speed": -0.206945630969681,
-      "wind_direction": -0.025747589625965673
+      "temperature": -0.3267540368634281,
+      "precipitation_mm": 0.02422777092229259,
+      "rain_probability": -0.059745018805474115,
+      "humidity": 0.10929753725505684,
+      "uv_index": -0.13209400959010859,
+      "wind_speed": -0.2114009546298392,
+      "wind_direction": -0.024132334328264633
     },
     "temperature": {
-      "aqi": -0.32047668804779206,
+      "aqi": -0.3267540368634281,
       "temperature": 1.0,
-      "precipitation_mm": -0.03725514078847521,
-      "rain_probability": 7.754342386616362e-05,
-      "humidity": -0.5111167895130784,
-      "uv_index": 0.5212653500453917,
-      "wind_speed": 0.056626995537474994,
-      "wind_direction": -0.06683272151019337
+      "precipitation_mm": -0.037326607939090144,
+      "rain_probability": 1.4324973372300588e-06,
+      "humidity": -0.5220454277371788,
+      "uv_index": 0.521499738796485,
+      "wind_speed": 0.06297359586922686,
+      "wind_direction": -0.0674740383169908
     },
     "precipitation_mm": {
-      "aqi": 0.02468212894949439,
-      "temperature": -0.03725514078847521,
+      "aqi": 0.02422777092229259,
+      "temperature": -0.037326607939090144,
       "precipitation_mm": 1.0,
       "rain_probability": 0.4589083258640886,
-      "humidity": 0.13551830777206295,
-      "uv_index": -0.024335638598927584,
-      "wind_speed": 0.16922543433595097,
-      "wind_direction": -0.08858237286730697
+      "humidity": 0.1352513157689839,
+      "uv_index": -0.024323384051417145,
+      "wind_speed": 0.1703909514318328,
+      "wind_direction": -0.08873086995437095
     },
     "rain_probability": {
-      "aqi": -0.059003166210197355,
-      "temperature": 7.754342386616362e-05,
+      "aqi": -0.059745018805474115,
+      "temperature": 1.4324973372300588e-06,
       "precipitation_mm": 0.4589083258640886,
       "rain_probability": 1.0,
-      "humidity": 0.15205095515351952,
-      "uv_index": 0.0403068933800361,
-      "wind_speed": 0.2542378738600745,
-      "wind_direction": -0.11475495485667771
+      "humidity": 0.15093091504315603,
+      "uv_index": 0.040337193816077845,
+      "wind_speed": 0.2563155897143946,
+      "wind_direction": -0.11499246025650617
     },
     "humidity": {
-      "aqi": 0.10386115857285214,
-      "temperature": -0.5111167895130784,
-      "precipitation_mm": 0.13551830777206295,
-      "rain_probability": 0.15205095515351952,
+      "aqi": 0.10929753725505684,
+      "temperature": -0.5220454277371788,
+      "precipitation_mm": 0.1352513157689839,
+      "rain_probability": 0.15093091504315603,
       "humidity": 1.0,
-      "uv_index": -0.5882712434603452,
-      "wind_speed": -0.060507063671047356,
-      "wind_direction": -0.25487567962234475
+      "uv_index": -0.5932239390007236,
+      "wind_speed": -0.058152299523412505,
+      "wind_direction": -0.2506172688260963
     },
     "uv_index": {
-      "aqi": -0.13071520604938167,
-      "temperature": 0.5212653500453917,
-      "precipitation_mm": -0.024335638598927584,
-      "rain_probability": 0.0403068933800361,
-      "humidity": -0.5882712434603452,
+      "aqi": -0.13209400959010859,
+      "temperature": 0.521499738796485,
+      "precipitation_mm": -0.024323384051417145,
+      "rain_probability": 0.040337193816077845,
+      "humidity": -0.5932239390007236,
       "uv_index": 1.0,
-      "wind_speed": 0.06054611437318601,
-      "wind_direction": 0.04963075618250262
+      "wind_speed": 0.061947540416302155,
+      "wind_direction": 0.05013817041566343
     },
     "wind_speed": {
-      "aqi": -0.206945630969681,
-      "temperature": 0.056626995537474994,
-      "precipitation_mm": 0.16922543433595097,
-      "rain_probability": 0.2542378738600745,
-      "humidity": -0.060507063671047356,
-      "uv_index": 0.06054611437318601,
+      "aqi": -0.2114009546298392,
+      "temperature": 0.06297359586922686,
+      "precipitation_mm": 0.1703909514318328,
+      "rain_probability": 0.2563155897143946,
+      "humidity": -0.058152299523412505,
+      "uv_index": 0.061947540416302155,
       "wind_speed": 1.0,
-      "wind_direction": -0.020630042949190398
+      "wind_direction": -0.020920306689758143
     },
     "wind_direction": {
-      "aqi": -0.025747589625965673,
-      "temperature": -0.06683272151019337,
-      "precipitation_mm": -0.08858237286730697,
-      "rain_probability": -0.11475495485667771,
-      "humidity": -0.25487567962234475,
-      "uv_index": 0.04963075618250262,
-      "wind_speed": -0.020630042949190398,
+      "aqi": -0.024132334328264633,
+      "temperature": -0.0674740383169908,
+      "precipitation_mm": -0.08873086995437095,
+      "rain_probability": -0.11499246025650617,
+      "humidity": -0.2506172688260963,
+      "uv_index": 0.05013817041566343,
+      "wind_speed": -0.020920306689758143,
       "wind_direction": 1.0
     }
   },
@@ -426,131 +426,131 @@
     "aqi": [
       {
         "feature": "uv_index_rolling_std_24h",
-        "importance": 43.740007755386955
+        "importance": 43.78389283593176
       },
       {
         "feature": "aqi",
-        "importance": 40.951571109414054
+        "importance": 40.88822589668068
       },
       {
         "feature": "aqi_rolling_mean_6h",
-        "importance": 3.64873249238419
+        "importance": 3.6308521740095823
       },
       {
         "feature": "aqi_rolling_std_24h",
-        "importance": 3.1614188467650504
-      },
-      {
-        "feature": "temperature_rolling_std_24h",
-        "importance": 3.097159293032199
+        "importance": 3.154698199297392
       },
       {
         "feature": "aqi_lag_24h",
-        "importance": 3.07719514642943
+        "importance": 3.027167409509106
+      },
+      {
+        "feature": "temperature_rolling_std_24h",
+        "importance": 3.026029250034573
       },
       {
         "feature": "wind_v_rolling_std_24h",
-        "importance": 2.876645027871685
+        "importance": 2.91788732958816
       },
       {
         "feature": "humidity_rolling_std_24h",
-        "importance": 1.5875441171166855
+        "importance": 1.6062683844733503
       },
       {
         "feature": "day_of_week",
-        "importance": 1.5075127776688984
+        "importance": 1.5111440110659644
       },
       {
         "feature": "wind_u_rolling_mean_6h",
-        "importance": 1.3918382242890193
+        "importance": 1.3831496553400282
       },
       {
         "feature": "wind_speed_rolling_mean_6h",
-        "importance": 0.9927121902249392
+        "importance": 0.9891558495486911
       },
       {
         "feature": "aqi_diff_1h",
-        "importance": 0.653522661573734
+        "importance": 0.6657299166834161
       },
       {
         "feature": "aqi_lag_1h",
-        "importance": 0.5848348858879672
-      },
-      {
-        "feature": "wind_u_lag_1h",
-        "importance": 0.28063356329664585
+        "importance": 0.5862288806718361
       },
       {
         "feature": "hour_cos",
-        "importance": 0.27296898382085927
+        "importance": 0.2942096987659487
+      },
+      {
+        "feature": "wind_u_lag_1h",
+        "importance": 0.2817811598140643
       }
     ],
     "temperature": [
       {
         "feature": "temperature",
-        "importance": 7.6662604235208605
+        "importance": 7.660877880377768
       },
       {
         "feature": "temperature_lag_24h",
-        "importance": 0.19332420634083117
+        "importance": 0.19295092574258904
       },
       {
         "feature": "uv_index_rolling_std_24h",
-        "importance": 0.13573018873855466
+        "importance": 0.13724483812689448
       },
       {
         "feature": "humidity",
-        "importance": 0.028660219682652234
+        "importance": 0.0283908272872271
       },
       {
         "feature": "temperature_rolling_std_24h",
-        "importance": 0.0251984082167514
+        "importance": 0.02552652503216287
       },
       {
         "feature": "aqi_rolling_std_24h",
-        "importance": 0.021328001637534375
+        "importance": 0.021483295842430517
       },
       {
         "feature": "aqi_lag_24h",
-        "importance": 0.01964807518595238
+        "importance": 0.019652127989017942
       },
       {
         "feature": "temperature_rolling_mean_6h",
-        "importance": 0.018522874966472338
+        "importance": 0.018400372488265777
       },
       {
         "feature": "precipitation_mm_rolling_std_24h",
-        "importance": 0.018163517112940893
+        "importance": 0.018091791944247513
       },
       {
         "feature": "aqi_diff_1h",
-        "importance": 0.01783811239556272
+        "importance": 0.017986783586538335
       },
       {
         "feature": "uv_index_rolling_mean_6h",
-        "importance": 0.01766364920817584
-      },
-      {
-        "feature": "temperature_lag_1h",
-        "importance": 0.01693839454718946
+        "importance": 0.017767632350894045
       },
       {
         "feature": "wind_u_rolling_std_24h",
-        "importance": 0.016223031472235756
+        "importance": 0.01646171704830091
+      },
+      {
+        "feature": "temperature_lag_1h",
+        "importance": 0.015242734422062454
       },
       {
         "feature": "humidity_lag_1h",
-        "importance": 0.014781422076969681
+        "importance": 0.015145235293388362
       },
       {
         "feature": "humidity_rolling_std_24h",
-        "importance": 0.014663315428538675
+        "importance": 0.014564504900326626
       }
     ],
     "precipitation_mm": [
       {
         "feature": "wind_u_rolling_mean_6h",
-        "importance": 0.03127597998133277
+        "importance": 0.03127869925721049
       },
       {
         "feature": "wind_speed_rolling_mean_6h",
@@ -558,23 +558,23 @@
       },
       {
         "feature": "aqi_lag_24h",
-        "importance": 0.01673474048369551
+        "importance": 0.016734778853332483
       },
       {
         "feature": "aqi_rolling_std_24h",
-        "importance": 0.007904247335886627
+        "importance": 0.007907092113098294
       },
       {
         "feature": "humidity_lag_24h",
-        "importance": 0.005461617833561091
+        "importance": 0.005453946180017162
       },
       {
         "feature": "wind_u",
-        "importance": 0.0047467183441355755
+        "importance": 0.00474890837584031
       },
       {
         "feature": "aqi_rolling_mean_6h",
-        "importance": 0.0046904315962609565
+        "importance": 0.004460401792986199
       },
       {
         "feature": "wind_v_diff_1h",
@@ -582,19 +582,19 @@
       },
       {
         "feature": "temperature_lag_24h",
-        "importance": 0.0036126227241754885
+        "importance": 0.0036126353263903747
       },
       {
         "feature": "aqi_lag_3h",
-        "importance": 0.0026059647308167475
+        "importance": 0.002818626369340631
       },
       {
         "feature": "wind_u_lag_24h",
-        "importance": 0.0025775772621104013
+        "importance": 0.0025754917703806925
       },
       {
         "feature": "humidity_rolling_std_24h",
-        "importance": 0.0022347662281789952
+        "importance": 0.0022347662032087896
       },
       {
         "feature": "month_sin",
@@ -612,19 +612,19 @@
     "rain_probability": [
       {
         "feature": "aqi_lag_3h",
-        "importance": 2.5525470871101335
+        "importance": 2.558540609802342
       },
       {
         "feature": "aqi_lag_24h",
-        "importance": 2.1003343954124927
+        "importance": 2.079418624818279
       },
       {
         "feature": "aqi_rolling_mean_6h",
-        "importance": 0.8467061372906716
+        "importance": 0.8448322969456323
       },
       {
         "feature": "humidity_rolling_std_24h",
-        "importance": 0.6371185561890844
+        "importance": 0.6396383774241668
       },
       {
         "feature": "wind_v_rolling_std_24h",
@@ -632,11 +632,11 @@
       },
       {
         "feature": "wind_u",
-        "importance": 0.580856992335351
+        "importance": 0.622929773949232
       },
       {
         "feature": "wind_u_lag_24h",
-        "importance": 0.49833860376127964
+        "importance": 0.49948279348007657
       },
       {
         "feature": "month_sin",
@@ -644,279 +644,279 @@
       },
       {
         "feature": "aqi_lag_1h",
-        "importance": 0.4501758335138384
+        "importance": 0.45080280130228184
       },
       {
         "feature": "day_of_week",
-        "importance": 0.3629061742273011
+        "importance": 0.397957047253001
       },
       {
         "feature": "uv_index_rolling_std_24h",
-        "importance": 0.280501806231826
+        "importance": 0.2871465046510416
       },
       {
         "feature": "wind_u_rolling_mean_6h",
-        "importance": 0.2702894613281204
+        "importance": 0.26992040128426403
       },
       {
         "feature": "temperature_lag_24h",
-        "importance": 0.23031678065546474
+        "importance": 0.23032129796527667
+      },
+      {
+        "feature": "wind_speed",
+        "importance": 0.22673405194915253
       },
       {
         "feature": "wind_speed_rolling_std_24h",
-        "importance": 0.22701397639032572
-      },
-      {
-        "feature": "rain_probability_rolling_std_24h",
-        "importance": 0.22580142642931236
+        "importance": 0.22295444825777538
       }
     ],
     "humidity": [
       {
         "feature": "humidity",
-        "importance": 11.076817708857144
+        "importance": 10.992974507861708
       },
       {
         "feature": "aqi_lag_24h",
-        "importance": 1.360505610971255
+        "importance": 1.386478174398948
       },
       {
         "feature": "humidity_lag_24h",
-        "importance": 1.1331220320149156
+        "importance": 1.332848636908926
       },
       {
         "feature": "uv_index_rolling_mean_6h",
-        "importance": 0.9543480035274345
+        "importance": 0.9586900528941718
       },
       {
         "feature": "uv_index_lag_3h",
-        "importance": 0.43603296075470893
+        "importance": 0.45252759532324693
       },
       {
         "feature": "uv_index_rolling_std_24h",
-        "importance": 0.3201600566265158
+        "importance": 0.27530590653203807
       },
       {
         "feature": "uv_index_lag_1h",
-        "importance": 0.26424360372611955
-      },
-      {
-        "feature": "humidity_rolling_mean_6h",
-        "importance": 0.2530347712825062
-      },
-      {
-        "feature": "hour_sin",
-        "importance": 0.2129215538711578
-      },
-      {
-        "feature": "aqi_rolling_std_24h",
-        "importance": 0.19589358495727785
-      },
-      {
-        "feature": "temperature_rolling_std_24h",
-        "importance": 0.18882108418820642
+        "importance": 0.25680106188369806
       },
       {
         "feature": "aqi_rolling_mean_6h",
-        "importance": 0.18782651119520918
+        "importance": 0.2296494069760963
+      },
+      {
+        "feature": "humidity_rolling_mean_6h",
+        "importance": 0.22728814931656982
+      },
+      {
+        "feature": "hour_sin",
+        "importance": 0.19186450944890807
+      },
+      {
+        "feature": "aqi_rolling_std_24h",
+        "importance": 0.18041263079424222
+      },
+      {
+        "feature": "temperature_rolling_std_24h",
+        "importance": 0.16907764926179472
       },
       {
         "feature": "wind_u_rolling_std_24h",
-        "importance": 0.15817491104698583
-      },
-      {
-        "feature": "wind_speed_rolling_mean_6h",
-        "importance": 0.12451992150219122
+        "importance": 0.12533197335603127
       },
       {
         "feature": "aqi_lag_1h",
-        "importance": 0.11362404457834015
+        "importance": 0.1106332565407498
+      },
+      {
+        "feature": "wind_u_lag_24h",
+        "importance": 0.10783405254883431
       }
     ],
     "uv_index": [
       {
         "feature": "uv_index",
-        "importance": 1.9229647730655952
+        "importance": 1.9246524285437847
       },
       {
         "feature": "uv_index_lag_24h",
-        "importance": 0.10830402418593972
+        "importance": 0.10661075472668326
       },
       {
         "feature": "uv_index_rolling_std_24h",
-        "importance": 0.0021045657851603847
+        "importance": 0.0020972898708980325
       },
       {
         "feature": "day_of_week",
-        "importance": 0.00047532346320295515
+        "importance": 0.00046985702164022754
       },
       {
         "feature": "aqi_rolling_std_24h",
-        "importance": 0.0002856247361339223
+        "importance": 0.00029016343926608864
       },
       {
         "feature": "wind_v_rolling_std_24h",
-        "importance": 0.00023469967608056723
+        "importance": 0.00023602951886330807
       },
       {
         "feature": "aqi_lag_3h",
-        "importance": 0.00021727366234155598
+        "importance": 0.00022155278214886607
       },
       {
         "feature": "month_sin",
-        "importance": 0.00011781380401889452
-      },
-      {
-        "feature": "aqi_rolling_mean_6h",
-        "importance": 0.00011310097615305353
+        "importance": 0.00012357815956820845
       },
       {
         "feature": "wind_u_rolling_std_24h",
-        "importance": 9.933513756373252e-05
+        "importance": 0.00011829715994630561
       },
       {
-        "feature": "temperature_rolling_std_24h",
-        "importance": 9.690715596867793e-05
-      },
-      {
-        "feature": "wind_u_lag_24h",
-        "importance": 9.617246744979908e-05
+        "feature": "aqi_rolling_mean_6h",
+        "importance": 0.00011405263874598873
       },
       {
         "feature": "wind_speed_rolling_mean_6h",
-        "importance": 9.306781265607035e-05
+        "importance": 9.597276834255754e-05
+      },
+      {
+        "feature": "wind_u_lag_24h",
+        "importance": 9.417209295477497e-05
+      },
+      {
+        "feature": "temperature_rolling_std_24h",
+        "importance": 9.315084499275495e-05
       },
       {
         "feature": "wind_speed_rolling_std_24h",
-        "importance": 9.121062409874414e-05
+        "importance": 8.914304357046062e-05
       },
       {
-        "feature": "precipitation_mm_rolling_std_24h",
-        "importance": 9.063667417025786e-05
+        "feature": "aqi_lag_24h",
+        "importance": 8.343936099304905e-05
       }
     ],
     "wind_speed": [
       {
         "feature": "temperature_rolling_mean_6h",
-        "importance": 0.44849400468800954
+        "importance": 0.45272385606679094
       },
       {
         "feature": "uv_index_rolling_std_24h",
-        "importance": 0.42633895062576094
+        "importance": 0.42712769686452035
       },
       {
         "feature": "wind_v_rolling_std_24h",
-        "importance": 0.38967793022660063
+        "importance": 0.38954837994555613
       },
       {
         "feature": "aqi_lag_24h",
-        "importance": 0.33994635287858466
+        "importance": 0.34165546673835495
       },
       {
         "feature": "humidity_rolling_std_24h",
-        "importance": 0.2923442323479765
+        "importance": 0.2922884453019645
       },
       {
         "feature": "aqi",
-        "importance": 0.14246319046855724
+        "importance": 0.13902041477399138
       },
       {
         "feature": "wind_u_rolling_std_24h",
-        "importance": 0.08888980913251644
+        "importance": 0.08948456959586429
       },
       {
         "feature": "temperature_lag_24h",
-        "importance": 0.08741867541479872
+        "importance": 0.08637707539269866
       },
       {
         "feature": "wind_u",
-        "importance": 0.05758585250804562
+        "importance": 0.057892960055589686
       },
       {
         "feature": "wind_speed_rolling_std_24h",
-        "importance": 0.04971695097577288
+        "importance": 0.049780983120750605
       },
       {
         "feature": "temperature_lag_3h",
-        "importance": 0.0494215398202449
+        "importance": 0.04931024061310021
       },
       {
         "feature": "uv_index_lag_1h",
-        "importance": 0.046051688582040694
-      },
-      {
-        "feature": "aqi_rolling_mean_6h",
-        "importance": 0.04288431439696584
+        "importance": 0.04745599178257866
       },
       {
         "feature": "humidity_lag_1h",
-        "importance": 0.04100483653025696
+        "importance": 0.042280956663922176
+      },
+      {
+        "feature": "aqi_rolling_mean_6h",
+        "importance": 0.04215298946857002
       },
       {
         "feature": "humidity_rolling_mean_6h",
-        "importance": 0.037340451190752987
+        "importance": 0.036087020814998164
       }
     ],
     "wind_direction": [
       {
         "feature": "wind_u",
-        "importance": 12.028017069383521
-      },
-      {
-        "feature": "temperature_rolling_std_24h",
-        "importance": 9.408337761084253
+        "importance": 11.955540390798893
       },
       {
         "feature": "aqi_lag_24h",
-        "importance": 9.316585040992972
+        "importance": 9.415180327644805
+      },
+      {
+        "feature": "temperature_rolling_std_24h",
+        "importance": 9.338584980101196
       },
       {
         "feature": "aqi_rolling_std_24h",
-        "importance": 7.891146491816686
+        "importance": 7.913311846614964
       },
       {
         "feature": "uv_index_rolling_std_24h",
-        "importance": 4.855283831600329
+        "importance": 4.700513832936089
       },
       {
         "feature": "wind_v_rolling_mean_6h",
-        "importance": 4.562113975748757
+        "importance": 4.569018730249669
       },
       {
         "feature": "day_of_week",
-        "importance": 3.803204244268864
+        "importance": 3.8516584397438893
       },
       {
         "feature": "aqi_rolling_mean_6h",
-        "importance": 3.495608872083722
-      },
-      {
-        "feature": "aqi_lag_3h",
-        "importance": 2.707056202996252
+        "importance": 3.4960661426862294
       },
       {
         "feature": "wind_u_rolling_std_24h",
-        "importance": 2.6680868117175436
+        "importance": 2.473595543497209
       },
       {
         "feature": "wind_v_rolling_std_24h",
-        "importance": 2.3198348965732634
-      },
-      {
-        "feature": "uv_index_rolling_mean_6h",
-        "importance": 2.2278056448202634
+        "importance": 2.3261852457713057
       },
       {
         "feature": "wind_speed_rolling_std_24h",
-        "importance": 2.203423355332765
+        "importance": 2.3137906809810067
+      },
+      {
+        "feature": "aqi_lag_3h",
+        "importance": 2.220379176031289
+      },
+      {
+        "feature": "uv_index_rolling_mean_6h",
+        "importance": 2.163284928733245
       },
       {
         "feature": "humidity_rolling_mean_6h",
-        "importance": 2.055180131393542
+        "importance": 2.007666567871483
       },
       {
         "feature": "uv_index_lag_3h",
-        "importance": 1.9880786869637845
+        "importance": 1.997115163486511
       }
     ]
   }
