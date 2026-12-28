@@ -835,5 +835,14 @@
     "latency_ms": 820.81,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-27T23:40:23.895285+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=233.0 (high), humidity=90.0 (high), aqi=239.0 (high), humidity=90.0 (high), aqi=246.0 (high), humidity=90.0 (high), aqi=253.0 (high), humidity=91.0 (high)",
+    "response": "**Lahore Weather Hazard Guidance**  \n*Current conditions: Air\u2011Quality Index (AQI) 233\u2011253\u202f(very unhealthy), Relative Humidity 90\u201191\u202f% (very high).*  \n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during the hottest part of the day (10\u202fam\u20114\u202fpm).  \n- **Close windows and doors**; use fans or air\u2011conditioners on \u201crecirculate\u201d mode to limit outdoor air intake.  \n- **Use an air purifier** with a HEPA filter if you have one; otherwise, place a damp cloth over a fan to help settle dust.  \n- **Limit outdoor activities** such as jogging, cycling, or playing sports. If you must go out, keep it brief (\u226415\u202fmin).  \n- **Drink plenty of water** (\u22482\u202fL/day) to stay hydrated in the humid heat.  \n- **Monitor health symptoms** (cough, throat irritation, shortness of breath). Seek medical advice if they worsen.  \n\n---\n\n### 2. Sensitive Groups  \n*(Children, older adults, pregnant people, people with asthma, COPD, heart disease, diabetes, or other chronic conditions)*  \n- **Remain indoors** in a well\u2011ventilated, air\u2011conditioned space whenever possible.  \n- **Keep medication** (inhalers, heart meds, etc.) readily accessible; have a backup supply.  \n- **Wear a N95 or equivalent",
+    "latency_ms": 908.83,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
