@@ -853,5 +853,23 @@
     "latency_ms": 977.31,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-28T14:10:23.655765+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=296.0 (high), aqi=294.0 (high), aqi=291.0 (high), aqi=287.0 (high), aqi=167.0 (high), aqi=278.0 (high), aqi=273.0 (high), aqi=268.0 (high)",
+    "response": "**Lahore Air\u2011Quality Hazard \u2013 Current AQI: 268\u202f\u2013\u202f296 (High)**  \n\n---\n\n### 1. General Public  \n- **Stay indoors** as much as possible, especially during peak traffic hours (7\u201110\u202fam, 5\u20118\u202fpm).  \n- Keep windows and doors closed; use air\u2011conditioners or fans on \u201crecirculate\u201d mode if available.  \n- If you must go outside, limit the time you spend outdoors and keep activity light.  \n- Wear a clean, well\u2011fitting N95/KN95 mask (or any mask rated for particulate filtration).  \n- Drink plenty of water to stay hydrated.  \n- Check the daily AQI forecast (e.g., via the Pakistan Met Office or a reliable app) and follow any official alerts.  \n\n---\n\n### 2. Sensitive Groups  \n*(People with asthma, COPD, heart disease, diabetes, children, older adults, pregnant women)*  \n- **Stay indoors** and avoid any outdoor exertion.  \n- Keep indoor air clean: close doors/windows, turn off indoor polluting sources (cooking fumes, incense, smoking).  \n- Use an air purifier with a HEPA filter if one is available; otherwise, run a fan to circulate indoor air without drawing in outside air.  \n- Take prescribed medication on schedule; keep rescue inhalers or other emergency meds handy.  \n- If symptoms (cough, shortness of breath, chest tightness) worsen, seek medical care promptly.  \n- Wear an N95/KN95 mask if you must step outside for a brief, unavoidable reason.  \n\n---\n\n",
+    "latency_ms": 883.92,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-28T14:20:33.197975+00:00",
+    "agent_name": "weather_report_agent",
+    "prompt": "Write a concise news-style weather broadcast for Lahore, Pakistan for the next 24 hours. Mention practical implications, avoid inventing details, and use the provided forecast only: {\"aqi\": {\"min\": 143.0, \"max\": 296.0}, \"temperature\": {\"min\": 6.5, \"max\": 14.6}, \"precipitation_mm\": {\"min\": 0.0, \"max\": 0.0}, \"rain_probability\": {\"min\": 0.0, \"max\": 0.0}, \"humidity\": {\"min\": 63.0, \"max\": 100.0}, \"uv_index\": {\"min\": 0.0, \"max\": 3.6}, \"wind_speed\": {\"min\": 0.0, \"max\": 7.4}, \"wind_direction\": {\"min\": 0.0, \"max\": 356.0}}",
+    "response": "**Lahore Weather Update \u2013 Next 24 Hours**\n\n- **Temperature:** A cool day ahead with lows around **6.5\u202f\u00b0C** and highs reaching **14.6\u202f\u00b0C**. Dress in layers and keep a light jacket handy for the evening chill.  \n- **Air Quality:** The AQI will swing between **143 and 296**, placing it in the *Unhealthy for Sensitive Groups* to *Unhealthy* range. Residents with respiratory conditions, the elderly, and children should limit prolonged outdoor exposure and consider using masks or air\u2011purifiers indoors.  \n- **Precipitation:** **No rain** is expected (0\u202fmm) and the probability of showers remains at **0\u202f%**. Outdoor plans can proceed without concern for wet conditions.  \n- **Humidity:** Relative humidity will be high, ranging from **63\u202f% to 100\u202f%**. Expect a damp feel, especially in the early morning; moisture\u2011resistant footwear may be comfortable for longer walks.  \n- **UV Index:** With a maximum of **3.6**, UV radiation stays low. Sunscreen is optional but can be used for extended sun exposure.  \n- **Wind:** Light to moderate breezes, **0\u20137.4\u202fkm/h**, from varying directions (up to 356\u00b0). No significant wind\u2011related disruptions are anticipated.",
+    "latency_ms": 1011.29,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
