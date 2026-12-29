@@ -871,5 +871,14 @@
     "latency_ms": 1011.29,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-28T23:55:27.965280+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=256.0 (high), humidity=100.0 (high), aqi=253.0 (high), humidity=100.0 (high), aqi=250.0 (high), humidity=100.0 (high), aqi=248.0 (high), humidity=100.0 (high)",
+    "response": "**Lahore Weather Hazard Guidance \u2013 High Air\u2011Quality Index (AQI\u202f\u2248\u202f250) & 100\u202f% Humidity**\n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during the hottest part of the day (10\u202fam\u202f\u2013\u202f4\u202fpm).  \n- **Close windows and doors**; use fans or air\u2011conditioners on \u201crecirculate\u201d mode to limit outdoor air entry.  \n- **Run an air purifier** (HEPA or with an activated\u2011carbon filter) if you have one.  \n- **Drink plenty of water** to stay hydrated; aim for at least 2\u202fL (8 cups) per day.  \n- **Avoid strenuous activity** such as jogging, cycling, or heavy housework until the AQI improves.  \n- **Check updates** on AQI and humidity through reliable sources (e.g., Pakistan Meteorological Department, local health alerts).  \n\n---\n\n### 2. Sensitive Groups  \n*(People with asthma, COPD, heart disease, diabetes, the elderly, children, pregnant women, and anyone who feels unwell in polluted or very humid conditions.)*  \n- **Remain indoors** in a well\u2011ventilated, air\u2011filtered space.  \n- **Keep rescue inhalers, medications, and a thermometer** handy; follow your doctor\u2019s action plan.  \n- **Use a portable air purifier** in the bedroom and living area.  \n- **Limit exposure to steam or hot showers** that can increase indoor humidity; keep bathroom fans on.  \n- **Stay hydrated** with",
+    "latency_ms": 973.27,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
