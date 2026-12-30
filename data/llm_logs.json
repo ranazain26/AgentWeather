@@ -916,5 +916,14 @@
     "latency_ms": 967.38,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-30T03:30:11.083143+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=197.0 (high), aqi=194.0 (high), aqi=192.0 (high), aqi=189.0 (high), aqi=187.0 (high), aqi=186.0 (high), aqi=185.0 (high), aqi=185.0 (high)",
+    "response": "**Lahore Air\u2011Quality Alert \u2013 AQI 185\u2011197 (High)**  \n*Current conditions place the air quality in the \u201cUnhealthy for Sensitive Groups\u201d range. Everyone should take steps to reduce exposure.*\n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during the morning and late\u2011afternoon peaks.  \n- Keep windows and doors **closed**; use air\u2011conditioners or fans on \u201crecirculate\u201d mode if available.  \n- If you need to be outside, **limit time** to \u2264\u202f15\u202fminutes and stay in shaded areas.  \n- Wear a **well\u2011fitting N95/KN95 mask** (or higher) when outdoors.  \n- **Hydrate** regularly; drink water even if you don\u2019t feel thirsty.  \n- **Monitor symptoms** (cough, throat irritation, shortness of breath). Seek medical help if they worsen.  \n- Check the latest AQI updates (e.g., via the Pakistan Met Office or a trusted app) before planning outings.\n\n---\n\n### 2. Sensitive Groups  \n*(Children, older adults, pregnant women, people with asthma, COPD, heart disease, or other chronic respiratory/cardiovascular conditions)*  \n- **Stay indoors** all day if possible; avoid any outdoor activity.  \n- Use an **air purifier** with a HEPA filter in the main living area; keep doors closed.  \n- Keep **medications** (inhalers, bronchodilators,",
+    "latency_ms": 938.57,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
