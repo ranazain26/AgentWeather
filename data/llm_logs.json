@@ -925,5 +925,23 @@
     "latency_ms": 938.57,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-30T11:46:49.195159+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=185.0 (high), aqi=184.0 (high), aqi=183.0 (high), aqi=182.0 (high), aqi=181.0 (high), aqi=180.0 (high), aqi=177.0 (high), aqi=176.0 (high)",
+    "response": "**Lahore Air\u2011Quality Alert \u2013 AQI 176\u2011185 (High / \u201cUnhealthy for Sensitive Groups\u201d)**\n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during peak traffic hours (7\u201110\u202fam, 5\u20118\u202fpm).\n- **Close windows and doors**; use air\u2011conditioners or fans on \u201crecirculate\u201d mode if available.\n- **Limit physical activity** that raises breathing rate (e.g., jogging, cycling, heavy housework).\n- **Use a mask** rated N95/FFP2 or higher if you must go outside.\n- **Check updates** on local air\u2011quality apps or news every 2\u20113\u202fhours.\n\n---\n\n### 2. Sensitive Groups  \n*(Children, older adults, pregnant women, people with asthma, COPD, heart disease, or other chronic respiratory/cardiovascular conditions)*  \n- **Remain indoors** and keep indoor air clean (avoid smoking, incense, strong cleaners).\n- **Keep medication handy** (inhalers, prescribed heart meds) and follow your doctor\u2019s action plan.\n- **Use a high\u2011efficiency mask (N95/FFP2)** if you need to step outside for any reason.\n- **Avoid crowded indoor spaces** where ventilation may be poor.\n- **Seek medical help** immediately if you experience worsening symptoms (shortness of breath, chest pain, wheezing).\n\n---\n\n### 3. Outdoor Workers  \n- **Delay non\u2011essential outdoor tasks** until the AQI improves, if possible.\n- **If work must continue",
+    "latency_ms": 815.1,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2026-12-30T11:55:31.581502+00:00",
+    "agent_name": "weather_report_agent",
+    "prompt": "Write a concise news-style weather broadcast for Lahore, Pakistan for the next 24 hours. Mention practical implications, avoid inventing details, and use the provided forecast only: {\"aqi\": {\"min\": 93.0, \"max\": 185.0}, \"temperature\": {\"min\": 6.0, \"max\": 15.2}, \"precipitation_mm\": {\"min\": 0.0, \"max\": 0.0}, \"rain_probability\": {\"min\": 0.0, \"max\": 0.0}, \"humidity\": {\"min\": 44.0, \"max\": 93.0}, \"uv_index\": {\"min\": 0.0, \"max\": 3.3}, \"wind_speed\": {\"min\": 4.5, \"max\": 10.8}, \"wind_direction\": {\"min\": 286.0, \"max\": 360.0}}",
+    "response": "**Lahore Weather Update \u2013 Next 24 Hours**\n\n- **Temperature:** A chilly day ahead with lows around **6\u202f\u00b0C** and highs reaching **15\u202f\u00b0C**. Dress in layers and keep a warm jacket handy, especially for early morning and evening outings.  \n- **Air Quality:** AQI will swing between **93 and 185**. This ranges from moderate to unhealthy for sensitive groups. People with asthma, heart conditions, or respiratory issues should limit prolonged outdoor activity and consider using air\u2011purifying masks.  \n- **Precipitation:** **No rain** expected (0\u202fmm) and the chance of showers remains at **0\u202f%**. Roads will stay dry.  \n- **Humidity:** Levels will vary widely, from **44\u202f%** in the morning to as high as **93\u202f%** by night, making the air feel damp at times. Dehumidifiers or ventilation can help indoor comfort.  \n- **UV Index:** Very low, between **0 and 3.3**. Sunburn risk is minimal, but a light sunscreen may still be useful for those spending extended periods outdoors.  \n- **Wind:** Light to moderate breezes from the west to north\u2011west, **4.5\u201310.8\u202fkm/h**, with direction shifting from **286\u00b0 to 360\u00b0**. Expect gentle gusts; secure loose items on balconies and be cautious",
+    "latency_ms": 886.51,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
