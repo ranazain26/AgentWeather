@@ -979,5 +979,14 @@
     "latency_ms": 893.12,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2027-01-01T10:58:35.553285+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=161.0 (high), aqi=161.0 (high), aqi=162.0 (high), aqi=162.0 (high), aqi=163.0 (high), aqi=164.0 (high), aqi=165.0 (high), aqi=167.0 (high)",
+    "response": "**Lahore Air\u2011Quality Alert \u2013 AQI 161\u2011167 (High)**  \n\n---\n\n### General Public\n- **Stay indoors** as much as possible, especially during peak traffic hours (7\u201110\u202fam, 5\u20118\u202fpm).  \n- Keep windows and doors closed; use air\u2011conditioners or fans on \u201crecirculate\u201d mode if available.  \n- If you must go outside, limit the time spent outdoors to **no more than 30\u202fminutes** and keep activity light.  \n- Wear a **N95 or equivalent mask** when outdoors to reduce inhalation of pollutants.  \n- Stay hydrated and monitor local news or a reliable AQI app for updates.\n\n---\n\n### Sensitive Groups  \n*(People with asthma, COPD, heart disease, children, older adults, pregnant women, and anyone experiencing respiratory symptoms)*  \n- **Remain indoors** and avoid any outdoor exertion.  \n- Use a **high\u2011efficiency air purifier** (HEPA filter) if you have one; keep it running continuously.  \n- Keep medication (inhalers, bronchodilators, etc.) readily accessible; follow your doctor\u2019s action plan.  \n- If symptoms worsen (shortness of breath, chest tightness, coughing), seek medical attention promptly.  \n- Wear a **properly fitted N95 mask** if you must step outside for emergencies (e.g., medical visit).\n\n---\n\n### Outdoor Workers  \n- **Limit work to the coolest, least polluted times** (early morning before traffic builds).  \n- Reduce physical intensity; keep work **light to moderate** and take **frequent breaks** in",
+    "latency_ms": 880.27,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
