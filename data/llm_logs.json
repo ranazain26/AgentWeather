@@ -1006,5 +1006,14 @@
     "latency_ms": 857.64,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2027-01-02T00:41:25.683250+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=179.0 (high), humidity=86.0 (high), aqi=181.0 (high), humidity=87.0 (high), aqi=183.0 (high), humidity=87.0 (high), aqi=185.0 (high), aqi=187.0 (high)",
+    "response": "**Lahore Weather Hazard Guidance**  \n*Current conditions: Air\u2011Quality Index (AQI) 179\u2011187\u202f(High); Relative humidity 86\u201187\u202f% (High).*  \n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during the hottest part of the day (12\u202fpm\u20114\u202fpm).  \n- **Close windows and doors**; use air\u2011conditioners or fans on the \u201crecirculate\u201d setting to limit outdoor air intake.  \n- **Keep hydrated** \u2013 drink water regularly (\u2248\u202f8\u202fcups per day) and avoid sugary or caffeinated drinks.  \n- **Limit strenuous activity** (e.g., jogging, cycling) outdoors until the AQI improves.  \n- **Check updates** \u2013 use a reliable AQI app or local news for real\u2011time levels.  \n\n---\n\n### 2. Sensitive Groups  \n*(Children, older adults, pregnant women, people with asthma, COPD, heart disease, or other chronic respiratory/cardiovascular conditions.)*  \n- **Remain indoors** and keep indoor air clean; consider using a HEPA filter or air purifier if available.  \n- **Avoid all outdoor exercise** and limit any necessary trips to the shortest possible duration.  \n- **Use a properly fitted N95 or equivalent mask** if you must go outside for essential reasons.  \n- **Take prescribed medications** (e.g., inhalers) as directed; keep rescue inhalers handy.  \n- **Stay cool and hydrated** \u2013 sip water frequently and wear light, breathable clothing.  \n- **Seek medical help** promptly if you experience worsening breathing,",
+    "latency_ms": 810.46,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
