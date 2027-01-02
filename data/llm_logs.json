@@ -1015,5 +1015,14 @@
     "latency_ms": 810.46,
     "status": "success",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "timestamp": "2027-01-02T07:44:02.815991+00:00",
+    "agent_name": "alert_agent",
+    "prompt": "Write concise, actionable Lahore weather hazard guidance for these groups: General Public, Sensitive Groups, Outdoor Workers. Clearly label each group, avoid unsupported claims, and use plain language. Hazards: aqi=190.0 (high), aqi=190.0 (high), aqi=190.0 (high), aqi=191.0 (high), aqi=191.0 (high), aqi=192.0 (high), aqi=192.0 (high), aqi=192.0 (high)",
+    "response": "**Lahore Air\u2011Quality Hazard \u2013 AQI\u202f\u2248\u202f190\u2011192 (Very Unhealthy)**  \n\n---\n\n### 1. General Public\n- **Stay indoors** as much as possible, especially during peak traffic hours (7\u201110\u202fam, 5\u20118\u202fpm).  \n- **Close windows and doors**; use air\u2011conditioners or fans on \u201crecirculate\u201d mode to keep outdoor air out.  \n- **Run an air purifier** if you have one (HEPA filter or a device rated for PM2.5).  \n- **Limit physical activity** outdoors; choose indoor exercise or reduce intensity.  \n- **Keep children, elderly, and pets** in clean indoor spaces; avoid taking them to parks or open areas.  \n- **Check updates** on local air\u2011quality apps or news every few hours for any change in the forecast.\n\n---\n\n### 2. Sensitive Groups  \n*(People with asthma, COPD, heart disease, diabetes, pregnant women, children under 12, and older adults)*  \n- **Stay indoors** and keep doors/windows shut; use an air purifier if available.  \n- **Wear a certified N95/FFP2 mask** if you must go outside for a short, essential trip.  \n- **Take prescribed medication** (e.g., inhalers) before leaving the house, even if you feel fine.  \n- **Avoid crowded indoor spaces** with poor ventilation (e.g., busy markets, poorly\u2011aired gyms).  \n- **Monitor symptoms** closely; seek medical help if you experience increased coughing, wheezing, chest tightness, or difficulty breathing.  \n- **Keep a list of emergency contacts** (doctor, local hospital) handy.\n\n---\n\n### 3. Outdoor Workers  \n- **Delay non\u2011essential outdoor tasks** until the AQI improves.  \n- **If work cannot be postponed:**  \n  - **Wear a",
+    "latency_ms": 908.64,
+    "status": "success",
+    "model": "openai/gpt-oss-120b"
   }
 ]
